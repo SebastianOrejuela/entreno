@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0B0B0C">
+  <title>Entreno</title>
+  <link rel="stylesheet" href="fonts/fonts.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+  <header class="top" id="top">
+    <div class="top-row">
+      <svg class="seal" viewBox="0 0 100 100" role="img" aria-label="Entreno">
+        <rect width="100" height="100" fill="#9B272D"/>
+        <g fill="#F5F5F0">
+          <rect x="32" y="18" width="12" height="64" transform="rotate(22 38 50)"/>
+          <rect x="56" y="18" width="12" height="64" transform="rotate(22 62 50)"/>
+        </g>
+      </svg>
+      <div class="top-title">
+        <div class="lbl" id="dateLabel">// cargando</div>
+        <h1 class="disp" id="routineTitle">Entreno</h1>
+      </div>
+      <div class="top-actions">
+        <button class="icon-btn" id="progBtn" aria-label="Progreso">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M6 21v-7h3v7"/><path d="M11 21v-12h3v12"/><path d="M16 21v-16h3v16"/></svg>
+        </button>
+        <button class="icon-btn" id="menuBtn" aria-label="Ajustes">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="dates" id="dates" aria-label="Rutinas"></nav>
+    <div class="tabs" id="tabs" role="tablist"></div>
+  </header>
+
+  <main id="main" class="main"></main>
+
+  <!-- Placa del descanso en vivo -->
+  <div class="dock" id="dock" hidden>
+    <button class="dock-body" id="dockOpen" aria-label="Abrir cronómetro">
+      <span class="dock-label" id="dockLabel">// descanso</span>
+      <span class="dock-time" id="dockTime">00:00</span>
+      <span class="dock-next" id="dockNext"></span>
+    </button>
+    <div class="dock-actions">
+      <button class="chip-btn" id="dockMinus" aria-label="Quitar 15 segundos">−15</button>
+      <button class="chip-btn" id="dockPlus" aria-label="Sumar 15 segundos">+15</button>
+      <button class="chip-btn strong" id="dockSkip">Saltar</button>
+    </div>
+    <div class="dock-bar"><i id="dockBar"></i></div>
+  </div>
+
+  <section class="layer" id="focus" hidden aria-modal="true" role="dialog"></section>
+  <section class="layer sheet" id="detail" hidden aria-modal="true" role="dialog"></section>
+  <section class="layer sheet" id="menu" hidden aria-modal="true" role="dialog"></section>
+  <section class="layer sheet" id="prog" hidden aria-modal="true" role="dialog"></section>
+  <section class="layer sheet" id="tools" hidden aria-modal="true" role="dialog"></section>
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="config.js?v=3"></script>
+  <script src="app.js?v=10"></script>
+</body>
+</html>

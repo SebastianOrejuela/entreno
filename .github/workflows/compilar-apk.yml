@@ -1,0 +1,74 @@
+name: Compilar APK
+
+# Se compila solo cuando cambia la app. Las rutinas nuevas (www/rutinas) no necesitan APK nuevo:
+# la app las descarga sola.
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'www/rutinas/**'
+      - '*.md'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apk
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Crear proyecto Android
+        run: npx cap add android
+
+      - name: Ícono y pantalla de inicio
+        run: npx capacitor-assets generate --android --iconBackgroundColor '#9B272D' --splashBackgroundColor '#0B0B0C' --splashBackgroundColorDark '#0B0B0C'
+
+      - name: Ajustes de Android
+        run: node scripts/patch-android.cjs
+
+      - name: Copiar la app al proyecto
+        run: npx cap sync android
+
+      - name: Llave de firma
+        env:
+          KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
+        run: echo "$KEYSTORE_B64" | base64 -d > android/app/release.p12
+
+      - name: Compilar
+        working-directory: android
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: chmod +x gradlew && ./gradlew assembleRelease --no-daemon
+
+      - name: Preparar archivo
+        run: cp android/app/build/outputs/apk/release/app-release.apk Entreno.apk
+
+      - name: Publicar descarga
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: app
+          name: Entreno (última versión)
+          make_latest: true
+          files: Entreno.apk
+          body: |
+            Descarga **Entreno.apk** desde el celular y ábrelo para instalar o actualizar.
+            Versión 1.0.${{ github.run_number }}

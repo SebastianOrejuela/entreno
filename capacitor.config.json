@@ -1,0 +1,9 @@
+{
+  "appId": "app.entreno.personal",
+  "appName": "Entreno",
+  "webDir": "www",
+  "android": { "backgroundColor": "#0B0B0C" },
+  "plugins": {
+    "LocalNotifications": { "smallIcon": "ic_stat_entreno", "iconColor": "#9B272D" }
+  }
+}

@@ -1,0 +1,984 @@
+{
+  "date": "2026-12-02",
+  "title": "Tirón, fuerza y natación",
+  "sessions": [
+    {
+      "id": "gym",
+      "name": "Gimnasio",
+      "kind": "gym",
+      "bring": [
+        "Cinturón o mochila para lastre (3–10 kg)",
+        "Mancuernas",
+        "Barra para Power Clean"
+      ],
+      "blocks": [
+        {
+          "id": "A",
+          "letter": "A",
+          "title": "Movilidad articular",
+          "type": "once",
+          "src": "Cat Cow 15 · Open Book · Jefferson Curl 8 · Bear Crawl Hold With Ball torso 8 · Blackburn T Raise 15 · Blackburn 15",
+          "notes": [
+            "Sin prisa: es para preparar columna y hombros, no para cansarte."
+          ],
+          "exercises": [
+            {
+              "id": "cat-cow",
+              "name": "Cat Cow",
+              "es": "Gato-camello",
+              "qty": "15",
+              "unit": "reps",
+              "img": "Cat_Stretch",
+              "yt": "cat cow exercise",
+              "cues": [
+                "En cuatro apoyos, manos bajo hombros y rodillas bajo cadera.",
+                "Exhala redondeando la espalda (mirada al ombligo).",
+                "Inhala arqueando y mirando al frente. Mueve vértebra por vértebra."
+              ],
+              "alts": [
+                {
+                  "name": "Gato-camello sentado",
+                  "qty": "15 reps",
+                  "why": "Si te molestan las rodillas o las muñecas: sentado en un banco, manos en las rodillas, haz el mismo movimiento de columna."
+                }
+              ]
+            },
+            {
+              "id": "open-book",
+              "name": "Open Book",
+              "es": "Libro abierto",
+              "qty": "10",
+              "unit": "por lado",
+              "interp": "Tu instructor no puso repeticiones. 10 por lado es lo habitual (el video de su app indica 10 por lado).",
+              "img": null,
+              "yt": "open book thoracic rotation exercise",
+              "cues": [
+                "Acostado de lado, rodillas dobladas a 90° y juntas, brazos estirados al frente.",
+                "Abre el brazo de arriba como un libro hasta el otro lado, siguiendo la mano con la mirada.",
+                "Las rodillas no se separan: la rotación sale de la espalda alta, no de la cadera."
+              ],
+              "alts": [
+                {
+                  "name": "Enhebrar la aguja",
+                  "qty": "10 por lado",
+                  "why": "En cuatro apoyos: pasa un brazo por debajo del cuerpo y luego ábrelo hacia el techo. Trabaja la misma rotación torácica."
+                }
+              ],
+              "ask": "¿Cuántas repeticiones del Open Book? Hice 10 por lado."
+            },
+            {
+              "id": "jefferson-curl",
+              "name": "Jefferson Curl",
+              "es": "Jefferson Curl",
+              "qty": "8",
+              "unit": "reps",
+              "load": "Ligero (disco o mancuerna)",
+              "img": "Stiff-Legged_Dumbbell_Deadlift",
+              "imgNote": "Imagen de referencia: la postura es parecida, pero en el Jefferson Curl redondeas la espalda a propósito.",
+              "yt": "jefferson curl technique",
+              "cues": [
+                "De pie sobre un cajón o escalón, con peso ligero y piernas estiradas.",
+                "Baja enrollando la columna: primero barbilla al pecho, luego espalda alta y al final la baja.",
+                "Sube desenrollando despacio (3–4 s), la cabeza llega al final.",
+                "Peso ligero: es movilidad, no fuerza."
+              ],
+              "alts": [
+                {
+                  "name": "Enrollado sin peso",
+                  "qty": "8 reps",
+                  "img": "Standing_Toe_Touches",
+                  "why": "Si nunca lo has hecho o sientes la espalda baja cargada: el mismo movimiento lento sin peso, desde el suelo.",
+                  "needs": []
+                }
+              ],
+              "track": "kg"
+            },
+            {
+              "id": "bear-hold-ball",
+              "name": "Bear Crawl Hold with ball on torso",
+              "es": "Oso sostenido con balón en la espalda",
+              "qty": "8",
+              "unit": "respiraciones",
+              "interp": "Tu instructor puso «8» sin unidad. En este ejercicio suele ser 8 respiraciones lentas sosteniendo la posición (o 8 toques de hombro).",
+              "img": "Plank",
+              "imgNote": "Imagen de referencia de plancha. En el oso las rodillas quedan a 2–3 cm del suelo.",
+              "yt": "bear crawl hold ball on back",
+              "cues": [
+                "En cuatro apoyos, despega las rodillas 2–3 cm del suelo.",
+                "Pon un balón o una pelota sobre la espalda baja: no debe caerse.",
+                "Espalda plana, abdomen apretado y respiraciones largas por la nariz."
+              ],
+              "alts": [
+                {
+                  "name": "Oso sostenido sin balón",
+                  "qty": "8 respiraciones",
+                  "why": "Si no hay balón: imagina un vaso de agua en tu espalda.",
+                  "needs": []
+                },
+                {
+                  "name": "Plancha frontal",
+                  "qty": "30 s",
+                  "img": "Plank",
+                  "why": "Si te molestan las muñecas, apoyado en antebrazos.",
+                  "needs": []
+                }
+              ],
+              "needs": [
+                "balon"
+              ],
+              "ask": "En el Bear Crawl Hold, ¿el 8 son respiraciones, segundos o toques de hombro?"
+            },
+            {
+              "id": "blackburn-t",
+              "name": "Blackburn T Raise",
+              "es": "Blackburn en T",
+              "qty": "15",
+              "unit": "reps",
+              "img": "Superman",
+              "imgNote": "Imagen de referencia: estás boca abajo igual, pero solo subes los brazos en forma de T.",
+              "yt": "blackburn T raise prone",
+              "cues": [
+                "Boca abajo, frente apoyada en una toalla, brazos abiertos en T y pulgares hacia el techo.",
+                "Junta los omóplatos y despega los brazos del suelo 2–3 cm.",
+                "Sostén 1–2 s arriba. El cuello no se mueve."
+              ],
+              "alts": [
+                {
+                  "name": "Aperturas con banda elástica",
+                  "qty": "15 reps",
+                  "why": "De pie con una liga elástica: separa los brazos a la altura del pecho juntando los omóplatos."
+                }
+              ]
+            },
+            {
+              "id": "blackburn",
+              "name": "Blackburn",
+              "es": "Blackburn completo",
+              "qty": "15",
+              "unit": "reps",
+              "img": null,
+              "yt": "blackburn exercise shoulder prone",
+              "cues": [
+                "Boca abajo, brazos despegados del suelo.",
+                "Recorre las posiciones: brazos al frente en Y, abiertos en T y luego W (codos hacia la cadera).",
+                "Termina con las manos a la espalda baja y vuelve. Cada vuelta completa cuenta como 1 rep."
+              ],
+              "alts": [
+                {
+                  "name": "Y-T-W en banco inclinado",
+                  "qty": "5 de cada letra",
+                  "img": "Reverse_Flyes",
+                  "why": "Pecho apoyado en un banco inclinado, sin peso o con discos de 1 kg."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "letter": "B",
+          "title": "Calentamiento específico",
+          "type": "circuit",
+          "sets": 3,
+          "rest": 60,
+          "restInterp": true,
+          "src": "3 Sets · 12 Australian Pull ups · 10 pull ups scapular · 8/8 Renegade Row · 6 Tempo Push Up (3\" en cada rep)",
+          "notes": [
+            "3 vueltas seguidas a los 4 ejercicios. Tu instructor no puso descanso: te sugiero 1' entre vueltas (puedes saltarlo)."
+          ],
+          "exercises": [
+            {
+              "id": "australian-pullup",
+              "name": "Australian Pull Up",
+              "es": "Remo australiano",
+              "qty": "12",
+              "unit": "reps",
+              "img": "Inverted_Row",
+              "yt": "australian pull up technique",
+              "cues": [
+                "Barra a la altura de la cadera. Cuélgate debajo con el cuerpo recto como una tabla.",
+                "Lleva el pecho a la barra juntando los omóplatos.",
+                "Entre más horizontal estés, más difícil."
+              ],
+              "alts": [
+                {
+                  "name": "Remo en TRX o anillas",
+                  "qty": "12 reps",
+                  "img": "Suspended_Row",
+                  "why": "Si no hay barra baja libre.",
+                  "needs": [
+                    "trx"
+                  ]
+                },
+                {
+                  "name": "Remo con mancuerna a una mano",
+                  "qty": "12 por lado",
+                  "img": "One-Arm_Dumbbell_Row",
+                  "why": "Si no hay nada para colgarte.",
+                  "needs": [
+                    "mancuernas"
+                  ]
+                }
+              ],
+              "needs": [
+                "rack"
+              ]
+            },
+            {
+              "id": "scapular-pullup",
+              "name": "Scapular Pull Up",
+              "es": "Dominada escapular",
+              "qty": "10",
+              "unit": "reps",
+              "img": "Scapular_Pull-Up",
+              "yt": "scapular pull up",
+              "cues": [
+                "Colgado de la barra con brazos estirados.",
+                "Sin doblar los codos, baja los hombros lejos de las orejas: el cuerpo sube unos centímetros.",
+                "Vuelve a soltar despacio."
+              ],
+              "alts": [
+                {
+                  "name": "Escapular en jalón al pecho",
+                  "qty": "10 reps",
+                  "img": "Wide-Grip_Lat_Pulldown",
+                  "why": "En la máquina de jalón: mismo gesto de bajar hombros, sin doblar los brazos.",
+                  "needs": [
+                    "polea"
+                  ]
+                }
+              ],
+              "needs": [
+                "barra-dominadas"
+              ]
+            },
+            {
+              "id": "renegade-row",
+              "name": "Renegade Row",
+              "es": "Remo renegado",
+              "qty": "8/8",
+              "unit": "reps por lado",
+              "load": "Mancuernas moderadas",
+              "img": "Alternating_Renegade_Row",
+              "yt": "renegade row technique",
+              "cues": [
+                "En plancha alta, con las manos sobre mancuernas y los pies más abiertos que la cadera.",
+                "Rema una mancuerna hacia la cadera sin girar la pelvis.",
+                "8 con cada brazo. Si la cadera se tuerce, abre más los pies o baja el peso."
+              ],
+              "alts": [
+                {
+                  "name": "Remo a una mano + plancha",
+                  "qty": "8 por lado + 20 s de plancha",
+                  "img": "One-Arm_Dumbbell_Row",
+                  "why": "Si te duelen las muñecas o la mancuerna rueda.",
+                  "needs": [
+                    "mancuernas"
+                  ]
+                }
+              ],
+              "needs": [
+                "mancuernas"
+              ],
+              "track": "kg"
+            },
+            {
+              "id": "tempo-pushup",
+              "name": "Tempo Push Up",
+              "es": "Flexión de pecho con tempo",
+              "qty": "6",
+              "unit": "reps",
+              "load": "3 s bajando",
+              "img": "Pushups",
+              "yt": "tempo push up 3 second eccentric",
+              "cues": [
+                "Baja contando 3 segundos hasta casi tocar el suelo.",
+                "Sube normal, con el cuerpo en una línea.",
+                "Codos a unos 45° del cuerpo, no abiertos en T."
+              ],
+              "alts": [
+                {
+                  "name": "Flexión inclinada con tempo",
+                  "qty": "6 reps",
+                  "img": "Incline_Push-Up",
+                  "why": "Manos en un banco si las 6 a 3 s te cuestan mucho."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "C1",
+          "letter": "C",
+          "part": "1 de 3",
+          "title": "Fuerza · Biserie 1",
+          "type": "circuit",
+          "sets": 3,
+          "rest": 120,
+          "src": "Biserie/ 3 Sets x 2' Rest · 7 Pull Up Lastrada (3kg-10kg) · Max Dips lastrada",
+          "notes": [
+            "Biserie: dominadas y luego fondos seguidos. Descansas 2' después de los dos."
+          ],
+          "exercises": [
+            {
+              "id": "weighted-pullup",
+              "name": "Pull Up lastrada",
+              "es": "Dominada con lastre",
+              "qty": "7",
+              "unit": "reps",
+              "load": "+3–10 kg",
+              "track": "kg",
+              "img": "Pullups",
+              "yt": "weighted pull up technique",
+              "cues": [
+                "Empieza en +3 kg y sube si las 7 salen limpias.",
+                "Desde brazos estirados, barbilla por encima de la barra.",
+                "Sin balanceo: piernas juntas y abdomen apretado."
+              ],
+              "alts": [
+                {
+                  "name": "Dominada con mochila",
+                  "qty": "7 reps",
+                  "img": "Pullups",
+                  "why": "Si no hay cinturón de lastre: discos dentro de una mochila, o una mancuerna sujeta entre los pies.",
+                  "needs": [
+                    "barra-dominadas"
+                  ]
+                },
+                {
+                  "name": "Dominada sin lastre",
+                  "qty": "7 reps estrictas",
+                  "img": "Pullups",
+                  "why": "Si con 3 kg no completas 7.",
+                  "needs": [
+                    "barra-dominadas"
+                  ]
+                },
+                {
+                  "name": "Dominada asistida con liga",
+                  "qty": "7 reps",
+                  "img": "Band_Assisted_Pull-Up",
+                  "why": "Si todavía no haces 7 dominadas sin ayuda.",
+                  "needs": [
+                    "barra-dominadas",
+                    "banda"
+                  ]
+                }
+              ],
+              "needs": [
+                "barra-dominadas",
+                "lastre"
+              ]
+            },
+            {
+              "id": "weighted-dip",
+              "name": "Dips lastrados",
+              "es": "Fondos en paralelas con lastre",
+              "qty": "Máx",
+              "unit": "reps",
+              "load": "Lastre",
+              "track": "kg",
+              "img": "Parallel_Bar_Dip",
+              "yt": "weighted dips technique",
+              "cues": [
+                "Todas las reps que puedas con buena técnica. Anota cuántas te salen.",
+                "Baja hasta que el hombro quede a la altura del codo.",
+                "Hombros lejos de las orejas y el torso un poco inclinado al frente."
+              ],
+              "alts": [
+                {
+                  "name": "Fondos sin lastre",
+                  "qty": "Máx reps",
+                  "img": "Parallel_Bar_Dip",
+                  "why": "Si con lastre haces menos de 5.",
+                  "needs": [
+                    "paralelas"
+                  ]
+                },
+                {
+                  "name": "Fondos en banco con disco",
+                  "qty": "Máx reps",
+                  "img": "Weighted_Bench_Dip",
+                  "why": "Si no hay paralelas.",
+                  "needs": [
+                    "banco"
+                  ]
+                }
+              ],
+              "needs": [
+                "paralelas",
+                "lastre"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "C2",
+          "letter": "C",
+          "part": "2 de 3",
+          "title": "Fuerza · Biserie 2",
+          "type": "circuit",
+          "sets": 3,
+          "rest": 120,
+          "src": "Biserie/ 3 Sets x 2' Rest · 12 Db Pullover (50lb/40lb) - Busca un peso que te obligue hacer las 12 reps · 10 Db Incline Row",
+          "notes": [
+            "Tu instructor puso 23 kg / 18 kg (la cifra mayor suele ser para hombres). Lo importante: que la repetición 12 te cueste de verdad."
+          ],
+          "exercises": [
+            {
+              "id": "db-pullover",
+              "name": "DB Pullover",
+              "es": "Pullover con mancuerna",
+              "qty": "12",
+              "unit": "reps",
+              "load": "23 kg",
+              "track": "kg",
+              "img": "Straight-Arm_Dumbbell_Pullover",
+              "yt": "dumbbell pullover technique",
+              "cues": [
+                "Espalda alta apoyada en el banco, cadera abajo o en línea con el torso.",
+                "Mancuerna sobre el pecho, codos un poco doblados y fijos.",
+                "Baja por detrás de la cabeza hasta sentir que se estira el dorsal, y regresa."
+              ],
+              "alts": [
+                {
+                  "name": "Pullover en polea alta (brazos rectos)",
+                  "qty": "12 reps",
+                  "img": "Wide-Grip_Lat_Pulldown",
+                  "why": "De pie frente a la polea, empuja la barra hasta los muslos con los brazos casi rectos. Trabaja el mismo músculo.",
+                  "needs": [
+                    "polea"
+                  ]
+                }
+              ],
+              "needs": [
+                "mancuernas",
+                "banco"
+              ]
+            },
+            {
+              "id": "db-incline-row",
+              "name": "DB Incline Row",
+              "es": "Remo con mancuernas en banco inclinado",
+              "qty": "10",
+              "unit": "reps",
+              "track": "kg",
+              "img": "Dumbbell_Incline_Row",
+              "yt": "chest supported incline dumbbell row",
+              "cues": [
+                "Pecho apoyado en el banco a 30–45°.",
+                "Rema llevando los codos hacia la cadera.",
+                "Aprieta los omóplatos 1 s arriba."
+              ],
+              "alts": [
+                {
+                  "name": "Remo inclinado con mancuernas",
+                  "qty": "10 reps",
+                  "img": "Bent_Over_Two-Dumbbell_Row",
+                  "why": "De pie con el torso inclinado, si no hay banco libre.",
+                  "needs": [
+                    "mancuernas"
+                  ]
+                }
+              ],
+              "needs": [
+                "mancuernas",
+                "banco"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "C3",
+          "letter": "C",
+          "part": "3 de 3",
+          "title": "Fuerza · Elevación en T",
+          "type": "circuit",
+          "sets": 3,
+          "rest": 120,
+          "src": "3 Sets x 2' rest · 12 Db T Raise",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "db-t-raise",
+              "name": "DB T Raise",
+              "es": "Elevación en T con mancuernas",
+              "qty": "12",
+              "unit": "reps",
+              "load": "Ligero",
+              "track": "kg",
+              "img": "Lying_Rear_Delt_Raise",
+              "yt": "dumbbell T raise incline bench",
+              "cues": [
+                "Pecho apoyado en el banco inclinado, brazos colgando.",
+                "Abre los brazos en T con los pulgares hacia arriba, hasta la altura de los hombros.",
+                "Sin impulso: si tienes que balancearte, baja el peso."
+              ],
+              "alts": [
+                {
+                  "name": "Pájaros de pie",
+                  "qty": "12 reps",
+                  "img": "Reverse_Flyes",
+                  "why": "Torso inclinado de pie, si no hay banco.",
+                  "needs": [
+                    "mancuernas"
+                  ]
+                },
+                {
+                  "name": "Jalón a la cara en polea",
+                  "qty": "12 reps",
+                  "why": "Si no hay mancuernas ligeras disponibles.",
+                  "yt": "face pull polea",
+                  "needs": [
+                    "polea"
+                  ]
+                }
+              ],
+              "needs": [
+                "mancuernas",
+                "banco"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "letter": "D",
+          "title": "Resistencia a la fuerza",
+          "type": "rounds",
+          "sets": 8,
+          "timeNote": "En la app de tu instructor aparece «10:00». 8 rondas suelen tomar más de 10 minutos, así que úsalo como referencia y no como tope estricto (confírmalo con él).",
+          "src": "8 Rounds · 15 Cal Ski Erg - Ritmo: H: 1:45\"-1'55\" · 8 Power Clean - 60% Rm · 10 Mt Sled Push (160 kg) · 8 T2b",
+          "notes": [
+            "Mantén el ritmo objetivo del Ski Erg.",
+            "Los Power Clean puedes hacerlos de a uno (soltando la barra) o seguidos sin soltarla, pero siempre al mismo ritmo en cada ronda.",
+            "En el empuje de trineo aplica una técnica constante y eficiente.",
+            "El cronómetro guarda el tiempo de cada ronda para que veas si mantienes el ritmo."
+          ],
+          "exercises": [
+            {
+              "id": "ski-erg",
+              "name": "Ski Erg",
+              "es": "Ski Erg",
+              "qty": "15",
+              "unit": "cal",
+              "load": "Ritmo 1:45–1:55 /500 m",
+              "img": null,
+              "yt": "ski erg technique",
+              "cues": [
+                "El ritmo es el número «/500m» de la pantalla: mantenlo entre 1:45 y 1:55.",
+                "La fuerza sale de la cadera y el abdomen (bisagra), no solo de los brazos.",
+                "Brazos casi rectos, jala hasta los muslos y deja que suban solos."
+              ],
+              "alts": [
+                {
+                  "name": "Remo (Concept2)",
+                  "qty": "15 cal",
+                  "img": "Rowing_Stationary",
+                  "why": "Ritmo aproximado 1:50–2:00 /500 m. Es el reemplazo más parecido.",
+                  "needs": [
+                    "remo"
+                  ]
+                },
+                {
+                  "name": "Air bike",
+                  "qty": "12 cal",
+                  "img": "Bicycling_Stationary",
+                  "why": "Si no hay remo. Es un poco más corto porque en la bici las calorías se acumulan más rápido.",
+                  "needs": [
+                    "air-bike"
+                  ]
+                },
+                {
+                  "name": "Sin máquinas",
+                  "qty": "10 burpees + 20 mountain climbers",
+                  "img": "Mountain_Climbers",
+                  "why": "Para un esfuerzo parecido (≈1 min fuerte) sin equipo.",
+                  "needs": []
+                }
+              ],
+              "needs": [
+                "ski-erg"
+              ]
+            },
+            {
+              "id": "power-clean",
+              "name": "Power Clean",
+              "es": "Power Clean",
+              "qty": "8",
+              "unit": "reps",
+              "load": "60% de tu RM",
+              "track": "kg",
+              "img": "Power_Clean",
+              "yt": "power clean technique",
+              "cues": [
+                "Si no sabes tu RM: elige un peso que podrías hacer 12–15 veces con técnica perfecta.",
+                "La barra pegada al cuerpo; extiende la cadera explosivo y recibe en media sentadilla.",
+                "Mismo ritmo cada ronda: de a uno con 2–3 s de pausa, o seguidos sin soltar la barra."
+              ],
+              "alts": [
+                {
+                  "name": "Hang Power Clean",
+                  "qty": "8 reps",
+                  "img": "Hang_Clean",
+                  "why": "Si la técnica desde el suelo aún no es sólida: empieza con la barra en los muslos.",
+                  "needs": [
+                    "barra"
+                  ]
+                },
+                {
+                  "name": "Power Clean con mancuernas",
+                  "qty": "8 reps",
+                  "img": "Dumbbell_Clean",
+                  "why": "Si no hay barra libre: dos mancuernas, mismo gesto.",
+                  "needs": [
+                    "mancuernas"
+                  ]
+                }
+              ],
+              "needs": [
+                "barra"
+              ],
+              "pct": 60,
+              "rmKey": "power-clean",
+              "rmName": "Power Clean"
+            },
+            {
+              "id": "sled-push",
+              "name": "Sled Push",
+              "es": "Empuje de trineo",
+              "qty": "10",
+              "unit": "m",
+              "load": "160 kg (con trineo)",
+              "track": "kg",
+              "img": "Sled_Push",
+              "yt": "sled push technique",
+              "cues": [
+                "Brazos estirados o semiflexionados y cuerpo inclinado unos 45°.",
+                "Pasos cortos y rápidos empujando con la parte delantera del pie.",
+                "Constante: no frenes a mitad del recorrido."
+              ],
+              "alts": [
+                {
+                  "name": "Empuje de disco sobre toalla",
+                  "qty": "10 m",
+                  "why": "Disco pesado sobre una toalla en piso liso o pasto artificial, misma postura.",
+                  "needs": [
+                    "barra"
+                  ]
+                },
+                {
+                  "name": "Caminata de granjero pesada",
+                  "qty": "20 m",
+                  "img": "Farmers_Walk",
+                  "why": "Si no hay trineo ni espacio. Busca un esfuerzo de piernas y agarre parecido.",
+                  "needs": [
+                    "mancuernas"
+                  ]
+                },
+                {
+                  "name": "Sprint en subida",
+                  "qty": "15 m",
+                  "img": "Prowler_Sprint",
+                  "why": "Si estás afuera y hay una rampa o pendiente.",
+                  "needs": []
+                }
+              ],
+              "needs": [
+                "trineo"
+              ]
+            },
+            {
+              "id": "t2b",
+              "name": "Kipping Toes to Bar",
+              "es": "Pies a la barra (T2B)",
+              "qty": "8",
+              "unit": "reps",
+              "img": "Hanging_Leg_Raise",
+              "imgNote": "Imagen de referencia: elevación de piernas colgado. En el T2B los pies tocan la barra.",
+              "yt": "kipping toes to bar technique",
+              "cues": [
+                "Usa el balanceo: empuja la barra hacia abajo con brazos rectos.",
+                "Al regresar del balanceo, sube los pies a tocar la barra.",
+                "Si se te rompe el ritmo, hazlos en series de 4+4."
+              ],
+              "alts": [
+                {
+                  "name": "Rodillas al pecho colgado",
+                  "qty": "10 reps",
+                  "img": "Knee_Hip_Raise_On_Parallel_Bars",
+                  "why": "Si aún no sacas T2B o se te cansa el agarre.",
+                  "needs": [
+                    "barra-dominadas"
+                  ]
+                },
+                {
+                  "name": "Abdominales en V en el suelo",
+                  "qty": "12 reps",
+                  "img": "Jackknife_Sit-Up",
+                  "why": "Si no hay barra disponible.",
+                  "needs": []
+                }
+              ],
+              "needs": [
+                "barra-dominadas"
+              ]
+            }
+          ],
+          "timeAsk": "En el bloque D aparece 10:00: ¿es tope de tiempo o solo una referencia?"
+        },
+        {
+          "id": "E",
+          "letter": "E",
+          "title": "Motor aeróbico",
+          "type": "fortime",
+          "src": "100 Cal air bike - For Time",
+          "notes": [
+            "Por tiempo: 100 calorías lo más rápido que puedas. El cronómetro guarda tu tiempo."
+          ],
+          "exercises": [
+            {
+              "id": "air-bike",
+              "name": "Air Bike",
+              "es": "Air bike",
+              "qty": "100",
+              "unit": "cal",
+              "img": "Bicycling_Stationary",
+              "imgNote": "Imagen de referencia de bici estática. La air bike también se impulsa con los brazos.",
+              "yt": "assault bike technique",
+              "cues": [
+                "Arranca fuerte pero sostenible: los primeros 20 cal no deben matarte.",
+                "Empuja y jala con los brazos a la vez que pedaleas.",
+                "Divide mentalmente en 4 bloques de 25 cal."
+              ],
+              "alts": [
+                {
+                  "name": "Remo",
+                  "qty": "100 cal",
+                  "img": "Rowing_Stationary",
+                  "why": "Es el reemplazo más directo. Tarda un poco más.",
+                  "needs": [
+                    "remo"
+                  ]
+                },
+                {
+                  "name": "Correr",
+                  "qty": "1,6 km",
+                  "img": "Running_Treadmill",
+                  "why": "Si no hay máquinas: esfuerzo y duración parecidos (≈7–9 min).",
+                  "needs": []
+                }
+              ],
+              "needs": [
+                "air-bike"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "swim",
+      "name": "Natación",
+      "kind": "swim",
+      "bring": [
+        "Aletas (te lo pidió tu instructor)",
+        "Gorro y gafas de natación"
+      ],
+      "effort": {
+        "title": "Sin pulsómetro: cómo saber en qué zona vas",
+        "zones": [
+          {
+            "zone": "Z1 · Recuperación",
+            "bpm": "76–95 lpm",
+            "count15": "19–24",
+            "rpe": "2–3 de 10",
+            "feel": "Muy suave. Podrías nadar así mucho tiempo sin cansarte."
+          },
+          {
+            "zone": "Z3 · Objetivo de hoy",
+            "bpm": "133–152 lpm",
+            "count15": "33–38",
+            "rpe": "6 de 10",
+            "feel": "Firme y sostenido. Respiras más rápido, pero en control. Terminas el 400 cansado, no destrozado."
+          }
+        ],
+        "howto": [
+          "Esfuerzo percibido: califica de 1 a 10 qué tan duro se siente. Es la forma principal de guiarte hoy.",
+          "Si quieres un número: al terminar cada 400, ponte dos dedos en el cuello en los primeros 5 segundos y cuenta los latidos durante 15 s.",
+          "Compara lo que contaste con la columna «en 15 s» (o multiplícalo por 4).",
+          "En el agua el pulso suele salir unos 10 lpm más bajo que en tierra, y baja rápido al parar. Por eso hay que contar enseguida."
+        ]
+      },
+      "blocks": [
+        {
+          "id": "W",
+          "letter": "1",
+          "title": "Calentamiento",
+          "type": "straight",
+          "restAfter": 60,
+          "zone": "Z1",
+          "src": "2 Sets x 10 burbujas x 15\" rest (nariz nariz) · 2 sets x 10 burbujas x 15\" rest (nariz boca) · 4 Sets x 25 mt x 20\" rest - Backstroke · 4 Sets x 25 mt x 20\" rest - 3-3-3 dril · rest 1'",
+          "notes": [
+            "Esfuerzo 2–3 de 10. Al final descansa 1'."
+          ],
+          "exercises": [
+            {
+              "id": "bubbles-nn",
+              "name": "Burbujas nariz-nariz",
+              "es": "Burbujas nariz-nariz",
+              "sets": 2,
+              "qty": "10",
+              "unit": "burbujas",
+              "rest": 15,
+              "img": null,
+              "yt": "swimming bubbles breathing drill",
+              "cues": [
+                "Sumerge la cara y saca todo el aire por la nariz, haciendo burbujas.",
+                "Sal y toma aire por la nariz. Cada burbuja cuenta como 1.",
+                "Ritmo tranquilo: el objetivo es relajar la respiración."
+              ],
+              "alts": []
+            },
+            {
+              "id": "bubbles-nb",
+              "name": "Burbujas nariz-boca",
+              "es": "Burbujas nariz-boca",
+              "sets": 2,
+              "qty": "10",
+              "unit": "burbujas",
+              "rest": 15,
+              "img": null,
+              "yt": "swimming exhale underwater drill",
+              "cues": [
+                "Saca el aire por la nariz bajo el agua.",
+                "Sal y toma aire rápido por la boca, como al nadar crol."
+              ],
+              "alts": []
+            },
+            {
+              "id": "backstroke",
+              "name": "Backstroke",
+              "es": "Espalda",
+              "sets": 4,
+              "qty": "25",
+              "unit": "m",
+              "rest": 20,
+              "img": null,
+              "yt": "backstroke technique beginner",
+              "cues": [
+                "Cabeza quieta, orejas en el agua y mirada al techo.",
+                "Cadera alta y patada desde la cadera.",
+                "El brazo sale recto y entra por el meñique."
+              ],
+              "alts": [
+                {
+                  "name": "Patada de espalda con tabla",
+                  "qty": "4 × 25 m",
+                  "why": "Si la brazada de espalda todavía te descoordina."
+                }
+              ]
+            },
+            {
+              "id": "drill-333",
+              "name": "Drill 3-3-3",
+              "es": "Ejercicio técnico 3-3-3",
+              "sets": 4,
+              "qty": "25",
+              "unit": "m",
+              "rest": 20,
+              "interp": "La forma más común del 3-3-3: 3 brazadas solo con el brazo derecho, 3 solo con el izquierdo y 3 de crol completo, y repites. Si tu instructor lo explicó distinto, sigue su versión.",
+              "img": null,
+              "yt": "3-3-3 freestyle drill",
+              "cues": [
+                "Con un solo brazo, el otro queda estirado al frente.",
+                "Concéntrate en una brazada larga y en respirar hacia el lado del brazo que trabaja.",
+                "Aletas permitidas: te dan estabilidad para el ejercicio."
+              ],
+              "alts": [
+                {
+                  "name": "Nado de alcance",
+                  "qty": "4 × 25 m",
+                  "why": "Una mano espera a la otra al frente. Trabaja lo mismo (brazada larga) y es más fácil de coordinar.",
+                  "yt": "catch up drill freestyle"
+                }
+              ],
+              "ask": "¿El drill 3-3-3 es 3 brazadas con la derecha, 3 con la izquierda y 3 completas?"
+            }
+          ]
+        },
+        {
+          "id": "P",
+          "letter": "2",
+          "title": "Serie principal",
+          "type": "straight",
+          "zone": "Z3",
+          "src": "3 sets x 400 mt x 2' rest - z3 · Nota: Nadar con aletas",
+          "notes": [
+            "Con aletas. Esfuerzo 6 de 10 y el mismo ritmo en los 3.",
+            "Si la piscina tiene reloj, anota cuánto tardas en cada 400: deberían ser parecidos."
+          ],
+          "exercises": [
+            {
+              "id": "main-400",
+              "name": "400 m crol en Z3 con aletas",
+              "es": "400 m crol en Z3 con aletas",
+              "sets": 3,
+              "qty": "400",
+              "unit": "m",
+              "rest": 120,
+              "load": "Aletas",
+              "track": "tiempo",
+              "img": null,
+              "yt": "freestyle swimming with fins technique",
+              "cues": [
+                "16 largos en piscina de 25 m.",
+                "Las aletas son para mantener el ritmo, no para ir más rápido de lo que pide Z3.",
+                "Al terminar cada 400, cuenta el pulso 15 s (ver «Sin pulsómetro»)."
+              ],
+              "alts": [
+                {
+                  "name": "Sin aletas",
+                  "qty": "3 × 300 m",
+                  "why": "Si olvidaste las aletas: misma sensación de esfuerzo en menos distancia, para no alargar la sesión.",
+                  "needs": []
+                }
+              ],
+              "needs": [
+                "aletas"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CD",
+          "letter": "3",
+          "title": "Vuelta a la calma",
+          "type": "once",
+          "zone": "Z1",
+          "src": "Cool down · 1 min y 30 s @ 76–95 bpm (Zone 1)",
+          "notes": [
+            "Viene de los pasos de la app del instructor."
+          ],
+          "exercises": [
+            {
+              "id": "cooldown",
+              "name": "Nado suave",
+              "es": "Nado suave libre",
+              "qty": "1:30",
+              "unit": "min",
+              "timer": 90,
+              "img": null,
+              "yt": "",
+              "cues": [
+                "El estilo que quieras, muy suave (esfuerzo 2 de 10).",
+                "Respira largo y suelta hombros."
+              ],
+              "alts": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

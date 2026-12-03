@@ -63,7 +63,8 @@ jobs:
         run: cp android/app/build/outputs/apk/release/app-release.apk Entreno.apk
 
       - name: Publicar descarga
-        uses: softprops/action-gh-release@v2
+        # Fijada a un commit exacto (v2.6.2) para que nadie pueda cambiar lo que corre aquí
+        uses: softprops/action-gh-release@3bb12739c298aeb8a4eeaf626c5b8d85266b0e65
         with:
           tag_name: app
           name: Entreno (última versión)

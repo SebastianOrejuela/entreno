@@ -466,3 +466,27 @@ textarea { font: inherit; color: inherit; }
 .layer.pool .focus-dose b { font-size: 160px; }
 .layer.pool .focus-actions { grid-template-columns: 1fr; }
 .layer.pool .focus-actions [data-act="f-done"] { min-height: 140px; font-size: 28px; order: -1; }
+
+/* =====================================================================
+   v3 · comida del día e indicaciones en la sesión
+   ===================================================================== */
+.tabs.three { gap: var(--s1); }
+.tabs.three .tab { padding: var(--s2); }
+.tabs.three .tab-name { font-size: 18px; }
+.cues li.avoid { color: var(--accent-text); }
+.kpis.k3 { grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: var(--s1); }
+.kpis.k3 .kpi { padding: var(--s3); }
+.kpis.k3 .kpi .n { font-size: 40px; }
+.kpis.k3 .kpi .v { flex-direction: column; align-items: flex-start; gap: var(--s1); }
+.meals { display: grid; gap: var(--s2); }
+.meal { display: grid; grid-template-columns: 28px 1fr; gap: var(--s3); align-items: start; padding: var(--s4); background: var(--card); text-align: left; width: 100%; }
+.meal:active { background: var(--hover); }
+.meal .box { width: 28px; height: 28px; border: 1px solid var(--line-strong); display: grid; place-items: center; }
+.meal.on .box { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.meal b { display: block; font-weight: 600; font-size: 17px; line-height: 28px; }
+.meal .tx { display: block; font-size: 16px; line-height: 1.45; }
+.meal.on .tx, .meal.on b { color: var(--muted); }
+.notes.card-notes { background: var(--card); padding: var(--s4); }
+.water { margin: 0; display: grid; gap: var(--s1); }
+.water dt { font: 500 12px/1.3 var(--f-mono); color: var(--muted); text-transform: lowercase; margin-top: var(--s2); }
+.water dd { margin: 0; }

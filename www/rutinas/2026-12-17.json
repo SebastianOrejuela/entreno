@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-17",
+  "title": "Activación",
+  "lead": "Una sola sesión, corta.",
+  "guide": [
+    "3 × 8 significa 3 series de 8 repeticiones. El tiempo es el descanso entre series.",
+    "Deja 3 significa terminar la serie cuando todavía podrías hacer 3 más. Así eliges el peso.",
+    "Anota peso, tiempos y esfuerzo. Con eso se ajusta lo siguiente.",
+    "Desde el lunes 14 la carga baja a propósito, para llegar fresco al 20.",
+    "Si la pisada te cambia o una molestia aumenta de una sesión a otra, cambia la carrera por bici y avisa."
+  ],
+  "sessions": [
+    {
+      "id": "activacion",
+      "name": "Activación",
+      "kind": "run",
+      "t": "carrera",
+      "when": "30 min · donde quieras",
+      "blocks": [
+        {
+          "id": "AC",
+          "letter": "",
+          "title": "Trote o bici",
+          "type": "once",
+          "t": "carrera",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "trote-suave",
+              "name": "Trote o bici suave",
+              "es": "Trote o bici suave",
+              "qty": "20",
+              "unit": "min",
+              "cues": [
+                "Muy fácil.",
+                "En los últimos 6 min haz 4 cambios de 20 s a ritmo de carrera, con 60 s suaves."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [],
+              "timer": 1200
+            }
+          ]
+        },
+        {
+          "id": "MO",
+          "letter": "",
+          "title": "Movilidad",
+          "type": "circuit",
+          "t": "otros",
+          "notes": [
+            "2 vueltas, unos 8 minutos."
+          ],
+          "exercises": [
+            {
+              "id": "mov-tobillo",
+              "name": "Rodilla a la pared",
+              "es": "Rodilla a la pared",
+              "qty": "10",
+              "unit": "por lado",
+              "cues": [
+                "Con el talón apoyado. Trabaja el tobillo."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "movilidad de tobillo rodilla a la pared"
+            },
+            {
+              "id": "mov-cadera",
+              "name": "Zancada baja sostenida",
+              "es": "Zancada baja sostenida",
+              "qty": "10",
+              "unit": "por lado",
+              "cues": [
+                "Trabaja la cadera."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "zancada baja movilidad de cadera"
+            },
+            {
+              "id": "mov-torso",
+              "name": "Rotación de torso en cuatro apoyos",
+              "es": "Rotación de torso en cuatro apoyos",
+              "qty": "10",
+              "unit": "por lado",
+              "cues": [
+                "Trabaja la espalda alta."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "rotación torácica en cuatro apoyos"
+            }
+          ],
+          "sets": 2
+        }
+      ]
+    }
+  ],
+  "food": {
+    "title": "Día suave",
+    "kcal": 3150,
+    "carb": 400,
+    "prot": 170,
+    "meals": [
+      {
+        "id": "desayuno",
+        "name": "Desayuno",
+        "text": "3 huevos, 2 arepas medianas, 1 banano y 1 vaso de leche"
+      },
+      {
+        "id": "media-manana",
+        "name": "Media mañana",
+        "text": "1 pocillo de yogur griego (200 g), ½ taza de avena y 1 banano"
+      },
+      {
+        "id": "almuerzo",
+        "name": "Almuerzo",
+        "text": "150 g de pollo, carne o pescado (una palma y media), 2 tazas de arroz, ½ taza de fríjol o lenteja, ½ plátano maduro, ensalada y ¼ de aguacate"
+      },
+      {
+        "id": "cena",
+        "name": "Cena",
+        "text": "130 g de proteína, 1½ tazas de arroz o 3 papas medianas, y verduras"
+      },
+      {
+        "id": "dormir",
+        "name": "Antes de dormir",
+        "text": "1 vaso de leche"
+      },
+      {
+        "id": "creatina",
+        "name": "Creatina",
+        "text": "3–5 g, la que ya vienes tomando. No empieces nada nuevo esta semana"
+      }
+    ],
+    "notes": [
+      "Igual que el día de entreno, pero sin la merienda. Si tienes hambre, cómetela: 1 bocadillo y 1 banano.",
+      "Cocina con unas 2 cucharadas de aceite en todo el día.",
+      "Medidas ya cocinadas y cifras aproximadas. En semana de carrera no se recorta comida."
+    ],
+    "water": [
+      {
+        "k": "Antes de entrenar",
+        "v": "460–920 ml, entre 2 y 4 h antes."
+      },
+      {
+        "k": "Entrenando",
+        "v": "0,4–0,8 litros por hora, según el calor."
+      },
+      {
+        "k": "Después",
+        "v": "1,25–1,5 litros por cada kilo que hayas perdido."
+      }
+    ]
+  }
+}

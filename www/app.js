@@ -96,6 +96,8 @@
     play: ti('<path d="M7 4v16l13 -8z"/>', 18),
     video: ti('<path d="M2 8a4 4 0 0 1 4 -4h12a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-12a4 4 0 0 1 -4 -4v-8z"/><path d="M10 9l5 3l-5 3z"/>', 18),
     check: ti('<path d="M5 12l5 5l10 -10"/>', 18),
+    run: ti('<circle cx="13" cy="4" r="1"/><path d="M4 17l5 1l.75 -1.5"/><path d="M15 21v-4l-4 -3l1 -6"/><path d="M7 12v-3l5 -1l3 3l3 1"/>', 28),
+    food: ti('<path d="M19 3v12h-5c-.023 -3.681 .184 -7.406 5 -12zm0 12v6h-1v-3m-10 -14v17m-3 -17v3a3 3 0 1 0 6 0v-3"/>', 28),
     list: ti('<path d="M9 6h11"/><path d="M9 12h11"/><path d="M9 18h11"/><path d="M5 6v.01"/><path d="M5 12v.01"/><path d="M5 18v.01"/>'),
     refresh: ti('<path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4"/><path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4"/>'),
     moon: ti('<path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"/>'),
@@ -106,6 +108,9 @@
     save: ti('<path d="M6 4h10l4 4v10a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2"/><path d="M12 14m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/><path d="M14 4l0 4l-6 0l0 -4"/>'),
     chart: ti('<path d="M3 21h18"/><path d="M6 21v-7h3v7"/><path d="M11 21v-12h3v12"/><path d="M16 21v-16h3v16"/>')
   };
+
+  ICON.bike = ICON.run;
+  ICON.rest = ICON.moon;
 
   // =====================================================================
   // Imágenes y videos
@@ -178,6 +183,10 @@
       }
       store.set('idx', idx);
       S.index = mergeIdx(S.index, idx);
+      try {
+        const v = await fetchJSON(base + '../version.json?t=' + Date.now(), { cache: 'no-store' });
+        if (NATIVE && v.v > (CFG.version || 0) && !S.update) { S.update = true; renderMain(); }
+      } catch (e) { /* sin dato de versión */ }
       if (fresh && (!S.date || !S.routine)) await selectDate(pickDefaultDate());
       else if (changedCurrent) await selectDate(S.date);
       else renderHeader();
@@ -191,8 +200,8 @@
     if (!S.index.length) return null;
     const t = todayStr();
     if (S.index.some((r) => r.date === t)) return t;
-    const past = S.index.filter((r) => r.date <= t);
-    return (past.length ? past[past.length - 1] : S.index[0]).date;
+    const next = S.index.find((r) => r.date > t);
+    return (next || S.index[S.index.length - 1]).date;
   }
 
   // =====================================================================
@@ -200,7 +209,7 @@
   // =====================================================================
   function normProg(p) {
     p = p || {};
-    return { done: p.done || {}, swaps: p.swaps || {}, watches: p.watches || {}, collapsed: p.collapsed || {}, sets: p.sets || {}, meta: p.meta || {}, qs: p.qs || {}, recs: p.recs || {} };
+    return { done: p.done || {}, swaps: p.swaps || {}, watches: p.watches || {}, collapsed: p.collapsed || {}, sets: p.sets || {}, meta: p.meta || {}, qs: p.qs || {}, recs: p.recs || {}, food: p.food || {} };
   }
   const loadProg = (date) => normProg(store.get('p:' + date, null));
   const saveProg = () => store.set('p:' + S.date, S.prog);
@@ -218,7 +227,11 @@
     if (b.type === 'rounds' || b.type === 'fortime') return 'hibrido';
     return 'fuerza';
   }
-  const sessionKind = (s) => (s.kind === 'swim' ? 'carrera' : 'fuerza');
+  const sessionKind = (s) => s.t || (s.kind === 'swim' ? 'carrera' : 'fuerza');
+  // Alimentación del día (pestaña "Comida")
+  const FOOD = 'comida';
+  const inFood = () => !!(S.routine && S.routine.food && S.sessionId === FOOD);
+  const foodCount = () => { const m = S.routine.food.meals; return { done: m.filter((x) => S.prog.food[x.id]).length, total: m.length }; };
 
   function setsFor(b, ex) {
     if (b.type === 'circuit' || b.type === 'rounds') return b.sets || 1;
@@ -232,7 +245,10 @@
     if (b.type === 'circuit' || b.type === 'rounds') {
       const n = b.sets || 1;
       for (let r = 1; r <= n; r++) {
-        exs.forEach((ex) => push(ex, r, n));
+        exs.forEach((ex, i) => {
+          push(ex, r, n);
+          if (b.restEx && i < exs.length - 1) out.push({ t: 'rest', sec: b.restEx, label: 'descanso' });
+        });
         if (b.type === 'circuit' && r < n && b.rest) out.push({ t: 'rest', sec: b.rest, label: `descanso ${pad(r)}/${pad(n)}` });
       }
     } else if (b.type === 'straight') {
@@ -294,6 +310,8 @@
     const m = String(e.qty).match(/^([\d.,:/×x\s]+?)\s+(.*)$/);
     return m ? { big: m[1].trim(), small: m[2] } : { big: e.qty, small: '' };
   }
+  const doseBig = (b, ex, d) => (b.type === 'straight' && ex.sets > 1 ? `${ex.sets}×${d.big}` : d.big);
+  const cuesHtml = (list) => `<ul class="cues">${list.map((c) => `<li${/^Evita:/.test(c) ? ' class="avoid"' : ''}>${esc(c)}</li>`).join('')}</ul>`;
   function altTag(e) {
     if (!e.alt) return e.lacking.length ? `<span class="tag alt">falta: ${esc(e.lacking.map((n) => EQUIP_NAME[n] || n).join(', ').toLowerCase())}</span>` : '';
     return `<span class="tag alt">${e.auto ? `auto · sin ${esc(e.auto.map((n) => EQUIP_NAME[n] || n).join(', ').toLowerCase())}` : 'alternativa'}</span>`;
@@ -517,8 +535,8 @@
     const endTxt = `${pad(end.getHours())}:${pad(end.getMinutes())}:${pad(end.getSeconds())}`;
     try {
       await LN.schedule({ notifications: [
-        { id: NOTIF_LIVE, title: `Descanso · termina a las ${endTxt}`, body: S.timer.next ? 'Siguiente: ' + S.timer.next : 'Descansando', channelId: 'descanso-curso', ongoing: true, autoCancel: false },
-        { id: NOTIF_END, title: 'Descanso terminado', body: S.timer.next ? 'Siguiente: ' + S.timer.next : 'A trabajar', channelId: 'descanso', schedule: { at: end, allowWhileIdle: true } }
+        { id: NOTIF_LIVE, title: `${S.timer.work ? S.timer.label : 'Descanso'} · termina a las ${endTxt}`, body: S.timer.next ? 'Siguiente: ' + S.timer.next : (S.timer.work ? 'En curso' : 'Descansando'), channelId: 'descanso-curso', ongoing: true, autoCancel: false },
+        { id: NOTIF_END, title: S.timer.work ? 'Tiempo cumplido' : 'Descanso terminado', body: S.timer.next ? 'Siguiente: ' + S.timer.next : (S.timer.work ? S.timer.label : 'A trabajar'), channelId: 'descanso', schedule: { at: end, allowWhileIdle: true } }
       ] });
     } catch (e) { /* sin notificación: queda el aviso dentro de la app */ }
   }
@@ -529,8 +547,8 @@
     if (delivered) { try { await LN.removeAllDeliveredNotifications(); } catch (e) { /* nada */ } }
   }
   let lastCue = null;
-  function startRest(sec, label, next, ctx) {
-    S.timer = { endAt: Date.now() + sec * 1000, dur: sec * 1000, label, next, ctx: ctx || null, ended: false };
+  function startRest(sec, label, next, ctx, work) {
+    S.timer = { endAt: Date.now() + sec * 1000, dur: sec * 1000, label, next, ctx: ctx || null, work: !!work, ended: false };
     lastCue = null;
     store.set('timer', S.timer);
     scheduleNotif();
@@ -670,9 +688,13 @@
     $('#routineTitle').textContent = S.routine.title || 'Entrenamiento';
     $('#tabs').innerHTML = S.routine.sessions.map((s) => {
       const c = sessionCount(s);
-      const sel = s.id === session().id;
+      const sel = !inFood() && s.id === session().id;
       return `<button class="tab" role="tab" aria-selected="${sel}" data-act="session" data-sid="${s.id}"><span class="tsq" data-t="${sessionKind(s)}"></span><span class="tab-name disp">${esc(s.name)}</span><span class="tab-count">${isDone(c) ? 'ok' : count(c)}</span></button>`;
-    }).join('');
+    }).join('') + (S.routine.food ? (() => {
+      const c = foodCount();
+      return `<button class="tab" role="tab" aria-selected="${inFood()}" data-act="session" data-sid="${FOOD}"><span class="tsq" data-t="descanso" style="box-shadow:inset 0 0 0 1px var(--muted)"></span><span class="tab-name disp">Comida</span><span class="tab-count">${isDone(c) ? 'ok' : count(c)}</span></button>`;
+    })() : '');
+    $('#tabs').classList.toggle('three', $('#tabs').children.length > 2);
   }
   // Encabezado compacto al bajar (con margen para que no titile)
   let compact = false;
@@ -693,7 +715,7 @@
       case 'circuit': return `${pad(b.sets)} ${n > 2 ? 'vueltas' : 'series'}${rest}`;
       case 'rounds': return `${pad(b.sets)} rondas · por tiempo`;
       case 'fortime': return 'por tiempo';
-      case 'straight': return 'series · descanso corto';
+      case 'straight': return n > 1 ? `${pad(n)} ejercicios · por series` : 'por series';
       default: return '';
     }
   }
@@ -713,21 +735,49 @@
       main.innerHTML = '<div class="empty">// 404<br>// todavía no hay rutinas<br>// manda las capturas de tu instructor</div>';
       return;
     }
+    if (inFood()) { main.innerHTML = updateCard() + foodView(S.routine.food); return; }
     const s = session();
-    let h = heroCard(s);
+    let h = updateCard() + heroCard(s);
     if (s.bring && s.bring.length) h += `<div class="bring"><span class="lbl">// lleva</span>${s.bring.map((x) => `<span class="pill">${esc(x)}</span>`).join('')}</div>`;
     h += questionsCard(s);
     if (s.effort) h += effortCard(s.effort);
     h += s.blocks.map((b, i) => blockCard(b, s, i)).join('');
+    h += guideCard(S.routine.guide);
     main.innerHTML = h;
     tick();
+  }
+  function updateCard() {
+    if (!S.update) return '';
+    return `<section class="card"><span class="lbl">// hay una versión nueva de la app</span><span class="hint">Descárgala e instálala encima. Tu progreso se queda.</span><a class="btn" href="${esc(CFG.apkUrl)}"${extLink}>Actualizar</a></section>`;
+  }
+  function guideCard(g) {
+    if (!g || !g.length) return '';
+    return `<section class="card"><details data-keep="guide"${S.openDetails.has('guide') ? ' open' : ''}><summary>cómo leer el plan</summary><ul class="howto">${g.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></details></section>`;
+  }
+
+  // =====================================================================
+  // Comida del día
+  // =====================================================================
+  function foodView(fd) {
+    const c = foodCount();
+    const next = fd.meals.find((m) => !S.prog.food[m.id]);
+    const kp = (label, v, unit) => (v == null ? '' : `<div class="kpi"><span class="lbl">// ${label}</span><span class="v"><span class="n disp">${esc(String(v).replace(/\B(?=(\d{3})+$)/g, '.'))}</span><span class="u">${unit}</span></span></div>`);
+    return `<section class="card hero"><span class="lbl">// comida del día · cifras aproximadas</span><h2 class="disp">${esc(fd.title)}</h2>
+        <div class="bar"><i style="width:${c.total ? (c.done / c.total) * 100 : 0}%"></i></div></section>
+      <div class="kpis k3">${kp('energía', fd.kcal, 'kcal')}${kp('carbo', fd.carb, 'g')}${kp('proteína', fd.prot, 'g')}</div>
+      <div class="meals">${fd.meals.map((m) => {
+        const on = !!S.prog.food[m.id];
+        return `<button class="meal${on ? ' on' : ''}${m === next ? ' brk' : ''}" data-act="meal" data-meal="${esc(m.id)}" aria-pressed="${on}"><span class="box">${on ? ICON.check : ''}</span><span><b>${esc(m.name)}</b><span class="tx">${esc(m.text)}</span></span></button>`;
+      }).join('')}</div>
+      ${fd.notes && fd.notes.length ? `<ul class="notes card-notes">${fd.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}
+      ${fd.water && fd.water.length ? `<section class="card"><div class="sec-head"><span class="lbl">// hidratación</span><h2 class="disp">Agua</h2></div><dl class="water">${fd.water.map((w) => `<dt>${esc(w.k)}</dt><dd>${esc(w.v)}</dd>`).join('')}</dl></section>` : ''}`;
   }
 
   function heroCard(s) {
     const c = sessionCount(s);
     const m = S.prog.meta[s.id] || {};
     const pct = c.total ? (c.done / c.total) * 100 : 0;
-    const head = `<span class="lbl">// ${esc(s.name.toLowerCase())} · ${pad(s.blocks.length)} bloques · ${pad(c.total)} pasos</span>`;
+    const head = `<span class="lbl">// ${esc(s.name.toLowerCase())} · ${s.when ? esc(s.when) : `${pad(s.blocks.length)} bloques · ${pad(c.total)} pasos`}</span>`;
     if (isDone(c)) {
       return `<section class="card hero">${head}
         <h2 class="disp">Sesión completa</h2>
@@ -746,7 +796,8 @@
       <h2 class="disp">${started ? 'Sigue' : 'Empieza'}: ${esc(nextB.title)}</h2>
       ${ne ? `<span class="lbl">// ${esc(ne.name.toLowerCase())}${nextStep.sets > 1 ? ` · serie ${pad(nextStep.set)}` : ''}${m.start ? ` · llevas <span data-sess-time="${s.id}">${fmtClock(Date.now() - m.start)}</span>` : ''}</span>` : ''}
       <div class="bar"><i style="width:${pct}%"></i></div>
-      <button class="btn primary" data-act="start" data-sid="${s.id}">${ICON.play}${started ? 'Continuar entrenamiento' : 'Empezar entrenamiento'}</button>
+      <button class="btn primary" data-act="start" data-sid="${s.id}">${ICON.play}${esc(s.cta || (started ? 'Continuar entrenamiento' : 'Empezar entrenamiento'))}</button>
+      ${S.routine.lead ? `<span class="hint">${esc(S.routine.lead)}</span>` : ''}
     </section>`;
   }
 
@@ -802,7 +853,7 @@
         <div class="block-foot">
           <button class="mini" data-act="start-block" data-sid="${b._sid}" data-block="${esc(b.id)}">${ICON.play} ${done ? 'repasar' : 'empezar aquí'}</button>
         </div>
-        <details class="src"><summary>texto original del instructor</summary><p>${esc(b.src || '')}</p></details>
+        ${b.src ? `<details class="src"><summary>texto original del instructor</summary><p>${esc(b.src)}</p></details>` : ''}
       </div>
     </article>`;
   }
@@ -823,7 +874,7 @@
     return `<button class="exc${doneN === n ? ' done' : ''}" data-act="detail" data-sid="${b._sid}" data-block="${esc(b.id)}" data-ex="${esc(ex.id)}">
       <span class="thumb">${thumbHtml(e.img, s.kind)}</span>
       <span class="nm"><b>${esc(e.name)}</b>${e.sub ? `<small class="sub">${esc(e.sub)}</small>` : ''}${logs.length ? `<span class="prog">${esc(logs.map(fmtLog).join(' · '))}</span>` : ''}${tags.length ? `<span class="tags">${tags.join('')}</span>` : ''}</span>
-      <span class="ds"><span class="n disp">${esc(d.big)}</span>${small ? `<small class="sub">${esc(small)}</small>` : ''}${prog ? `<span class="prog">${esc(prog)}</span>` : ''}</span>
+      <span class="ds"><span class="n disp">${esc(doseBig(b, ex, d))}</span>${small ? `<small class="sub">${esc(small)}</small>` : ''}${prog ? `<span class="prog">${esc(prog)}</span>` : ''}</span>
     </button>`;
   }
 
@@ -833,9 +884,9 @@
     const t = S.timer;
     dock.hidden = !t || !!S.focus;
     if (!t) return;
-    $('#dockLabel').textContent = t.ended ? '// descanso terminado' : `// ${t.label || 'descanso'}`;
+    $('#dockLabel').textContent = t.ended ? (t.work ? '// tiempo cumplido' : '// descanso terminado') : `// ${t.label || 'descanso'}`;
     $('#dockNext').textContent = t.next ? `siguiente: ${t.next}` : '';
-    $('#dockSkip').textContent = t.ended ? 'Listo' : 'Saltar';
+    $('#dockSkip').textContent = t.ended ? 'Listo' : (t.work ? 'Parar' : 'Saltar');
     if (t.ended) { $('#dockTime').textContent = '00:00'; $('#dockBar').style.width = '100%'; }
     tick();
   }
@@ -886,7 +937,7 @@
         ${e.alt ? `<div class="callout"><span class="lbl">// ${e.auto ? 'cambiado solo: falta equipo' : 'usando alternativa'}</span><span>Haces «${esc(e.name)}» en lugar de «${esc(ex.es || ex.name)}».</span><div><button class="mini" data-act="swap" data-alt="-1">usar el original</button></div></div>` : ''}
         ${!e.alt && e.lacking.length ? `<div class="callout"><span class="lbl">// falta equipo</span><span>Marcaste que no tienes ${esc(e.lacking.map((x) => EQUIP_NAME[x]).join(', ').toLowerCase())}. Elige una alternativa abajo.</span></div>` : ''}
         ${!e.alt && ex.interp ? `<div class="callout"><span class="lbl">// interpretado</span><span>${esc(ex.interp)}</span></div>` : ''}
-        <div><span class="lbl">// ${e.alt ? 'por qué sirve' : 'técnica'}</span><ul class="cues">${e.cues.map((c) => `<li>${esc(c)}</li>`).join('')}</ul></div>
+        <div><span class="lbl">// ${e.alt ? 'por qué sirve' : 'técnica'}</span>${cuesHtml(e.cues)}</div>
         ${e.yt || hasVid ? `<a class="btn" href="${esc(e.alt ? yt(e.yt) : videoFor(ex, e.yt))}"${extLink}>${ICON.video} ${!e.alt && hasVid ? 'Video de tu instructor' : 'Ver video'}</a>` : ''}
         ${e.track ? `<div class="loglist"><span class="lbl">// registro</span>
           ${today.length ? today.map(([k, v]) => `<span>hoy ${pad(k)} · ${esc(fmtLog(v))}${S.prog.recs[keyOf(b, ex, k)] ? ' · récord' : ''}</span>`).join('') : '<span class="muted">hoy · sin registrar (se anota en la sesión)</span>'}
@@ -998,13 +1049,13 @@
   function restView(t) {
     return `<div class="rest-view">
       <div class="rest-plate">
-        <span class="lbl">${t.ended ? '// descanso terminado' : `// ${esc(t.label || 'descanso')}`}</span>
+        <span class="lbl">${t.ended ? (t.work ? '// tiempo cumplido' : '// descanso terminado') : `// ${esc(t.label || 'descanso')}`}</span>
         <div class="t disp" data-rest-time>${t.ended ? '00:00' : fmtRestClock(t.endAt - Date.now())}</div>
-        ${t.ended ? '<span class="lbl">a trabajar</span>' : ''}
+        ${t.ended ? `<span class="lbl">${t.work ? 'marca hecho' : 'a trabajar'}</span>` : ''}
       </div>
       ${t.next ? `<div class="nxt"><span class="lbl">// siguiente</span><b>${esc(t.next)}</b></div>` : ''}
       <div class="row"><button class="btn" data-act="rest-minus">−15</button><button class="btn" data-act="rest-plus">+15</button></div>
-      <button class="btn" data-act="rest-skip">${t.ended ? 'Listo' : 'Saltar descanso'}</button>
+      <button class="btn" data-act="rest-skip">${t.ended ? 'Listo' : (t.work ? 'Detener' : 'Saltar descanso')}</button>
     </div>`;
   }
   function introView(b, s, bi) {
@@ -1019,7 +1070,7 @@
       ${notes}${timeNote}${watchNote}
       <div class="exc-list">${b.exercises.map((ex) => {
         const e = eff(b, ex); const d = doseParts(e);
-        return `<div class="exc" style="grid-template-columns:1fr auto"><span class="nm"><b>${esc(e.name)}</b>${e.load ? `<small class="sub">${esc(e.load)}</small>` : ''}${altTag(e) ? `<span class="tags">${altTag(e)}</span>` : ''}</span><span class="ds"><span class="n disp">${esc(d.big)}</span><small class="sub">${esc(d.small)}</small></span></div>`;
+        return `<div class="exc" style="grid-template-columns:1fr auto"><span class="nm"><b>${esc(e.name)}</b>${e.load ? `<small class="sub">${esc(e.load)}</small>` : ''}${altTag(e) ? `<span class="tags">${altTag(e)}</span>` : ''}</span><span class="ds"><span class="n disp">${esc(doseBig(b, ex, d))}</span><small class="sub">${esc(d.small)}</small></span></div>`;
       }).join('')}</div>
       <button class="btn primary" data-act="intro-go">${ICON.play}${c.done ? 'Continuar bloque' : 'Empezar bloque'}</button>
       <button class="btn" data-act="intro-skip">Saltar bloque</button>
@@ -1042,6 +1093,8 @@
     let mainBtn = done ? `${ICON.check} Seguir` : 'Hecho';
     if (b.type === 'fortime' && !done) { const w = W(b); mainBtn = !w.startAt && !w.acc ? `${ICON.play} Iniciar` : 'Terminé'; }
     const prevOk = flowPrev(f, S.focus.i) !== S.focus.i;
+    const cues = e.cues.length ? `<div><span class="lbl">// ${e.alt ? 'por qué sirve' : 'cómo hacerlo'}</span>${cuesHtml(e.cues)}</div>` : '';
+    const cuesTop = !e.img || !e.track; // si no hay nada que anotar, las indicaciones van antes del botón
     return `<div class="focus-stage">
       ${tag}
       ${b.type === 'rounds' || b.type === 'fortime' ? watchHtml(b, true) : ''}
@@ -1050,6 +1103,7 @@
       <div><h2 class="focus-name disp">${esc(e.name)}</h2>${e.sub ? `<div class="sub focus-sub">${esc(e.sub)}</div>` : ''}${altTag(e) ? `<div class="tags" style="margin-top:8px">${altTag(e)}</div>` : ''}</div>
       <div class="focus-dose"><b class="disp">${esc(d.big)}</b><span>${esc(d.small)}</span></div>
       ${e.load ? `<div class="focus-load">${esc(e.load)}</div>` : ''}
+      ${cuesTop ? cues : ''}
       ${calcHtml(ex)}
       ${logInputs(b, ex, cur.set)}
       ${ex.timer ? `<button class="btn" data-act="ex-timer" data-sid="${b._sid}" data-block="${esc(b.id)}" data-ex="${esc(ex.id)}">${ICON.play} Cronómetro ${fmtClock(ex.timer * 1000)}</button>` : ''}
@@ -1062,6 +1116,7 @@
         <a class="mini" href="${esc(e.alt ? yt(e.yt) : videoFor(ex, e.yt))}"${extLink}>${ICON.video} video</a>
       </div>
       <div class="lbl">// después: ${esc(after.toLowerCase())}</div>
+      ${cuesTop ? '' : cues}
     </div>`;
   }
   function watchHtml(b, big) {
@@ -1192,6 +1247,7 @@
         if (bits.length) L.push(`   - ${e.alt ? '' : (ex.es || ex.name) + ': '}${bits.join(' · ')}`);
       });
     });
+    if (S.routine.food) { const fc = foodCount(); L.push(''); L.push(`Comidas del día: ${fc.done}/${fc.total}`); }
     if (m.note) { L.push(''); L.push(`Cómo me sentí: ${m.note}`); }
     const open = questionsOf(s).filter((q) => !S.prog.qs[q.id]);
     if (open.length) {
@@ -1416,7 +1472,7 @@
       ${S.routine ? (confirmReset
         ? `<div class="confirm"><b>¿Borrar el progreso de este día?</b><span class="hint">Se desmarcan las series, se reinician los cronómetros y se borran los registros de hoy.</span><div class="row"><button class="btn" data-act="menu">Cancelar</button><button class="btn primary" data-act="reset-day">Borrar</button></div></div>`
         : `<button class="menu-item" data-act="reset-ask"><span>Reiniciar progreso de este día<small>desmarca todas las series</small></span>${ICON.reset}</button>`) : ''}
-      <div class="lbl" style="padding:8px 0">// imágenes: free-exercise-db (dominio público)<br>// los videos se abren en youtube<br>// entreno v2.0</div>
+      <div class="lbl" style="padding:8px 0">// imágenes: free-exercise-db (dominio público)<br>// los videos se abren en youtube<br>// entreno v${CFG.version || ''}</div>
     </div>`);
   }
   function openEquip() {
@@ -1572,7 +1628,7 @@
     S.date = date;
     S.routine = date ? await loadRoutine(date) : null;
     if (S.routine) {
-      if (!S.routine.sessions.some((s) => s.id === S.sessionId)) S.sessionId = S.routine.sessions[0].id;
+      if (!inFood() && !S.routine.sessions.some((s) => s.id === S.sessionId)) S.sessionId = S.routine.sessions[0].id;
       S.prog = loadProg(date);
     }
     renderAll();
@@ -1595,13 +1651,14 @@
       case 'date': if (t.dataset.date !== S.date) selectDate(t.dataset.date); break;
       case 'session': S.sessionId = t.dataset.sid; store.set('session', S.sessionId); renderAll(); window.scrollTo(0, 0); break;
       case 'collapse': { const k = bkey(b); S.prog.collapsed[k] = !S.prog.collapsed[k]; saveProg(); renderMain(); break; }
+      case 'meal': { const id = t.dataset.meal; if (S.prog.food[id]) delete S.prog.food[id]; else { S.prog.food[id] = Date.now(); buzz(30); } saveProg(); renderHeader(); renderMain(); break; }
       case 'start': openFocus(t.dataset.sid); break;
       case 'start-block': openFocus(t.dataset.sid, { block: t.dataset.block }); break;
       case 'summary': openFocus(t.dataset.sid, { summary: true }); break;
       case 'intro-go': introGo(); break;
       case 'intro-skip': introSkip(); break;
       case 'q': { const id = t.dataset.q; if (S.prog.qs[id]) delete S.prog.qs[id]; else S.prog.qs[id] = true; saveProg(); renderMain(); break; }
-      case 'ex-timer': { const ex = b.exercises.find((x) => x.id === t.dataset.ex); startRest(ex.timer, eff(b, ex).name.toLowerCase(), 'terminaste este ejercicio', { sid: b._sid, block: b.id }); break; }
+      case 'ex-timer': { const ex = b.exercises.find((x) => x.id === t.dataset.ex); startRest(ex.timer, eff(b, ex).name, '', { sid: b._sid, block: b.id }, true); break; }
       case 'detail': openDetail(t.dataset.sid, t.dataset.block, t.dataset.ex); break;
       case 'close-detail': closeDetail(); renderAll(); break;
       case 'swap': {

@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-13",
+  "title": "Río Cali 10K",
+  "lead": "Día duro: Río Cali y hockey. No hay gimnasio.",
+  "guide": [
+    "3 × 8 significa 3 series de 8 repeticiones. El tiempo es el descanso entre series.",
+    "Deja 3 significa terminar la serie cuando todavía podrías hacer 3 más. Así eliges el peso.",
+    "Anota peso, tiempos y esfuerzo. Con eso se ajusta lo siguiente.",
+    "Desde el lunes 14 la carga baja a propósito, para llegar fresco al 20.",
+    "Si la pisada te cambia o una molestia aumenta de una sesión a otra, cambia la carrera por bici y avisa."
+  ],
+  "sessions": [
+    {
+      "id": "carrera",
+      "name": "Carrera",
+      "kind": "run",
+      "t": "carrera",
+      "when": "mañana · salida listada a las 6:00",
+      "blocks": [
+        {
+          "id": "C",
+          "letter": "",
+          "title": "Calentamiento",
+          "type": "straight",
+          "t": "otros",
+          "notes": [
+            "Unos 12 minutos. Termina 5 min antes de la salida.",
+            "Confirma la hora de salida de la 10K."
+          ],
+          "exercises": [
+            {
+              "id": "cal-trote",
+              "name": "Trote muy suave",
+              "es": "Trote muy suave",
+              "qty": "8",
+              "unit": "min",
+              "cues": [
+                "Muy fácil."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [],
+              "sets": 1,
+              "timer": 480
+            },
+            {
+              "id": "cal-acel",
+              "name": "Aceleraciones",
+              "es": "Aceleraciones",
+              "qty": "60",
+              "unit": "m",
+              "cues": [
+                "Con 40 s caminando entre cada una."
+              ],
+              "img": null,
+              "alts": [],
+              "sets": 4,
+              "rest": 40
+            }
+          ]
+        },
+        {
+          "id": "K",
+          "letter": "",
+          "title": "Tus 10K",
+          "type": "once",
+          "t": "carrera",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "rio-cali-10k",
+              "name": "10K controlada",
+              "es": "10K controlada",
+              "qty": "10",
+              "unit": "km",
+              "cues": [
+                "Todos los km entre 5:15 y 5:25. Debes poder decir frases cortas.",
+                "Si llegas entero al km 8, baja a 5:05 en los dos últimos.",
+                "Evita: convertirla en competencia contra tus amigos."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [],
+              "load": "52:30–54:10",
+              "track": "tiempo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hockey",
+      "name": "Hockey",
+      "kind": "hockey",
+      "t": "otros",
+      "when": "después · 2 o 3 partidos",
+      "blocks": [
+        {
+          "id": "H",
+          "letter": "",
+          "title": "Partidos",
+          "type": "once",
+          "t": "otros",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "hockey-partidos",
+              "name": "Partidos de hockey",
+              "es": "Partidos de hockey",
+              "qty": "2–3",
+              "unit": "partidos",
+              "cues": [
+                "Entre partidos: bebe a sorbos y come 1 bocadillo o 1 banano.",
+                "Cambios cortos: sal a descansar antes de fundirte."
+              ],
+              "img": null,
+              "alts": []
+            },
+            {
+              "id": "hockey-calma",
+              "name": "Vuelta a la calma",
+              "es": "Vuelta a la calma",
+              "qty": "5",
+              "unit": "min",
+              "cues": [
+                "Suave. Después, comida completa dentro de las 2 h siguientes."
+              ],
+              "img": null,
+              "alts": [],
+              "timer": 300
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "food": {
+    "title": "Río Cali y hockey",
+    "kcal": 3950,
+    "carb": 610,
+    "prot": 175,
+    "meals": [
+      {
+        "id": "antes-correr",
+        "name": "4:45 a. m.",
+        "text": "2 tajadas de pan con 2 cucharadas de miel y 1 banano. Agua: 400–500 ml a sorbos"
+      },
+      {
+        "id": "tras-correr",
+        "name": "Tras correr",
+        "text": "3 huevos, 2 arepas, 1 pocillo de yogur griego, 1 banano y 1 vaso de jugo"
+      },
+      {
+        "id": "entre-partidos",
+        "name": "Entre partidos",
+        "text": "2 bocadillos y 1 banano, repartidos"
+      },
+      {
+        "id": "almuerzo",
+        "name": "Almuerzo",
+        "text": "150 g de proteína, 2½ tazas de arroz, ½ taza de fríjol, ½ plátano maduro, ensalada y ¼ de aguacate. Si juegas enseguida, deja el fríjol para la noche"
+      },
+      {
+        "id": "cena",
+        "name": "Cena",
+        "text": "130 g de proteína, 2 tazas de arroz y verduras"
+      },
+      {
+        "id": "dormir",
+        "name": "Antes de dormir",
+        "text": "1 vaso de leche con ½ taza de avena"
+      },
+      {
+        "id": "creatina",
+        "name": "Creatina",
+        "text": "3–5 g, la que ya vienes tomando. No empieces nada nuevo esta semana"
+      }
+    ],
+    "notes": [
+      "Medidas ya cocinadas y cifras aproximadas. En semana de carrera no se recorta comida."
+    ],
+    "water": [
+      {
+        "k": "Antes de entrenar",
+        "v": "460–920 ml, entre 2 y 4 h antes."
+      },
+      {
+        "k": "Entrenando",
+        "v": "0,4–0,8 litros por hora, según el calor."
+      },
+      {
+        "k": "Después",
+        "v": "1,25–1,5 litros por cada kilo que hayas perdido."
+      }
+    ]
+  }
+}

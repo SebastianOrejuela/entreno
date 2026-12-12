@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-20",
+  "title": "Hyathlon",
+  "lead": "Salir controlado, terminar fuerte.",
+  "guide": [
+    "3 × 8 significa 3 series de 8 repeticiones. El tiempo es el descanso entre series.",
+    "Deja 3 significa terminar la serie cuando todavía podrías hacer 3 más. Así eliges el peso.",
+    "Anota peso, tiempos y esfuerzo. Con eso se ajusta lo siguiente.",
+    "Desde el lunes 14 la carga baja a propósito, para llegar fresco al 20.",
+    "Si la pisada te cambia o una molestia aumenta de una sesión a otra, cambia la carrera por bici y avisa."
+  ],
+  "sessions": [
+    {
+      "id": "antes",
+      "name": "Antes",
+      "kind": "rest",
+      "t": "otros",
+      "when": "cuenta hacia atrás desde tu hora de salida",
+      "blocks": [
+        {
+          "id": "P",
+          "letter": "",
+          "title": "Cuenta regresiva",
+          "type": "once",
+          "t": "otros",
+          "notes": [
+            "Confirma tu hora de salida.",
+            "Prohibido en carrera: audífonos, celular, magnesio propio y agua o ayuda del público."
+          ],
+          "exercises": [
+            {
+              "id": "hy-desayuno",
+              "name": "Desayuno y agua",
+              "es": "Desayuno y agua",
+              "qty": "3",
+              "unit": "h antes",
+              "cues": [
+                "2 arepas con 2 cucharadas de miel, 1 banano y 2 huevos.",
+                "500–700 ml de agua a sorbos."
+              ],
+              "img": null,
+              "alts": []
+            },
+            {
+              "id": "hy-trote",
+              "name": "Trote y aceleraciones",
+              "es": "Trote y aceleraciones",
+              "qty": "40",
+              "unit": "min antes",
+              "cues": [
+                "10 min de trote suave y 3 aceleraciones."
+              ],
+              "img": null,
+              "alts": []
+            },
+            {
+              "id": "hy-activar",
+              "name": "Activación",
+              "es": "Activación",
+              "qty": "20",
+              "unit": "min antes",
+              "cues": [
+                "100 m de Ski Erg, 5 wall balls y 5 sentadillas."
+              ],
+              "img": null,
+              "alts": []
+            }
+          ]
+        }
+      ],
+      "cta": "Ver cuenta regresiva"
+    },
+    {
+      "id": "hyathlon",
+      "name": "Hyathlon",
+      "kind": "gym",
+      "t": "hibrido",
+      "when": "6 veces: 1 km + estación",
+      "blocks": [
+        {
+          "id": "HY",
+          "letter": "",
+          "title": "En carrera",
+          "type": "once",
+          "t": "hibrido",
+          "notes": [
+            "El celular está prohibido en carrera: léelo antes y anota tus tiempos después."
+          ],
+          "exercises": [
+            {
+              "id": "hy-km-1",
+              "name": "Carrera · km 1",
+              "es": "Carrera · km 1",
+              "qty": "1",
+              "unit": "km",
+              "cues": [
+                "El primero debe sentirse fácil. Cuenta las vueltas en voz alta: omitir una cuesta de 3 a 7 min."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [],
+              "load": "5:20–5:25",
+              "track": "tiempo"
+            },
+            {
+              "id": "hy-ski",
+              "name": "1 · Ski Erg",
+              "es": "1 · Ski Erg",
+              "qty": "1000",
+              "unit": "m",
+              "cues": [
+                "Parejo, cadera primero.",
+                "Al llegar, levanta un brazo y espera al juez."
+              ],
+              "img": null,
+              "alts": [],
+              "track": "tiempo",
+              "yt": "ski erg técnica"
+            },
+            {
+              "id": "hy-km-2",
+              "name": "Carrera · km 2",
+              "es": "Carrera · km 2",
+              "qty": "1",
+              "unit": "km",
+              "cues": [
+                "Cuenta las vueltas en voz alta: omitir una cuesta de 3 a 7 min."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [],
+              "load": "5:20–5:35",
+              "track": "tiempo"
+            },
+            {
+              "id": "hy-trineo",
+              "name": "2 · Empuje de trineo",
+              "es": "2 · Empuje de trineo",
+              "qty": "50",
+              "unit": "m",
+              "cues": [
+                "4 tramos de 12,5 m. Cuerpo bajo, pasos cortos.",
+                "Pasa completo cada línea."
+              ],
+              "img": "Sled_Push",
+              "alts": [],
+              "load": "152 kg",
+              "track": "tiempo",
+              "yt": "empuje de trineo técnica"
+            },
+            {
+              "id": "hy-km-3",
+              "name": "Carrera · km 3",
+              "es": "Carrera · km 3",
+              "qty": "1",
+              "unit": "km",
+              "cues": [
+                "Cuenta las vueltas en voz alta: omitir una cuesta de 3 a 7 min."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [],
+              "load": "5:20–5:35",
+              "track": "tiempo"
+            },
+            {
+              "id": "hy-burpee",
+              "name": "3 · Burpee con salto largo",
+              "es": "3 · Burpee con salto largo",
+              "qty": "80",
+              "unit": "m",
+              "cues": [
+                "Pecho al piso, manos a máximo 30 cm de los pies.",
+                "Despega y cae con los dos pies a la vez, paralelos."
+              ],
+              "img": null,
+              "alts": [],
+              "track": "tiempo",
+              "yt": "burpee broad jump técnica hyrox"
+            },
+            {
+              "id": "hy-km-4",
+              "name": "Carrera · km 4",
+              "es": "Carrera · km 4",
+              "qty": "1",
+              "unit": "km",
+              "cues": [
+                "Cuenta las vueltas en voz alta: omitir una cuesta de 3 a 7 min."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [],
+              "load": "5:20–5:35",
+              "track": "tiempo"
+            },
+            {
+              "id": "hy-remo",
+              "name": "4 · Remo",
+              "es": "4 · Remo",
+              "qty": "1000",
+              "unit": "m",
+              "cues": [
+                "Recupera el aire los primeros 300 m y luego sostén.",
+                "Al final, quédate sentado con el brazo arriba."
+              ],
+              "img": "Rowing_Stationary",
+              "alts": [],
+              "track": "tiempo",
+              "yt": "remo ergómetro técnica"
+            },
+            {
+              "id": "hy-km-5",
+              "name": "Carrera · km 5",
+              "es": "Carrera · km 5",
+              "qty": "1",
+              "unit": "km",
+              "cues": [
+                "Cuenta las vueltas en voz alta: omitir una cuesta de 3 a 7 min."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [],
+              "load": "5:20–5:35",
+              "track": "tiempo"
+            },
+            {
+              "id": "hy-zancadas",
+              "name": "5 · Zancadas con saco",
+              "es": "5 · Zancadas con saco",
+              "qty": "100",
+              "unit": "m",
+              "cues": [
+                "Saco siempre en los hombros.",
+                "Rodilla de atrás al piso y estira la cadera en cada paso."
+              ],
+              "img": "Bodyweight_Walking_Lunge",
+              "alts": [],
+              "load": "20 kg",
+              "track": "tiempo",
+              "yt": "zancadas con saco hyrox técnica"
+            },
+            {
+              "id": "hy-km-6",
+              "name": "Carrera · km 6",
+              "es": "Carrera · km 6",
+              "qty": "1",
+              "unit": "km",
+              "cues": [
+                "Cuenta las vueltas en voz alta: omitir una cuesta de 3 a 7 min."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [],
+              "load": "lo que te quede",
+              "track": "tiempo"
+            },
+            {
+              "id": "hy-wall",
+              "name": "6 · Wall balls",
+              "es": "6 · Wall balls",
+              "qty": "100",
+              "unit": "reps",
+              "cues": [
+                "25-20-20-15-10-10, con pausas de 3 respiraciones.",
+                "Cadera por debajo de la rodilla: si no, no cuenta."
+              ],
+              "img": null,
+              "alts": [],
+              "load": "6 kg · blanco a 3,00 m",
+              "track": "tiempo",
+              "yt": "wall balls técnica"
+            }
+          ]
+        },
+        {
+          "id": "FIN",
+          "letter": "",
+          "title": "Al terminar",
+          "type": "once",
+          "t": "otros",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "hy-caminar",
+              "name": "Caminar y tomar agua",
+              "es": "Caminar y tomar agua",
+              "qty": "10",
+              "unit": "min",
+              "cues": [
+                "Comida completa antes de 2 h."
+              ],
+              "img": null,
+              "alts": [],
+              "timer": 600
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "food": {
+    "title": "Desayuno de carrera",
+    "kcal": null,
+    "carb": 135,
+    "prot": null,
+    "meals": [
+      {
+        "id": "desayuno",
+        "name": "Desayuno · 3 h antes",
+        "text": "2 arepas con 2 cucharadas de miel, 1 banano y 2 huevos. Si te pesa, deja 1 huevo"
+      },
+      {
+        "id": "agua-antes",
+        "name": "Agua antes",
+        "text": "500–700 ml a sorbos"
+      },
+      {
+        "id": "comida-despues",
+        "name": "Al terminar",
+        "text": "Agua y comida completa antes de 2 h"
+      },
+      {
+        "id": "creatina",
+        "name": "Creatina",
+        "text": "3–5 g, la que ya vienes tomando. No empieces nada nuevo esta semana"
+      }
+    ],
+    "notes": [
+      "En carrera, agua a sorbos. Gel o bebida, solo si ya los has usado entrenando.",
+      "Los 135 g son el carbohidrato del desayuno."
+    ],
+    "water": [
+      {
+        "k": "Entrenando",
+        "v": "0,4–0,8 litros por hora, según el calor."
+      },
+      {
+        "k": "Después",
+        "v": "1,25–1,5 litros por cada kilo que hayas perdido."
+      }
+    ]
+  }
+}

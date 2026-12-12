@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-14",
+  "title": "Bici y fuerza",
+  "lead": "Recuperar las piernas y mantener la fuerza.",
+  "guide": [
+    "3 × 8 significa 3 series de 8 repeticiones. El tiempo es el descanso entre series.",
+    "Deja 3 significa terminar la serie cuando todavía podrías hacer 3 más. Así eliges el peso.",
+    "Anota peso, tiempos y esfuerzo. Con eso se ajusta lo siguiente.",
+    "Desde el lunes 14 la carga baja a propósito, para llegar fresco al 20.",
+    "Si la pisada te cambia o una molestia aumenta de una sesión a otra, cambia la carrera por bici y avisa."
+  ],
+  "sessions": [
+    {
+      "id": "bici",
+      "name": "Bici",
+      "kind": "bike",
+      "t": "carrera",
+      "when": "mañana · 30 min",
+      "blocks": [
+        {
+          "id": "BI",
+          "letter": "",
+          "title": "Bici suave",
+          "type": "once",
+          "t": "carrera",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "bici-entrada",
+              "name": "Entrada",
+              "es": "Entrada",
+              "qty": "5",
+              "unit": "min",
+              "cues": [
+                "Sillín a la altura de la cadera: abajo, la rodilla queda apenas doblada.",
+                "Pedalea casi sin resistencia."
+              ],
+              "img": "Bicycling_Stationary",
+              "alts": [],
+              "timer": 300
+            },
+            {
+              "id": "bici-suave",
+              "name": "Ritmo suave",
+              "es": "Ritmo suave",
+              "qty": "20",
+              "unit": "min",
+              "cues": [
+                "Resistencia baja, 80–90 pedaleadas por minuto.",
+                "Debes poder conversar todo el tiempo.",
+                "Evita: subir la resistencia: hoy se recupera."
+              ],
+              "img": "Bicycling_Stationary",
+              "alts": [],
+              "timer": 1200,
+              "load": "esfuerzo 2–3 de 10"
+            },
+            {
+              "id": "bici-calma",
+              "name": "Vuelta a la calma",
+              "es": "Vuelta a la calma",
+              "qty": "5",
+              "unit": "min",
+              "cues": [
+                "Afloja del todo.",
+                "Luego 10 círculos de tobillo y 10 balanceos de pierna por lado."
+              ],
+              "img": "Bicycling_Stationary",
+              "alts": [],
+              "timer": 300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fuerza",
+      "name": "Fuerza",
+      "kind": "gym",
+      "t": "fuerza",
+      "when": "tarde · 50 min + tibiales",
+      "blocks": [
+        {
+          "id": "CA",
+          "letter": "",
+          "title": "Calentamiento",
+          "type": "once",
+          "t": "otros",
+          "notes": [
+            "Unos 8 minutos en total."
+          ],
+          "exercises": [
+            {
+              "id": "cal-bici",
+              "name": "Bici o elíptica suave",
+              "es": "Bici o elíptica suave",
+              "qty": "4",
+              "unit": "min",
+              "cues": [
+                "Suave, para entrar en calor."
+              ],
+              "img": "Bicycling_Stationary",
+              "alts": [],
+              "timer": 240
+            },
+            {
+              "id": "cal-sentadilla",
+              "name": "Sentadillas sin peso",
+              "es": "Sentadillas sin peso",
+              "qty": "10",
+              "unit": "reps",
+              "cues": [
+                "Solo con tu cuerpo."
+              ],
+              "img": "Bodyweight_Squat",
+              "alts": []
+            },
+            {
+              "id": "cal-circulos",
+              "name": "Círculos de brazos",
+              "es": "Círculos de brazos",
+              "qty": "10",
+              "unit": "por lado",
+              "cues": [
+                "10 con cada brazo."
+              ],
+              "img": "Arm_Circles",
+              "alts": []
+            },
+            {
+              "id": "cal-jalon-cara",
+              "name": "Jalones livianos a la cara",
+              "es": "Jalones livianos a la cara",
+              "qty": "15",
+              "unit": "reps",
+              "cues": [
+                "En polea, a la altura de la cara y con muy poco peso."
+              ],
+              "img": "Face_Pull",
+              "alts": []
+            },
+            {
+              "id": "cal-aprox",
+              "name": "Series de aproximación",
+              "es": "Series de aproximación",
+              "qty": "8+4",
+              "unit": "reps",
+              "cues": [
+                "Con el primer ejercicio del bloque que sigue: 8 repeticiones con la mitad del peso y 4 con tres cuartos."
+              ],
+              "img": null,
+              "alts": []
+            }
+          ]
+        },
+        {
+          "id": "F",
+          "letter": "",
+          "title": "Empuje y torso",
+          "type": "straight",
+          "t": "fuerza",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "press-inclinado",
+              "name": "Press inclinado con mancuernas",
+              "es": "Press inclinado con mancuernas",
+              "qty": "8",
+              "unit": "reps",
+              "cues": [
+                "Banco a 30°.",
+                "Baja las mancuernas a los lados del pecho en 2 s y empuja hacia arriba.",
+                "Evita: chocar las mancuernas arriba."
+              ],
+              "img": "Incline_Dumbbell_Press",
+              "alts": [
+                {
+                  "name": "Press en máquina",
+                  "qty": "8 reps",
+                  "why": "Si no hay banco libre.",
+                  "needs": [],
+                  "img": "Leverage_Chest_Press"
+                }
+              ],
+              "sets": 3,
+              "rest": 90,
+              "load": "deja 3",
+              "track": "kg",
+              "needs": [
+                "mancuernas",
+                "banco"
+              ],
+              "yt": "press inclinado con mancuernas técnica"
+            },
+            {
+              "id": "press-hombro-maq",
+              "name": "Press de hombro en máquina",
+              "es": "Press de hombro en máquina",
+              "qty": "10",
+              "unit": "reps",
+              "cues": [
+                "Espalda pegada al respaldo, agarre a la altura de las orejas. Baja lento.",
+                "Evita: subir los hombros a las orejas."
+              ],
+              "img": "Machine_Shoulder_Military_Press",
+              "alts": [
+                {
+                  "name": "Press sentado con mancuernas",
+                  "qty": "10 reps",
+                  "why": "Si la máquina está ocupada.",
+                  "needs": [
+                    "mancuernas",
+                    "banco"
+                  ],
+                  "img": "Seated_Dumbbell_Press"
+                }
+              ],
+              "sets": 2,
+              "rest": 90,
+              "load": "deja 3",
+              "track": "kg",
+              "yt": "press de hombro en máquina técnica"
+            },
+            {
+              "id": "elev-laterales",
+              "name": "Elevaciones laterales",
+              "es": "Elevaciones laterales",
+              "qty": "12",
+              "unit": "reps",
+              "cues": [
+                "Codos apenas doblados. Sube hasta la altura del hombro y baja en 2 s.",
+                "Evita: impulsarte con el cuerpo."
+              ],
+              "img": "Side_Lateral_Raise",
+              "alts": [],
+              "sets": 3,
+              "rest": 60,
+              "track": "kg",
+              "needs": [
+                "mancuernas"
+              ],
+              "yt": "elevaciones laterales técnica"
+            },
+            {
+              "id": "triceps-polea",
+              "name": "Tríceps en polea",
+              "es": "Tríceps en polea",
+              "qty": "12",
+              "unit": "reps",
+              "cues": [
+                "Codos pegados al cuerpo. Estira abajo y vuelve hasta 90°.",
+                "Evita: mover los codos."
+              ],
+              "img": "Triceps_Pushdown",
+              "alts": [],
+              "sets": 2,
+              "rest": 60,
+              "track": "kg",
+              "needs": [
+                "polea"
+              ],
+              "yt": "extensión de tríceps en polea técnica"
+            },
+            {
+              "id": "pallof",
+              "name": "Press Pallof",
+              "es": "Press Pallof",
+              "qty": "10",
+              "unit": "por lado",
+              "cues": [
+                "De lado a la polea, agarre al pecho.",
+                "Estira los brazos al frente sin que el torso gire y aguanta 2 s.",
+                "Evita: dejar que la polea te rote."
+              ],
+              "img": "Pallof_Press",
+              "alts": [
+                {
+                  "name": "Press Pallof con banda",
+                  "qty": "10 por lado",
+                  "why": "Con la banda atada a la altura del pecho, si la polea está ocupada.",
+                  "needs": [
+                    "banda"
+                  ],
+                  "img": null
+                }
+              ],
+              "sets": 2,
+              "rest": 45,
+              "track": "kg",
+              "needs": [
+                "polea"
+              ],
+              "yt": "press pallof técnica"
+            }
+          ]
+        },
+        {
+          "id": "TIB",
+          "letter": "",
+          "title": "Tibiales",
+          "type": "straight",
+          "t": "otros",
+          "notes": [
+            "Igual que el sábado: 2 series de cada ejercicio."
+          ],
+          "exercises": [
+            {
+              "id": "tibial-pared",
+              "name": "Tibial anterior en la pared",
+              "es": "Tibial anterior en la pared",
+              "qty": "15",
+              "unit": "reps",
+              "cues": [
+                "Espalda y glúteos contra la pared, pies a unos 30 cm y rodillas casi estiradas.",
+                "Sube las puntas hacia las canillas, aguanta 1 s arriba y baja en 2 s.",
+                "Para hacerlo más fácil, acerca los pies.",
+                "Evita: despegar la cadera de la pared."
+              ],
+              "img": null,
+              "alts": [],
+              "sets": 2,
+              "rest": 45,
+              "yt": "tibialis raise pared"
+            },
+            {
+              "id": "tibial-toalla",
+              "name": "Tibial posterior: talones con toalla",
+              "es": "Tibial posterior: talones con toalla",
+              "qty": "12",
+              "unit": "reps",
+              "cues": [
+                "De pie, manos en la pared. Aprieta una toalla enrollada entre los talones.",
+                "Sube los talones sin soltarla, aguanta 2 s y baja en 3 s.",
+                "Evita: que los tobillos se abran hacia afuera."
+              ],
+              "img": null,
+              "alts": [],
+              "sets": 2,
+              "rest": 45,
+              "yt": "tibial posterior elevación de talones con pelota entre los talones"
+            },
+            {
+              "id": "gemelo",
+              "name": "Gemelo: talones de pie",
+              "es": "Gemelo: talones de pie",
+              "qty": "12",
+              "unit": "reps",
+              "cues": [
+                "En la máquina de gemelos o en un escalón con mancuerna, rodillas estiradas.",
+                "Sube en 1 s, aguanta 1 s y baja en 3 s. Peso moderado.",
+                "Evita: rebotar abajo."
+              ],
+              "img": "Rocking_Standing_Calf_Raise",
+              "alts": [],
+              "sets": 2,
+              "rest": 60,
+              "track": "kg",
+              "yt": "elevación de talones de pie técnica"
+            },
+            {
+              "id": "soleo",
+              "name": "Sóleo: talones sentado",
+              "es": "Sóleo: talones sentado",
+              "qty": "15",
+              "unit": "reps",
+              "cues": [
+                "En la máquina, o sentado con mancuernas sobre los muslos. Rodillas a 90°.",
+                "Mismo ritmo: sube en 1 s, aguanta 1 s y baja en 3 s.",
+                "Evita: hacer medio recorrido."
+              ],
+              "img": "Seated_Calf_Raise",
+              "alts": [],
+              "sets": 2,
+              "rest": 60,
+              "track": "kg",
+              "yt": "elevación de talones sentado técnica"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "food": {
+    "title": "Día de entreno",
+    "kcal": 3400,
+    "carb": 460,
+    "prot": 170,
+    "meals": [
+      {
+        "id": "desayuno",
+        "name": "Desayuno",
+        "text": "3 huevos, 2 arepas medianas, 1 banano y 1 vaso de leche"
+      },
+      {
+        "id": "media-manana",
+        "name": "Media mañana",
+        "text": "1 pocillo de yogur griego (200 g), ½ taza de avena y 1 banano"
+      },
+      {
+        "id": "almuerzo",
+        "name": "Almuerzo",
+        "text": "150 g de pollo, carne o pescado (una palma y media), 2 tazas de arroz, ½ taza de fríjol o lenteja, ½ plátano maduro, ensalada y ¼ de aguacate"
+      },
+      {
+        "id": "merienda",
+        "name": "Merienda",
+        "text": "1 bocadillo y 1 banano, 60–90 min antes de la sesión de la tarde"
+      },
+      {
+        "id": "cena",
+        "name": "Cena",
+        "text": "130 g de proteína, 1½ tazas de arroz o 3 papas medianas, y verduras"
+      },
+      {
+        "id": "dormir",
+        "name": "Antes de dormir",
+        "text": "1 vaso de leche"
+      },
+      {
+        "id": "creatina",
+        "name": "Creatina",
+        "text": "3–5 g, la que ya vienes tomando. No empieces nada nuevo esta semana"
+      }
+    ],
+    "notes": [
+      "Cocina con unas 2 cucharadas de aceite en todo el día.",
+      "Medidas ya cocinadas y cifras aproximadas. En semana de carrera no se recorta comida."
+    ],
+    "water": [
+      {
+        "k": "Antes de entrenar",
+        "v": "460–920 ml, entre 2 y 4 h antes."
+      },
+      {
+        "k": "Entrenando",
+        "v": "0,4–0,8 litros por hora, según el calor."
+      },
+      {
+        "k": "Después",
+        "v": "1,25–1,5 litros por cada kilo que hayas perdido."
+      }
+    ]
+  }
+}

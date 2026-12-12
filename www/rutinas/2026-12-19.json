@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-19",
+  "title": "Víspera",
+  "lead": "Soltar el cuerpo y comer bien.",
+  "guide": [
+    "3 × 8 significa 3 series de 8 repeticiones. El tiempo es el descanso entre series.",
+    "Deja 3 significa terminar la serie cuando todavía podrías hacer 3 más. Así eliges el peso.",
+    "Anota peso, tiempos y esfuerzo. Con eso se ajusta lo siguiente.",
+    "Desde el lunes 14 la carga baja a propósito, para llegar fresco al 20.",
+    "Si la pisada te cambia o una molestia aumenta de una sesión a otra, cambia la carrera por bici y avisa."
+  ],
+  "sessions": [
+    {
+      "id": "activacion",
+      "name": "Activación",
+      "kind": "bike",
+      "t": "carrera",
+      "when": "20 min",
+      "blocks": [
+        {
+          "id": "BI",
+          "letter": "",
+          "title": "Bici suave",
+          "type": "once",
+          "t": "carrera",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "bici-vispera",
+              "name": "Bici suave",
+              "es": "Bici suave",
+              "qty": "10–15",
+              "unit": "min",
+              "cues": [
+                "Sin sudar mucho.",
+                "Termina con 3 cambios de 10 s."
+              ],
+              "img": "Bicycling_Stationary",
+              "alts": [],
+              "timer": 720
+            }
+          ]
+        },
+        {
+          "id": "MO",
+          "letter": "",
+          "title": "Movilidad",
+          "type": "once",
+          "t": "otros",
+          "notes": [
+            "Los mismos tres ejercicios del jueves, 1 serie. Unos 5 minutos."
+          ],
+          "exercises": [
+            {
+              "id": "mov-tobillo",
+              "name": "Rodilla a la pared",
+              "es": "Rodilla a la pared",
+              "qty": "10",
+              "unit": "por lado",
+              "cues": [
+                "Con el talón apoyado. Trabaja el tobillo."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "movilidad de tobillo rodilla a la pared"
+            },
+            {
+              "id": "mov-cadera",
+              "name": "Zancada baja sostenida",
+              "es": "Zancada baja sostenida",
+              "qty": "10",
+              "unit": "por lado",
+              "cues": [
+                "Trabaja la cadera."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "zancada baja movilidad de cadera"
+            },
+            {
+              "id": "mov-torso",
+              "name": "Rotación de torso en cuatro apoyos",
+              "es": "Rotación de torso en cuatro apoyos",
+              "qty": "10",
+              "unit": "por lado",
+              "cues": [
+                "Trabaja la espalda alta."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "rotación torácica en cuatro apoyos"
+            }
+          ]
+        },
+        {
+          "id": "MA",
+          "letter": "",
+          "title": "Mapa del circuito",
+          "type": "once",
+          "t": "otros",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "mapa",
+              "name": "Revisa el mapa",
+              "es": "Revisa el mapa",
+              "qty": "1",
+              "unit": "vez",
+              "cues": [
+                "Dónde entras, dónde sales y en qué orden van las estaciones."
+              ],
+              "img": null,
+              "alts": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "food": {
+    "title": "Víspera",
+    "kcal": 4000,
+    "carb": 650,
+    "prot": 175,
+    "meals": [
+      {
+        "id": "desayuno",
+        "name": "Desayuno",
+        "text": "3 huevos, 3 arepas con 2 cucharadas de miel, 1 banano y 1 vaso de leche"
+      },
+      {
+        "id": "media-manana",
+        "name": "Media mañana",
+        "text": "1 pocillo de yogur griego, 1 banano y 1 bocadillo"
+      },
+      {
+        "id": "almuerzo",
+        "name": "Almuerzo",
+        "text": "150 g de pollo, 3 tazas de arroz, ½ plátano maduro y 1 vaso de jugo"
+      },
+      {
+        "id": "merienda",
+        "name": "Merienda",
+        "text": "2 bocadillos, 1 banano y 1 vaso de jugo"
+      },
+      {
+        "id": "cena",
+        "name": "Cena",
+        "text": "130 g de pollo o pescado y 2 tazas de pasta con poca grasa. Temprano"
+      },
+      {
+        "id": "dormir",
+        "name": "Antes de dormir",
+        "text": "1 vaso de leche, si te cae bien"
+      },
+      {
+        "id": "creatina",
+        "name": "Creatina",
+        "text": "3–5 g, la que ya vienes tomando. No empieces nada nuevo esta semana"
+      }
+    ],
+    "notes": [
+      "Hoy van fuera el fríjol, la ensalada grande, la fritura y todo lo que no conozcas.",
+      "Medidas ya cocinadas y cifras aproximadas. En semana de carrera no se recorta comida."
+    ],
+    "water": [
+      {
+        "k": "Antes de entrenar",
+        "v": "460–920 ml, entre 2 y 4 h antes."
+      },
+      {
+        "k": "Entrenando",
+        "v": "0,4–0,8 litros por hora, según el calor."
+      },
+      {
+        "k": "Después",
+        "v": "1,25–1,5 litros por cada kilo que hayas perdido."
+      }
+    ]
+  }
+}

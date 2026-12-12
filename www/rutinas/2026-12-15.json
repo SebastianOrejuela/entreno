@@ -1,0 +1,548 @@
+{
+  "date": "2026-12-15",
+  "title": "Carrera y fuerza",
+  "lead": "Ritmo de carrera y técnica. Nada llega al límite.",
+  "guide": [
+    "3 × 8 significa 3 series de 8 repeticiones. El tiempo es el descanso entre series.",
+    "Deja 3 significa terminar la serie cuando todavía podrías hacer 3 más. Así eliges el peso.",
+    "Anota peso, tiempos y esfuerzo. Con eso se ajusta lo siguiente.",
+    "Desde el lunes 14 la carga baja a propósito, para llegar fresco al 20.",
+    "Si la pisada te cambia o una molestia aumenta de una sesión a otra, cambia la carrera por bici y avisa."
+  ],
+  "sessions": [
+    {
+      "id": "carrera",
+      "name": "Carrera",
+      "kind": "run",
+      "t": "carrera",
+      "when": "mañana · 70 min",
+      "blocks": [
+        {
+          "id": "C",
+          "letter": "",
+          "title": "Calentamiento",
+          "type": "once",
+          "t": "otros",
+          "notes": [
+            "Unos 15 minutos."
+          ],
+          "exercises": [
+            {
+              "id": "cal-trote",
+              "name": "Trote suave",
+              "es": "Trote suave",
+              "qty": "10",
+              "unit": "min",
+              "cues": [
+                "Fácil."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [],
+              "timer": 600
+            },
+            {
+              "id": "cal-zancadas",
+              "name": "Zancadas sin peso",
+              "es": "Zancadas sin peso",
+              "qty": "10",
+              "unit": "reps",
+              "cues": [
+                "Solo con tu cuerpo."
+              ],
+              "img": "Bodyweight_Walking_Lunge",
+              "alts": []
+            },
+            {
+              "id": "cal-balanceos",
+              "name": "Balanceos de pierna",
+              "es": "Balanceos de pierna",
+              "qty": "10",
+              "unit": "por lado",
+              "cues": [
+                "10 con cada pierna."
+              ],
+              "img": null,
+              "alts": []
+            },
+            {
+              "id": "cal-acel",
+              "name": "Aceleraciones",
+              "es": "Aceleraciones",
+              "qty": "3×60",
+              "unit": "m",
+              "cues": [
+                "3 aceleraciones de 60 m."
+              ],
+              "img": null,
+              "alts": []
+            }
+          ]
+        },
+        {
+          "id": "R",
+          "letter": "",
+          "title": "Series de 600 m",
+          "type": "straight",
+          "t": "carrera",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "series-600",
+              "name": "600 m a ritmo",
+              "es": "600 m a ritmo",
+              "qty": "600",
+              "unit": "m",
+              "cues": [
+                "Ritmo de 5:05–5:10 por km. Descansa 90 s caminando.",
+                "La última debe salir igual que la primera.",
+                "Evita: correrlas más rápido porque te sientes bien."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [],
+              "sets": 4,
+              "rest": 90,
+              "load": "3:03–3:06",
+              "track": "tiempo"
+            }
+          ]
+        },
+        {
+          "id": "T",
+          "letter": "",
+          "title": "Técnica de estaciones",
+          "type": "circuit",
+          "t": "hibrido",
+          "notes": [
+            "2 vueltas suaves, sin reloj.",
+            "Descansa 60–90 s entre ejercicios; la app cuenta 75 s."
+          ],
+          "exercises": [
+            {
+              "id": "ski-erg",
+              "name": "Ski Erg",
+              "es": "Ski Erg",
+              "qty": "250",
+              "unit": "m",
+              "cues": [
+                "Dobla la cadera y luego jala. Manos hasta los muslos. Respira al subir.",
+                "Evita: jalar solo con los brazos."
+              ],
+              "img": null,
+              "alts": [
+                {
+                  "name": "Remo",
+                  "qty": "250 m",
+                  "why": "Si no hay Ski Erg.",
+                  "needs": [
+                    "remo"
+                  ],
+                  "img": "Rowing_Stationary"
+                }
+              ],
+              "needs": [
+                "ski-erg"
+              ],
+              "yt": "ski erg técnica"
+            },
+            {
+              "id": "sled-push",
+              "name": "Empuje de trineo",
+              "es": "Empuje de trineo",
+              "qty": "2×12,5",
+              "unit": "m",
+              "cues": [
+                "Cuerpo bajo, brazos estirados u hombro contra el poste. Pasos cortos sin parar.",
+                "Evita: arrancar a tope y dejar que se detenga."
+              ],
+              "img": "Sled_Push",
+              "alts": [
+                {
+                  "name": "Empuje de disco sobre toalla",
+                  "qty": "25 m",
+                  "why": "En dos tramos de 12,5 m. Misma postura, en piso liso.",
+                  "needs": [
+                    "barra"
+                  ],
+                  "img": null
+                }
+              ],
+              "load": "unos 75 kg en total",
+              "needs": [
+                "trineo"
+              ],
+              "yt": "empuje de trineo técnica"
+            },
+            {
+              "id": "burpee-salto",
+              "name": "Burpee con salto largo",
+              "es": "Burpee con salto largo",
+              "qty": "5",
+              "unit": "reps",
+              "cues": [
+                "Pecho al piso, sube un pie y luego el otro, y salta corto. Busca ritmo, no distancia.",
+                "Evita: saltar lo más lejos posible."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "burpee broad jump técnica hyrox"
+            },
+            {
+              "id": "remo-erg",
+              "name": "Remo",
+              "es": "Remo",
+              "qty": "250",
+              "unit": "m",
+              "cues": [
+                "Empuja con las piernas, abre la cadera y al final jala. Vuelve despacio.",
+                "Evita: jalar con los brazos antes de empujar."
+              ],
+              "img": "Rowing_Stationary",
+              "alts": [
+                {
+                  "name": "Ski Erg",
+                  "qty": "250 m",
+                  "why": "Si no hay remo.",
+                  "needs": [
+                    "ski-erg"
+                  ],
+                  "img": null
+                }
+              ],
+              "needs": [
+                "remo"
+              ],
+              "yt": "remo ergómetro técnica"
+            },
+            {
+              "id": "zancadas-saco",
+              "name": "Zancadas con saco",
+              "es": "Zancadas con saco",
+              "qty": "10",
+              "unit": "m",
+              "cues": [
+                "Saco en los hombros. Rodilla de atrás al piso y te paras del todo.",
+                "Evita: inclinarte hacia adelante."
+              ],
+              "img": "Bodyweight_Walking_Lunge",
+              "alts": [
+                {
+                  "name": "Zancadas con mancuernas",
+                  "qty": "10 m",
+                  "why": "Dos mancuernas de 10 kg, si no hay saco.",
+                  "needs": [
+                    "mancuernas"
+                  ],
+                  "img": "Dumbbell_Lunges"
+                }
+              ],
+              "load": "20 kg",
+              "yt": "zancadas con saco hyrox técnica"
+            },
+            {
+              "id": "wall-balls",
+              "name": "Wall balls",
+              "es": "Wall balls",
+              "qty": "10",
+              "unit": "reps",
+              "cues": [
+                "A un brazo de la pared. Cadera bajo la rodilla y lanza con las piernas.",
+                "Evita: empujar con los hombros o quedarte corto en la sentadilla."
+              ],
+              "img": null,
+              "alts": [],
+              "load": "6 kg · blanco a 3,00 m",
+              "needs": [
+                "balon"
+              ],
+              "yt": "wall balls técnica"
+            }
+          ],
+          "sets": 2,
+          "rest": 75,
+          "restEx": 75
+        }
+      ]
+    },
+    {
+      "id": "fuerza",
+      "name": "Fuerza",
+      "kind": "gym",
+      "t": "fuerza",
+      "when": "tarde · 45 min · al menos 6 h después",
+      "blocks": [
+        {
+          "id": "CA",
+          "letter": "",
+          "title": "Calentamiento",
+          "type": "once",
+          "t": "otros",
+          "notes": [
+            "Unos 8 minutos en total."
+          ],
+          "exercises": [
+            {
+              "id": "cal-bici",
+              "name": "Bici o elíptica suave",
+              "es": "Bici o elíptica suave",
+              "qty": "4",
+              "unit": "min",
+              "cues": [
+                "Suave, para entrar en calor."
+              ],
+              "img": "Bicycling_Stationary",
+              "alts": [],
+              "timer": 240
+            },
+            {
+              "id": "cal-sentadilla",
+              "name": "Sentadillas sin peso",
+              "es": "Sentadillas sin peso",
+              "qty": "10",
+              "unit": "reps",
+              "cues": [
+                "Solo con tu cuerpo."
+              ],
+              "img": "Bodyweight_Squat",
+              "alts": []
+            },
+            {
+              "id": "cal-circulos",
+              "name": "Círculos de brazos",
+              "es": "Círculos de brazos",
+              "qty": "10",
+              "unit": "por lado",
+              "cues": [
+                "10 con cada brazo."
+              ],
+              "img": "Arm_Circles",
+              "alts": []
+            },
+            {
+              "id": "cal-jalon-cara",
+              "name": "Jalones livianos a la cara",
+              "es": "Jalones livianos a la cara",
+              "qty": "15",
+              "unit": "reps",
+              "cues": [
+                "En polea, a la altura de la cara y con muy poco peso."
+              ],
+              "img": "Face_Pull",
+              "alts": []
+            },
+            {
+              "id": "cal-aprox",
+              "name": "Series de aproximación",
+              "es": "Series de aproximación",
+              "qty": "8+4",
+              "unit": "reps",
+              "cues": [
+                "Con el primer ejercicio del bloque que sigue: 8 repeticiones con la mitad del peso y 4 con tres cuartos."
+              ],
+              "img": null,
+              "alts": []
+            }
+          ]
+        },
+        {
+          "id": "F",
+          "letter": "",
+          "title": "Espalda y brazos",
+          "type": "straight",
+          "t": "fuerza",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "jalon-neutro",
+              "name": "Jalón al pecho con agarre neutro",
+              "es": "Jalón al pecho con agarre neutro",
+              "qty": "8",
+              "unit": "reps",
+              "cues": [
+                "Palmas enfrentadas. Baja los hombros y lleva los codos a las costillas.",
+                "Evita: balancearte."
+              ],
+              "img": "V-Bar_Pulldown",
+              "alts": [
+                {
+                  "name": "Dominadas asistidas",
+                  "qty": "8 reps",
+                  "why": "Si la polea de jalón está ocupada.",
+                  "needs": [
+                    "barra-dominadas"
+                  ],
+                  "img": "Band_Assisted_Pull-Up"
+                }
+              ],
+              "sets": 3,
+              "rest": 90,
+              "load": "deja 3",
+              "track": "kg",
+              "needs": [
+                "polea"
+              ],
+              "yt": "jalón al pecho agarre neutro técnica"
+            },
+            {
+              "id": "remo-mancuerna",
+              "name": "Remo con mancuerna",
+              "es": "Remo con mancuerna",
+              "qty": "8",
+              "unit": "por lado",
+              "cues": [
+                "Mano y rodilla en el banco, espalda plana. Lleva la mancuerna a la cadera.",
+                "Evita: girar el torso."
+              ],
+              "img": "One-Arm_Dumbbell_Row",
+              "alts": [
+                {
+                  "name": "Remo en máquina",
+                  "qty": "8 reps",
+                  "why": "Si no hay banco libre.",
+                  "needs": [],
+                  "img": "Leverage_Iso_Row"
+                }
+              ],
+              "sets": 3,
+              "rest": 75,
+              "load": "deja 3",
+              "track": "kg",
+              "needs": [
+                "mancuernas",
+                "banco"
+              ],
+              "yt": "remo con mancuerna a una mano técnica"
+            },
+            {
+              "id": "curl-mancuernas",
+              "name": "Curl con mancuernas",
+              "es": "Curl con mancuernas",
+              "qty": "10",
+              "unit": "reps",
+              "cues": [
+                "Codos quietos junto al cuerpo. Sube en 1 s, baja en 2 s.",
+                "Evita: impulsarte con la espalda."
+              ],
+              "img": "Dumbbell_Bicep_Curl",
+              "alts": [],
+              "sets": 2,
+              "rest": 60,
+              "track": "kg",
+              "needs": [
+                "mancuernas"
+              ],
+              "yt": "curl de bíceps con mancuernas técnica"
+            },
+            {
+              "id": "pajaros-maquina",
+              "name": "Pájaros en máquina",
+              "es": "Pájaros en máquina",
+              "qty": "12",
+              "unit": "reps",
+              "cues": [
+                "En la máquina de aperturas, pecho contra el respaldo.",
+                "Abre los brazos hacia atrás con los codos casi rectos y vuelve en 2 s.",
+                "Evita: subir los hombros a las orejas."
+              ],
+              "img": "Reverse_Machine_Flyes",
+              "alts": [
+                {
+                  "name": "Pájaros con mancuernas",
+                  "qty": "12 reps",
+                  "why": "Si la máquina está ocupada.",
+                  "needs": [
+                    "mancuernas"
+                  ],
+                  "img": "Reverse_Flyes"
+                }
+              ],
+              "sets": 2,
+              "rest": 60,
+              "track": "kg",
+              "yt": "pájaros en máquina técnica"
+            },
+            {
+              "id": "plancha-lateral",
+              "name": "Plancha lateral",
+              "es": "Plancha lateral",
+              "qty": "30",
+              "unit": "s por lado",
+              "cues": [
+                "Codo bajo el hombro, cadera arriba, cuerpo en línea.",
+                "Evita: dejar caer la cadera."
+              ],
+              "img": "Side_Bridge",
+              "alts": [],
+              "sets": 2,
+              "rest": 30,
+              "timer": 30,
+              "yt": "plancha lateral técnica"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "food": {
+    "title": "Día de entreno",
+    "kcal": 3400,
+    "carb": 460,
+    "prot": 170,
+    "meals": [
+      {
+        "id": "desayuno",
+        "name": "Desayuno",
+        "text": "3 huevos, 2 arepas medianas, 1 banano y 1 vaso de leche"
+      },
+      {
+        "id": "media-manana",
+        "name": "Media mañana",
+        "text": "1 pocillo de yogur griego (200 g), ½ taza de avena y 1 banano"
+      },
+      {
+        "id": "almuerzo",
+        "name": "Almuerzo",
+        "text": "150 g de pollo, carne o pescado (una palma y media), 2 tazas de arroz, ½ taza de fríjol o lenteja, ½ plátano maduro, ensalada y ¼ de aguacate"
+      },
+      {
+        "id": "merienda",
+        "name": "Merienda",
+        "text": "1 bocadillo y 1 banano, 60–90 min antes de la sesión de la tarde"
+      },
+      {
+        "id": "cena",
+        "name": "Cena",
+        "text": "130 g de proteína, 1½ tazas de arroz o 3 papas medianas, y verduras"
+      },
+      {
+        "id": "dormir",
+        "name": "Antes de dormir",
+        "text": "1 vaso de leche"
+      },
+      {
+        "id": "creatina",
+        "name": "Creatina",
+        "text": "3–5 g, la que ya vienes tomando. No empieces nada nuevo esta semana"
+      }
+    ],
+    "notes": [
+      "Prueba hoy el desayuno de carrera antes de las series: 2 arepas con 2 cucharadas de miel, 1 banano y 2 huevos. Si te pesa, deja 1 huevo.",
+      "Pésate antes y después de entrenar, para saber cuánta agua pierdes.",
+      "Cocina con unas 2 cucharadas de aceite en todo el día.",
+      "Medidas ya cocinadas y cifras aproximadas. En semana de carrera no se recorta comida."
+    ],
+    "water": [
+      {
+        "k": "Antes de entrenar",
+        "v": "460–920 ml, entre 2 y 4 h antes."
+      },
+      {
+        "k": "Entrenando",
+        "v": "0,4–0,8 litros por hora, según el calor."
+      },
+      {
+        "k": "Después",
+        "v": "1,25–1,5 litros por cada kilo que hayas perdido."
+      }
+    ]
+  }
+}

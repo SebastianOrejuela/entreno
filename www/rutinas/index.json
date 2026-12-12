@@ -1,5 +1,54 @@
 {
   "routines": [
-    { "date": "2026-12-02", "title": "Tirón, fuerza y natación", "file": "2026-12-02.json" }
+    {
+      "date": "2026-12-02",
+      "title": "Tirón, fuerza y natación",
+      "file": "2026-12-02.json"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Fuerza y hockey",
+      "file": "2026-12-12.json"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Río Cali 10K",
+      "file": "2026-12-13.json"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Bici y fuerza",
+      "file": "2026-12-14.json"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Carrera y fuerza",
+      "file": "2026-12-15.json"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Última fuerza",
+      "file": "2026-12-16.json"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Activación",
+      "file": "2026-12-17.json"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Descanso",
+      "file": "2026-12-18.json"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Víspera",
+      "file": "2026-12-19.json"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Hyathlon",
+      "file": "2026-12-20.json"
+    }
   ]
 }

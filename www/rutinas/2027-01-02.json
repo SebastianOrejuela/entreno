@@ -1,0 +1,410 @@
+{
+  "date": "2027-01-02",
+  "title": "Carrera y estaciones",
+  "lead": "La segunda sesión clave: correr con las piernas cargadas.",
+  "guide": [
+    "4 × 6–10 significa 4 series de 6 a 10 repeticiones. El tiempo es el descanso entre series.",
+    "Aproximación: series livianas antes de las que cuentan.",
+    "Deja 3 significa terminar cuando todavía podrías hacer 3 más. En lo demás, deja 1 o 2.",
+    "Si llegas al máximo de repeticiones en todas las series, la próxima vez sube 2,5 kg.",
+    "Ritmos: suave 9,2–10 km/h (6:00–6:30 por km), carrera 11,3 km/h (5:20) y umbral 12 km/h (5:00–5:03).",
+    "Si la pisada te cambia o la molestia aumenta entre sesiones, cambia la carrera por bici y avisa."
+  ],
+  "sessions": [
+    {
+      "id": "hyrox",
+      "name": "Carrera + estaciones",
+      "kind": "gym",
+      "t": "hibrido",
+      "when": "mañana · 65 min · Team Cano",
+      "blocks": [
+        {
+          "id": "CA",
+          "letter": "",
+          "title": "Calentamiento",
+          "type": "once",
+          "t": "otros",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "cal-trote",
+              "name": "Trote suave",
+              "es": "Trote suave",
+              "qty": "10",
+              "unit": "min",
+              "cues": [
+                "Fácil."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [],
+              "yt": "trote suave técnica",
+              "timer": 600
+            },
+            {
+              "id": "cal-acel",
+              "name": "Aceleraciones",
+              "es": "Aceleraciones",
+              "qty": "3×60",
+              "unit": "m",
+              "cues": [
+                "Progresivas."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "aceleraciones running técnica"
+            },
+            {
+              "id": "cal-trineo",
+              "name": "Trineo liviano",
+              "es": "Trineo liviano",
+              "qty": "12",
+              "unit": "m",
+              "cues": [
+                "Muy poco peso."
+              ],
+              "img": "Sled_Push",
+              "alts": [
+                {
+                  "name": "Sentadillas sin peso",
+                  "qty": "10 reps",
+                  "why": "Si no hay trineo.",
+                  "needs": [],
+                  "img": "Bodyweight_Squat"
+                }
+              ],
+              "yt": "trineo liviano técnica",
+              "needs": [
+                "trineo"
+              ]
+            },
+            {
+              "id": "cal-wall",
+              "name": "Wall balls",
+              "es": "Wall balls",
+              "qty": "5",
+              "unit": "reps",
+              "cues": [
+                "Suaves."
+              ],
+              "img": null,
+              "alts": [
+                {
+                  "name": "Sentadilla con press y mancuernas livianas",
+                  "qty": "5 reps",
+                  "why": "Si no hay balón.",
+                  "needs": [
+                    "mancuernas"
+                  ],
+                  "img": null
+                }
+              ],
+              "yt": "wall balls técnica",
+              "needs": [
+                "balon"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "HY",
+          "letter": "",
+          "title": "4 rondas seguidas",
+          "type": "once",
+          "t": "hibrido",
+          "notes": [
+            "Cada ronda: 1 km a 11,3 km/h (5:20) y su estación, sin parar.",
+            "Si sigues fuera de Cali, hazla en Smart Fit con las alternativas de cada estación."
+          ],
+          "exercises": [
+            {
+              "id": "km-1",
+              "name": "Carrera · km 1",
+              "es": "Carrera · km 1",
+              "qty": "1",
+              "unit": "km",
+              "cues": [
+                "A 11,3 km/h, o sea 5:20 por km.",
+                "Anota el tiempo."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [
+                {
+                  "name": "Lo mismo en cinta",
+                  "qty": "1 km",
+                  "why": "Si no hay dónde correr en plano. Usa los mismos km/h.",
+                  "needs": [],
+                  "img": "Running_Treadmill"
+                }
+              ],
+              "yt": "técnica de carrera",
+              "load": "11,3 km/h · 5:20",
+              "track": "tiempo"
+            },
+            {
+              "id": "trineo",
+              "name": "Ronda 1 · Trineo",
+              "es": "Ronda 1 · Trineo",
+              "qty": "25",
+              "unit": "m",
+              "cues": [
+                "Cuerpo bajo, pasos cortos, sin dejar que se detenga.",
+                "Evita: arrancar a tope."
+              ],
+              "img": "Sled_Push",
+              "alts": [
+                {
+                  "name": "Prensa de piernas",
+                  "qty": "20 reps",
+                  "why": "Si estás en Smart Fit y no hay trineo. Peso moderado, sin parar.",
+                  "needs": [],
+                  "img": "Leg_Press"
+                }
+              ],
+              "yt": "empuje de trineo técnica",
+              "load": "152 kg",
+              "track": "tiempo",
+              "needs": [
+                "trineo"
+              ]
+            },
+            {
+              "id": "km-2",
+              "name": "Carrera · km 2",
+              "es": "Carrera · km 2",
+              "qty": "1",
+              "unit": "km",
+              "cues": [
+                "A 11,3 km/h, o sea 5:20 por km.",
+                "Anota el tiempo. Que no caiga más de 10–15 s frente al primero."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [
+                {
+                  "name": "Lo mismo en cinta",
+                  "qty": "1 km",
+                  "why": "Si no hay dónde correr en plano. Usa los mismos km/h.",
+                  "needs": [],
+                  "img": "Running_Treadmill"
+                }
+              ],
+              "yt": "técnica de carrera",
+              "load": "11,3 km/h · 5:20",
+              "track": "tiempo"
+            },
+            {
+              "id": "remo",
+              "name": "Ronda 2 · Remo",
+              "es": "Ronda 2 · Remo",
+              "qty": "500",
+              "unit": "m",
+              "cues": [
+                "Piernas, cadera, brazos. Úsalo para recuperar el aire.",
+                "Evita: paladas cortas y rápidas."
+              ],
+              "img": "Rowing_Stationary",
+              "alts": [
+                {
+                  "name": "Bici a ritmo medio",
+                  "qty": "2 min",
+                  "why": "Si no hay máquina de remo.",
+                  "needs": [],
+                  "img": "Bicycling_Stationary"
+                }
+              ],
+              "yt": "remo ergómetro técnica",
+              "track": "tiempo",
+              "needs": [
+                "remo"
+              ]
+            },
+            {
+              "id": "km-3",
+              "name": "Carrera · km 3",
+              "es": "Carrera · km 3",
+              "qty": "1",
+              "unit": "km",
+              "cues": [
+                "A 11,3 km/h, o sea 5:20 por km.",
+                "Anota el tiempo. Que no caiga más de 10–15 s frente al primero."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [
+                {
+                  "name": "Lo mismo en cinta",
+                  "qty": "1 km",
+                  "why": "Si no hay dónde correr en plano. Usa los mismos km/h.",
+                  "needs": [],
+                  "img": "Running_Treadmill"
+                }
+              ],
+              "yt": "técnica de carrera",
+              "load": "11,3 km/h · 5:20",
+              "track": "tiempo"
+            },
+            {
+              "id": "zancadas-saco",
+              "name": "Ronda 3 · Zancadas con saco",
+              "es": "Ronda 3 · Zancadas con saco",
+              "qty": "50",
+              "unit": "m",
+              "cues": [
+                "Saco en los hombros, rodilla de atrás al piso y te paras del todo.",
+                "Evita: inclinarte hacia adelante."
+              ],
+              "img": "Bodyweight_Walking_Lunge",
+              "alts": [
+                {
+                  "name": "Zancadas con 2 mancuernas de 10 kg",
+                  "qty": "50 m",
+                  "why": "Si no hay saco.",
+                  "needs": [
+                    "mancuernas"
+                  ],
+                  "img": "Dumbbell_Lunges"
+                }
+              ],
+              "yt": "zancadas con saco hyrox técnica",
+              "load": "20 kg",
+              "track": "tiempo"
+            },
+            {
+              "id": "km-4",
+              "name": "Carrera · km 4",
+              "es": "Carrera · km 4",
+              "qty": "1",
+              "unit": "km",
+              "cues": [
+                "A 11,3 km/h, o sea 5:20 por km.",
+                "Anota el tiempo. Que no caiga más de 10–15 s frente al primero."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [
+                {
+                  "name": "Lo mismo en cinta",
+                  "qty": "1 km",
+                  "why": "Si no hay dónde correr en plano. Usa los mismos km/h.",
+                  "needs": [],
+                  "img": "Running_Treadmill"
+                }
+              ],
+              "yt": "técnica de carrera",
+              "load": "11,3 km/h · 5:20",
+              "track": "tiempo"
+            },
+            {
+              "id": "wall-balls",
+              "name": "Ronda 4 · Wall balls",
+              "es": "Ronda 4 · Wall balls",
+              "qty": "25",
+              "unit": "reps",
+              "cues": [
+                "Cadera por debajo de la rodilla. Intenta 25 seguidos; si no, 15 y 10.",
+                "Evita: lanzar con los hombros."
+              ],
+              "img": null,
+              "alts": [
+                {
+                  "name": "Sentadilla con press y 2 mancuernas de 4 kg",
+                  "qty": "25 reps",
+                  "why": "Si no hay balón o dónde lanzarlo.",
+                  "needs": [
+                    "mancuernas"
+                  ],
+                  "img": null
+                }
+              ],
+              "yt": "wall balls técnica",
+              "load": "6 kg · blanco a 3,00 m",
+              "track": "tiempo",
+              "needs": [
+                "balon"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "VC",
+          "letter": "",
+          "title": "Vuelta a la calma",
+          "type": "once",
+          "t": "otros",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "trote-final",
+              "name": "Trote muy suave y caminata",
+              "es": "Trote muy suave y caminata",
+              "qty": "8",
+              "unit": "min",
+              "cues": [
+                "Baja el ritmo poco a poco."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [],
+              "yt": "trote muy suave y caminata técnica",
+              "timer": 480
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "food": {
+    "title": "Día duro",
+    "kcal": 4050,
+    "carb": 600,
+    "prot": 180,
+    "meals": [
+      {
+        "id": "antes-salir",
+        "name": "Antes de salir",
+        "text": "1 banano y 1 bocadillo, 45 min antes"
+      },
+      {
+        "id": "desayuno",
+        "name": "Desayuno",
+        "text": "3 huevos, 2 arepas medianas, 1 banano y 1 vaso de leche"
+      },
+      {
+        "id": "almuerzo",
+        "name": "Almuerzo",
+        "text": "150 g de pollo, carne o pescado, 3 tazas de arroz, ½ taza de fríjol, ½ plátano maduro, ensalada y ¼ de aguacate"
+      },
+      {
+        "id": "merienda",
+        "name": "Merienda",
+        "text": "1 pocillo de yogur griego (200 g), ½ taza de avena, 1 banano y 1 bocadillo, más 1 vaso de jugo. 60–90 min antes del gimnasio"
+      },
+      {
+        "id": "cena",
+        "name": "Cena",
+        "text": "130 g de proteína, 2½ tazas de arroz y verduras"
+      },
+      {
+        "id": "dormir",
+        "name": "Antes de dormir",
+        "text": "1 vaso de leche"
+      },
+      {
+        "id": "creatina",
+        "name": "Creatina",
+        "text": "3–5 g"
+      }
+    ],
+    "notes": [
+      "Cocina con unas 2 cucharadas de aceite en todo el día.",
+      "Proteína en polvo: opcional. Sirve para cambiar el yogur de la merienda, no para sumar comidas.",
+      "Mándale las comidas a tu entrenador en la noche, no al terminar de entrenar."
+    ],
+    "water": [
+      {
+        "k": "Antes de entrenar",
+        "v": "460–920 ml, entre 2 y 4 h antes."
+      },
+      {
+        "k": "Entrenando",
+        "v": "0,4–0,8 litros por hora."
+      }
+    ]
+  }
+}

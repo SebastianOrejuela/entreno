@@ -1,0 +1,494 @@
+{
+  "date": "2027-01-01",
+  "title": "Torso completo",
+  "lead": "Aeróbico suave y torso completo.",
+  "guide": [
+    "4 × 6–10 significa 4 series de 6 a 10 repeticiones. El tiempo es el descanso entre series.",
+    "Aproximación: series livianas antes de las que cuentan.",
+    "Deja 3 significa terminar cuando todavía podrías hacer 3 más. En lo demás, deja 1 o 2.",
+    "Si llegas al máximo de repeticiones en todas las series, la próxima vez sube 2,5 kg.",
+    "Ritmos: suave 9,2–10 km/h (6:00–6:30 por km), carrera 11,3 km/h (5:20) y umbral 12 km/h (5:00–5:03).",
+    "Si la pisada te cambia o la molestia aumenta entre sesiones, cambia la carrera por bici y avisa."
+  ],
+  "sessions": [
+    {
+      "id": "cardio",
+      "name": "Bici o remo suave",
+      "kind": "bike",
+      "t": "carrera",
+      "when": "a la hora que te levantes · 40 min",
+      "blocks": [
+        {
+          "id": "C",
+          "letter": "",
+          "title": "Bici o remo suave",
+          "type": "once",
+          "t": "carrera",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "cardio-suave",
+              "name": "Bici suave",
+              "es": "Bici suave",
+              "qty": "40",
+              "unit": "min",
+              "cues": [
+                "Puedes conversar todo el tiempo.",
+                "Evita: subir la resistencia por aburrimiento."
+              ],
+              "img": "Bicycling_Stationary",
+              "alts": [
+                {
+                  "name": "Remo suave",
+                  "qty": "40 min",
+                  "why": "La otra opción de tu entrenador.",
+                  "needs": [
+                    "remo"
+                  ],
+                  "img": "Rowing_Stationary"
+                },
+                {
+                  "name": "Caminata a paso rápido",
+                  "qty": "40 min",
+                  "why": "Si el gimnasio está cerrado.",
+                  "needs": [],
+                  "img": null
+                }
+              ],
+              "yt": "bici suave técnica",
+              "load": "esfuerzo 2–3 de 10",
+              "timer": 2400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fuerza",
+      "name": "Torso completo",
+      "kind": "gym",
+      "t": "fuerza",
+      "when": "tarde · 85 min · si cierra, sábado por la tarde",
+      "blocks": [
+        {
+          "id": "CA",
+          "letter": "",
+          "title": "Calentamiento",
+          "type": "once",
+          "t": "otros",
+          "notes": [
+            "Las aproximaciones son series livianas del primer ejercicio. No cuentan como series."
+          ],
+          "exercises": [
+            {
+              "id": "cal-bici",
+              "name": "Bici o elíptica suave",
+              "es": "Bici o elíptica suave",
+              "qty": "4",
+              "unit": "min",
+              "cues": [
+                "Suave, para entrar en calor."
+              ],
+              "img": "Bicycling_Stationary",
+              "alts": [],
+              "yt": "bici o elíptica suave técnica",
+              "timer": 240
+            },
+            {
+              "id": "cal-circulos",
+              "name": "Círculos de brazos",
+              "es": "Círculos de brazos",
+              "qty": "10",
+              "unit": "por lado",
+              "cues": [
+                "10 con cada brazo."
+              ],
+              "img": "Arm_Circles",
+              "alts": [],
+              "yt": "círculos de brazos técnica"
+            },
+            {
+              "id": "cal-jalon-cara",
+              "name": "Jalones livianos a la cara",
+              "es": "Jalones livianos a la cara",
+              "qty": "15",
+              "unit": "reps",
+              "cues": [
+                "En polea, a la altura de la cara y con muy poco peso."
+              ],
+              "img": "Face_Pull",
+              "alts": [],
+              "yt": "jalones livianos a la cara técnica"
+            },
+            {
+              "id": "aprox-1",
+              "name": "Aproximación 1: banca, barra sola",
+              "es": "Aproximación 1: banca, barra sola",
+              "qty": "10",
+              "unit": "reps",
+              "cues": [
+                "Solo la barra, 20 kg."
+              ],
+              "img": "Barbell_Bench_Press_-_Medium_Grip",
+              "alts": [],
+              "yt": "press de banca técnica"
+            },
+            {
+              "id": "aprox-2",
+              "name": "Aproximación 2: banca con 40 kg",
+              "es": "Aproximación 2: banca con 40 kg",
+              "qty": "8",
+              "unit": "reps",
+              "cues": [
+                "Barra más 10 kg por lado. Descansa 60 s."
+              ],
+              "img": "Barbell_Bench_Press_-_Medium_Grip",
+              "alts": [],
+              "yt": "press de banca técnica"
+            },
+            {
+              "id": "aprox-3",
+              "name": "Aproximación 3: banca con 60 kg",
+              "es": "Aproximación 3: banca con 60 kg",
+              "qty": "3",
+              "unit": "reps",
+              "cues": [
+                "Barra más 20 kg por lado. Descansa 90 s y empieza las series de verdad."
+              ],
+              "img": "Barbell_Bench_Press_-_Medium_Grip",
+              "alts": [],
+              "yt": "press de banca técnica"
+            }
+          ]
+        },
+        {
+          "id": "F",
+          "letter": "",
+          "title": "Torso completo",
+          "type": "straight",
+          "t": "fuerza",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "press-banca",
+              "name": "Press de banca con barra",
+              "es": "Press de banca con barra",
+              "qty": "8–10",
+              "unit": "reps",
+              "cues": [
+                "Igual que el lunes, con 5 kg menos.",
+                "Baja en 2 s a la mitad del pecho, codos a unos 45°.",
+                "Evita: rebotar la barra."
+              ],
+              "img": "Barbell_Bench_Press_-_Medium_Grip",
+              "alts": [
+                {
+                  "name": "Press en máquina",
+                  "qty": "8 reps",
+                  "why": "Si la banca está ocupada.",
+                  "needs": [],
+                  "img": "Leverage_Chest_Press"
+                }
+              ],
+              "yt": "press de banca con barra técnica",
+              "sets": 3,
+              "rest": 120,
+              "track": "kg",
+              "needs": [
+                "barra",
+                "banco"
+              ],
+              "load": "75 kg"
+            },
+            {
+              "id": "press-militar",
+              "name": "Press militar con mancuernas",
+              "es": "Press militar con mancuernas",
+              "qty": "8–10",
+              "unit": "reps",
+              "cues": [
+                "Igual que el lunes, con un poco menos de peso.",
+                "Evita: arquear la espalda baja."
+              ],
+              "img": "Seated_Dumbbell_Press",
+              "alts": [
+                {
+                  "name": "Press de hombro en máquina",
+                  "qty": "8 reps",
+                  "why": "Si no hay banco o mancuernas libres.",
+                  "needs": [],
+                  "img": "Machine_Shoulder_Military_Press"
+                }
+              ],
+              "yt": "press militar con mancuernas técnica",
+              "sets": 3,
+              "rest": 90,
+              "track": "kg",
+              "needs": [
+                "mancuernas",
+                "banco"
+              ],
+              "load": "22 kg"
+            },
+            {
+              "id": "fondos",
+              "name": "Fondos en paralelas",
+              "es": "Fondos en paralelas",
+              "qty": "10–12",
+              "unit": "reps",
+              "cues": [
+                "Inclínate un poco adelante. Baja hasta 90° de codo.",
+                "Si no llegas a 10, usa la máquina asistida.",
+                "Evita: hundir los hombros abajo."
+              ],
+              "img": "Parallel_Bar_Dip",
+              "alts": [
+                {
+                  "name": "Fondos en máquina asistida",
+                  "qty": "10 reps",
+                  "why": "Si no llegas a 10 con tu peso.",
+                  "needs": [],
+                  "img": null
+                }
+              ],
+              "yt": "fondos en paralelas técnica",
+              "sets": 3,
+              "rest": 90,
+              "track": "kg",
+              "needs": [
+                "paralelas"
+              ]
+            },
+            {
+              "id": "jalon-pecho",
+              "name": "Jalón al pecho",
+              "es": "Jalón al pecho",
+              "qty": "10–12",
+              "unit": "reps",
+              "cues": [
+                "Igual que el miércoles, más liviano y controlado.",
+                "Evita: balancearte."
+              ],
+              "img": "Wide-Grip_Lat_Pulldown",
+              "alts": [
+                {
+                  "name": "Dominadas asistidas",
+                  "qty": "8 reps",
+                  "why": "Si la polea está ocupada.",
+                  "needs": [
+                    "barra-dominadas"
+                  ],
+                  "img": "Band_Assisted_Pull-Up"
+                }
+              ],
+              "yt": "jalón al pecho técnica",
+              "sets": 3,
+              "rest": 90,
+              "track": "kg",
+              "needs": [
+                "polea"
+              ],
+              "load": "66 kg"
+            },
+            {
+              "id": "remo-mancuerna",
+              "name": "Remo con mancuerna",
+              "es": "Remo con mancuerna",
+              "qty": "10–12",
+              "unit": "por lado",
+              "cues": [
+                "Mano y rodilla en el banco. Lleva la mancuerna a la cadera.",
+                "Evita: girar el torso."
+              ],
+              "img": "One-Arm_Dumbbell_Row",
+              "alts": [],
+              "yt": "remo con mancuerna técnica",
+              "sets": 3,
+              "rest": 75,
+              "track": "kg",
+              "needs": [
+                "mancuernas",
+                "banco"
+              ]
+            },
+            {
+              "id": "curl-mancuernas",
+              "name": "Curl de bíceps",
+              "es": "Curl de bíceps",
+              "qty": "8–10",
+              "unit": "reps",
+              "cues": [
+                "Codos quietos. Sube en 1 s, baja en 2 s."
+              ],
+              "img": "Dumbbell_Bicep_Curl",
+              "alts": [],
+              "yt": "curl de bíceps con mancuernas técnica",
+              "sets": 3,
+              "rest": 60,
+              "track": "kg",
+              "needs": [
+                "mancuernas"
+              ],
+              "load": "14 kg"
+            },
+            {
+              "id": "triceps-polea",
+              "name": "Tríceps en polea",
+              "es": "Tríceps en polea",
+              "qty": "10–12",
+              "unit": "reps",
+              "cues": [
+                "Codos pegados al cuerpo. Estira abajo y vuelve hasta 90°.",
+                "Evita: mover los codos."
+              ],
+              "img": "Triceps_Pushdown",
+              "alts": [],
+              "yt": "tríceps en polea técnica",
+              "sets": 3,
+              "rest": 60,
+              "track": "kg",
+              "needs": [
+                "polea"
+              ],
+              "load": "36 kg"
+            }
+          ]
+        },
+        {
+          "id": "TIB",
+          "letter": "",
+          "title": "Tibiales C: pie y rebote",
+          "type": "straight",
+          "t": "otros",
+          "notes": [
+            "No necesitas equipo.",
+            "Si duele un punto exacto del hueso de la canilla, para y avisa."
+          ],
+          "exercises": [
+            {
+              "id": "pogos",
+              "name": "Saltitos de tobillo",
+              "es": "Saltitos de tobillo",
+              "qty": "20",
+              "unit": "s",
+              "cues": [
+                "De pie, rodillas casi quietas. Rebota bajito y rápido con los dos pies.",
+                "Entrena el tobillo para absorber cada paso al correr.",
+                "Evita: saltar alto o caer con el talón."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "saltitos de tobillo técnica",
+              "sets": 3,
+              "rest": 45,
+              "timer": 20
+            },
+            {
+              "id": "soleo-isometrico",
+              "name": "Sóleo quieto a una pierna",
+              "es": "Sóleo quieto a una pierna",
+              "qty": "30",
+              "unit": "s por pierna",
+              "cues": [
+                "Manos en la pared, rodilla doblada unos 30° y talón a media altura.",
+                "Aguanta sin que el talón baje.",
+                "Evita: estirar la rodilla."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "sóleo quieto a una pierna técnica",
+              "sets": 3,
+              "rest": 30
+            },
+            {
+              "id": "pie-corto",
+              "name": "Pie corto",
+              "es": "Pie corto",
+              "qty": "10",
+              "unit": "por pie",
+              "cues": [
+                "Descalzo. Acerca la base del dedo gordo al talón para levantar el arco y aguanta 5 s.",
+                "Evita: encoger los dedos."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "pie corto técnica",
+              "sets": 3,
+              "rest": 30
+            },
+            {
+              "id": "equilibrio-alcance",
+              "name": "Equilibrio a una pierna con alcance",
+              "es": "Equilibrio a una pierna con alcance",
+              "qty": "8",
+              "unit": "por pierna",
+              "cues": [
+                "Parado en un pie, toca el piso adelante, al lado y atrás con el otro. Eso es 1 repetición.",
+                "Rodilla alineada con el pie y arco firme.",
+                "Evita: que el tobillo se vaya hacia adentro."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "equilibrio a una pierna con alcance técnica",
+              "sets": 3,
+              "rest": 30
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "food": {
+    "title": "Día de entreno",
+    "kcal": 3500,
+    "carb": 480,
+    "prot": 175,
+    "meals": [
+      {
+        "id": "desayuno",
+        "name": "Desayuno",
+        "text": "3 huevos, 2 arepas medianas, 1 banano y 1 vaso de leche"
+      },
+      {
+        "id": "almuerzo",
+        "name": "Almuerzo",
+        "text": "150 g de pollo, carne o pescado, 2½ tazas de arroz, ½ taza de fríjol, ½ plátano maduro, ensalada y ¼ de aguacate"
+      },
+      {
+        "id": "merienda",
+        "name": "Merienda",
+        "text": "1 pocillo de yogur griego (200 g), ½ taza de avena, 1 banano y 1 bocadillo. 60–90 min antes del gimnasio"
+      },
+      {
+        "id": "cena",
+        "name": "Cena",
+        "text": "130 g de proteína, 2 tazas de arroz y verduras"
+      },
+      {
+        "id": "dormir",
+        "name": "Antes de dormir",
+        "text": "1 vaso de leche"
+      },
+      {
+        "id": "creatina",
+        "name": "Creatina",
+        "text": "3–5 g"
+      }
+    ],
+    "notes": [
+      "Cocina con unas 2 cucharadas de aceite en todo el día.",
+      "Proteína en polvo: opcional. Sirve para cambiar el yogur de la merienda, no para sumar comidas.",
+      "Mándale las comidas a tu entrenador en la noche, no al terminar de entrenar."
+    ],
+    "water": [
+      {
+        "k": "Antes de entrenar",
+        "v": "460–920 ml, entre 2 y 4 h antes."
+      },
+      {
+        "k": "Entrenando",
+        "v": "0,4–0,8 litros por hora."
+      }
+    ]
+  }
+}

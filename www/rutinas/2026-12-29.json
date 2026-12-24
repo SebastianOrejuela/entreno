@@ -1,0 +1,519 @@
+{
+  "date": "2026-12-29",
+  "title": "Series y pierna",
+  "lead": "El día más duro: series y pierna.",
+  "guide": [
+    "4 × 6–10 significa 4 series de 6 a 10 repeticiones. El tiempo es el descanso entre series.",
+    "Aproximación: series livianas antes de las que cuentan.",
+    "Deja 3 significa terminar cuando todavía podrías hacer 3 más. En lo demás, deja 1 o 2.",
+    "Si llegas al máximo de repeticiones en todas las series, la próxima vez sube 2,5 kg.",
+    "Ritmos: suave 9,2–10 km/h (6:00–6:30 por km), carrera 11,3 km/h (5:20) y umbral 12 km/h (5:00–5:03).",
+    "Si la pisada te cambia o la molestia aumenta entre sesiones, cambia la carrera por bici y avisa."
+  ],
+  "sessions": [
+    {
+      "id": "carrera",
+      "name": "Series de 1 km",
+      "kind": "run",
+      "t": "carrera",
+      "when": "mañana · 55 min",
+      "blocks": [
+        {
+          "id": "CA",
+          "letter": "",
+          "title": "Calentamiento",
+          "type": "once",
+          "t": "otros",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "cal-trote",
+              "name": "Trote muy suave",
+              "es": "Trote muy suave",
+              "qty": "12",
+              "unit": "min",
+              "cues": [
+                "Fácil."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [],
+              "yt": "trote muy suave técnica",
+              "timer": 720
+            },
+            {
+              "id": "cal-acel",
+              "name": "Aceleraciones",
+              "es": "Aceleraciones",
+              "qty": "4×60",
+              "unit": "m",
+              "cues": [
+                "Camina 40 s entre cada una."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "aceleraciones running técnica"
+            }
+          ]
+        },
+        {
+          "id": "R",
+          "letter": "",
+          "title": "Series de 1 km",
+          "type": "straight",
+          "t": "carrera",
+          "notes": [
+            "Pista, calle plana o cinta."
+          ],
+          "exercises": [
+            {
+              "id": "series-1km",
+              "name": "1 km a ritmo",
+              "es": "1 km a ritmo",
+              "qty": "1",
+              "unit": "km",
+              "cues": [
+                "Corre a 12 km/h. Cada kilómetro dura entre 5:00 y 5:03.",
+                "Entre series, 90 s de trote suave.",
+                "Esfuerzo 7–8 de 10: podrías decir 3 o 4 palabras. La quinta sale igual que la primera.",
+                "Si las dos primeras ya pasan de 8, baja a 11,6 km/h (5:10 por km).",
+                "Evita: correrlas más rápido. Es ritmo de umbral, no sprint."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [
+                {
+                  "name": "Lo mismo en cinta",
+                  "qty": "1 km",
+                  "why": "Si no hay dónde correr en plano. Usa los mismos km/h.",
+                  "needs": [],
+                  "img": "Running_Treadmill"
+                }
+              ],
+              "yt": "series de 1 km ritmo umbral",
+              "sets": 5,
+              "rest": 90,
+              "load": "12 km/h · 5:00–5:03 por km",
+              "track": "tiempo"
+            }
+          ]
+        },
+        {
+          "id": "VC",
+          "letter": "",
+          "title": "Vuelta a la calma",
+          "type": "once",
+          "t": "otros",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "trote-final",
+              "name": "Trote muy suave y caminata",
+              "es": "Trote muy suave y caminata",
+              "qty": "8",
+              "unit": "min",
+              "cues": [
+                "Baja el ritmo poco a poco."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [],
+              "yt": "trote muy suave y caminata técnica",
+              "timer": 480
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fuerza",
+      "name": "Pierna",
+      "kind": "gym",
+      "t": "fuerza",
+      "when": "tarde · 80 min · 6 a 8 h después",
+      "blocks": [
+        {
+          "id": "CA",
+          "letter": "",
+          "title": "Calentamiento",
+          "type": "once",
+          "t": "otros",
+          "notes": [
+            "Las aproximaciones no cuentan como series."
+          ],
+          "exercises": [
+            {
+              "id": "cal-bici",
+              "name": "Bici suave",
+              "es": "Bici suave",
+              "qty": "5",
+              "unit": "min",
+              "cues": [
+                "Suave."
+              ],
+              "img": "Bicycling_Stationary",
+              "alts": [],
+              "yt": "bici suave técnica",
+              "timer": 300
+            },
+            {
+              "id": "cal-sentadilla",
+              "name": "Sentadillas sin peso",
+              "es": "Sentadillas sin peso",
+              "qty": "10",
+              "unit": "reps",
+              "cues": [
+                "Solo con tu cuerpo."
+              ],
+              "img": "Bodyweight_Squat",
+              "alts": [],
+              "yt": "sentadillas sin peso técnica"
+            },
+            {
+              "id": "cal-zancadas",
+              "name": "Zancadas sin peso",
+              "es": "Zancadas sin peso",
+              "qty": "10",
+              "unit": "reps",
+              "cues": [
+                "Alternando piernas."
+              ],
+              "img": "Bodyweight_Walking_Lunge",
+              "alts": [],
+              "yt": "zancadas sin peso técnica"
+            },
+            {
+              "id": "cal-balanceos",
+              "name": "Balanceos de pierna",
+              "es": "Balanceos de pierna",
+              "qty": "10",
+              "unit": "por lado",
+              "cues": [
+                "10 con cada pierna."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "balanceos de pierna técnica"
+            },
+            {
+              "id": "aprox-1",
+              "name": "Aproximación 1: frontal, barra sola",
+              "es": "Aproximación 1: frontal, barra sola",
+              "qty": "10",
+              "unit": "reps",
+              "cues": [
+                "Solo la barra, 20 kg."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "sentadilla frontal técnica"
+            },
+            {
+              "id": "aprox-2",
+              "name": "Aproximación 2: frontal con la mitad",
+              "es": "Aproximación 2: frontal con la mitad",
+              "qty": "6",
+              "unit": "reps",
+              "cues": [
+                "La mitad del peso de hoy. Si vas a usar 60 kg, son 30 kg. Descansa 60 s."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "sentadilla frontal técnica"
+            },
+            {
+              "id": "aprox-3",
+              "name": "Aproximación 3: frontal con tres cuartos",
+              "es": "Aproximación 3: frontal con tres cuartos",
+              "qty": "3",
+              "unit": "reps",
+              "cues": [
+                "Tres cuartos del peso de hoy. Si vas a usar 60 kg, son 45 kg. Descansa 90 s y empieza."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "sentadilla frontal técnica"
+            }
+          ]
+        },
+        {
+          "id": "F",
+          "letter": "",
+          "title": "Pierna",
+          "type": "straight",
+          "t": "fuerza",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "sentadilla-frontal",
+              "name": "Sentadilla frontal",
+              "es": "Sentadilla frontal",
+              "qty": "4–6",
+              "unit": "reps",
+              "cues": [
+                "Barra sobre los hombros, codos arriba.",
+                "Baja en 2 s con el torso vertical y sube fuerte.",
+                "Anota el peso: todavía no tienes uno de referencia.",
+                "Evita: que los codos caigan."
+              ],
+              "img": null,
+              "alts": [
+                {
+                  "name": "Prensa de piernas",
+                  "qty": "8 reps",
+                  "why": "Si el rack está ocupado.",
+                  "needs": [],
+                  "img": "Leg_Press"
+                }
+              ],
+              "yt": "sentadilla frontal técnica",
+              "sets": 4,
+              "rest": 150,
+              "track": "kg",
+              "needs": [
+                "barra",
+                "rack"
+              ],
+              "load": "deja 3"
+            },
+            {
+              "id": "rumano-barra",
+              "name": "Peso muerto rumano",
+              "es": "Peso muerto rumano",
+              "qty": "8",
+              "unit": "reps",
+              "cues": [
+                "Antes: 1 serie de 8 con la mitad del peso.",
+                "Rodillas un poco dobladas. Lleva la cadera atrás con la barra pegada a las piernas, hasta media canilla.",
+                "Evita: redondear la espalda."
+              ],
+              "img": null,
+              "alts": [
+                {
+                  "name": "Peso muerto rumano con mancuernas",
+                  "qty": "8 reps",
+                  "why": "Si no hay barra libre.",
+                  "needs": [
+                    "mancuernas"
+                  ],
+                  "img": "Stiff-Legged_Dumbbell_Deadlift"
+                }
+              ],
+              "yt": "peso muerto rumano con barra técnica",
+              "sets": 3,
+              "rest": 120,
+              "track": "kg",
+              "needs": [
+                "barra"
+              ],
+              "load": "deja 3"
+            },
+            {
+              "id": "bulgara",
+              "name": "Sentadilla búlgara",
+              "es": "Sentadilla búlgara",
+              "qty": "8",
+              "unit": "por pierna",
+              "cues": [
+                "Pie de atrás en el banco. Baja vertical hasta que el muslo quede paralelo al piso.",
+                "Evita: que la rodilla se vaya hacia adentro."
+              ],
+              "img": null,
+              "alts": [
+                {
+                  "name": "Zancadas con mancuernas",
+                  "qty": "8 por pierna",
+                  "why": "Si no hay banco libre.",
+                  "needs": [
+                    "mancuernas"
+                  ],
+                  "img": "Dumbbell_Lunges"
+                }
+              ],
+              "yt": "sentadilla búlgara técnica",
+              "sets": 3,
+              "rest": 90,
+              "track": "kg",
+              "needs": [
+                "mancuernas",
+                "banco"
+              ],
+              "load": "deja 3"
+            },
+            {
+              "id": "curl-isquios",
+              "name": "Curl de isquios sentado",
+              "es": "Curl de isquios sentado",
+              "qty": "10–12",
+              "unit": "reps",
+              "cues": [
+                "Baja en 1 s, aguanta 1 s y vuelve en 3 s.",
+                "Evita: despegar la cadera."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "curl de isquios sentado técnica",
+              "sets": 3,
+              "rest": 60,
+              "track": "kg",
+              "needs": []
+            },
+            {
+              "id": "pantorrilla-pie",
+              "name": "Pantorrilla de pie",
+              "es": "Pantorrilla de pie",
+              "qty": "12",
+              "unit": "reps",
+              "cues": [
+                "Sube en 1 s, aguanta 1 s y baja en 3 s hasta estirar.",
+                "Evita: rebotar abajo."
+              ],
+              "img": "Rocking_Standing_Calf_Raise",
+              "alts": [],
+              "yt": "pantorrilla de pie técnica",
+              "sets": 3,
+              "rest": 60,
+              "track": "kg",
+              "needs": []
+            },
+            {
+              "id": "soleo",
+              "name": "Pantorrilla sentado",
+              "es": "Pantorrilla sentado",
+              "qty": "15",
+              "unit": "reps",
+              "cues": [
+                "Mismo ritmo: sube en 1 s, aguanta 1 s y baja en 3 s.",
+                "Ya te sobraba: si haces 15 en las tres, sube 5 kg.",
+                "Evita: hacer medio recorrido."
+              ],
+              "img": "Seated_Calf_Raise",
+              "alts": [],
+              "yt": "pantorrilla sentado técnica",
+              "sets": 3,
+              "rest": 60,
+              "track": "kg",
+              "needs": [],
+              "load": "20 kg"
+            }
+          ]
+        },
+        {
+          "id": "TIB",
+          "letter": "",
+          "title": "Tibiales B: fuerza",
+          "type": "straight",
+          "t": "otros",
+          "notes": [
+            "Si duele un punto exacto del hueso de la canilla, para y avisa."
+          ],
+          "exercises": [
+            {
+              "id": "tibial-pared",
+              "name": "Tibial anterior en la pared",
+              "es": "Tibial anterior en la pared",
+              "qty": "15",
+              "unit": "reps",
+              "cues": [
+                "Espalda en la pared, pies a 30 cm. Sube las puntas, aguanta 1 s y baja en 2 s.",
+                "Evita: despegar la cadera."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "tibial anterior en la pared técnica",
+              "sets": 3,
+              "rest": 45
+            },
+            {
+              "id": "tibial-posterior-banda",
+              "name": "Tobillo hacia adentro con banda",
+              "es": "Tobillo hacia adentro con banda",
+              "qty": "12",
+              "unit": "por pie",
+              "cues": [
+                "Sentado, banda en la parte interna del pie.",
+                "Lleva la punta hacia adentro y abajo, aguanta 1 s y vuelve en 3 s.",
+                "Trabaja el tibial posterior, que sostiene el arco.",
+                "Evita: mover la rodilla."
+              ],
+              "img": null,
+              "alts": [
+                {
+                  "name": "El mismo movimiento en polea baja con tobillera",
+                  "qty": "12 por pie",
+                  "why": "Si no hay banda: polea abajo, de modo que jale el pie hacia afuera.",
+                  "needs": [
+                    "polea"
+                  ],
+                  "img": null
+                }
+              ],
+              "yt": "tobillo hacia adentro con banda técnica",
+              "sets": 3,
+              "rest": 30,
+              "load": "deja 2",
+              "needs": [
+                "banda"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "food": {
+    "title": "Día duro",
+    "kcal": 4050,
+    "carb": 600,
+    "prot": 180,
+    "meals": [
+      {
+        "id": "antes-salir",
+        "name": "Antes de salir",
+        "text": "1 banano y 1 bocadillo, 45 min antes"
+      },
+      {
+        "id": "desayuno",
+        "name": "Desayuno",
+        "text": "3 huevos, 2 arepas medianas, 1 banano y 1 vaso de leche"
+      },
+      {
+        "id": "almuerzo",
+        "name": "Almuerzo",
+        "text": "150 g de pollo, carne o pescado, 3 tazas de arroz, ½ taza de fríjol, ½ plátano maduro, ensalada y ¼ de aguacate"
+      },
+      {
+        "id": "merienda",
+        "name": "Merienda",
+        "text": "1 pocillo de yogur griego (200 g), ½ taza de avena, 1 banano y 1 bocadillo, más 1 vaso de jugo. 60–90 min antes del gimnasio"
+      },
+      {
+        "id": "cena",
+        "name": "Cena",
+        "text": "130 g de proteína, 2½ tazas de arroz y verduras"
+      },
+      {
+        "id": "dormir",
+        "name": "Antes de dormir",
+        "text": "1 vaso de leche"
+      },
+      {
+        "id": "creatina",
+        "name": "Creatina",
+        "text": "3–5 g"
+      }
+    ],
+    "notes": [
+      "Cocina con unas 2 cucharadas de aceite en todo el día.",
+      "Proteína en polvo: opcional. Sirve para cambiar el yogur de la merienda, no para sumar comidas.",
+      "Mándale las comidas a tu entrenador en la noche, no al terminar de entrenar."
+    ],
+    "water": [
+      {
+        "k": "Antes de entrenar",
+        "v": "460–920 ml, entre 2 y 4 h antes."
+      },
+      {
+        "k": "Entrenando",
+        "v": "0,4–0,8 litros por hora."
+      }
+    ]
+  }
+}

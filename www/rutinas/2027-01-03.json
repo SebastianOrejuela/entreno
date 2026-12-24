@@ -1,0 +1,116 @@
+{
+  "date": "2027-01-03",
+  "title": "Carrera larga",
+  "lead": "Base aeróbica.",
+  "guide": [
+    "4 × 6–10 significa 4 series de 6 a 10 repeticiones. El tiempo es el descanso entre series.",
+    "Aproximación: series livianas antes de las que cuentan.",
+    "Deja 3 significa terminar cuando todavía podrías hacer 3 más. En lo demás, deja 1 o 2.",
+    "Si llegas al máximo de repeticiones en todas las series, la próxima vez sube 2,5 kg.",
+    "Ritmos: suave 9,2–10 km/h (6:00–6:30 por km), carrera 11,3 km/h (5:20) y umbral 12 km/h (5:00–5:03).",
+    "Si la pisada te cambia o la molestia aumenta entre sesiones, cambia la carrera por bici y avisa."
+  ],
+  "sessions": [
+    {
+      "id": "carrera",
+      "name": "Carrera larga suave",
+      "kind": "run",
+      "t": "carrera",
+      "when": "60 min",
+      "blocks": [
+        {
+          "id": "R",
+          "letter": "",
+          "title": "Carrera larga suave",
+          "type": "once",
+          "t": "carrera",
+          "notes": [
+            "Terreno plano.",
+            "Si juegas hockey, el partido cuenta como sesión dura: ese día quita la carrera. No lo pongas la víspera del martes ni del sábado."
+          ],
+          "exercises": [
+            {
+              "id": "carrera-larga",
+              "name": "Ritmo continuo",
+              "es": "Ritmo continuo",
+              "qty": "60",
+              "unit": "min",
+              "cues": [
+                "Entre 9,2 y 10 km/h, o sea 6:00–6:30 por km.",
+                "Debes poder hablar en frases completas. Si no puedes, baja el ritmo. Lleva agua.",
+                "Evita: terminar compitiendo."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [
+                {
+                  "name": "Lo mismo en cinta",
+                  "qty": "60 min",
+                  "why": "Si no hay dónde correr en plano. Usa los mismos km/h.",
+                  "needs": [],
+                  "img": "Running_Treadmill"
+                }
+              ],
+              "yt": "carrera continua suave técnica",
+              "load": "9,2–10 km/h",
+              "timer": 3600
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "food": {
+    "title": "Día de entreno",
+    "kcal": 3500,
+    "carb": 480,
+    "prot": 175,
+    "meals": [
+      {
+        "id": "desayuno",
+        "name": "Desayuno",
+        "text": "3 huevos, 2 arepas medianas, 1 banano y 1 vaso de leche"
+      },
+      {
+        "id": "almuerzo",
+        "name": "Almuerzo",
+        "text": "150 g de pollo, carne o pescado, 2½ tazas de arroz, ½ taza de fríjol, ½ plátano maduro, ensalada y ¼ de aguacate"
+      },
+      {
+        "id": "merienda",
+        "name": "Merienda",
+        "text": "1 pocillo de yogur griego (200 g), ½ taza de avena, 1 banano y 1 bocadillo. 60–90 min antes del gimnasio"
+      },
+      {
+        "id": "cena",
+        "name": "Cena",
+        "text": "130 g de proteína, 2 tazas de arroz y verduras"
+      },
+      {
+        "id": "dormir",
+        "name": "Antes de dormir",
+        "text": "1 vaso de leche"
+      },
+      {
+        "id": "creatina",
+        "name": "Creatina",
+        "text": "3–5 g"
+      }
+    ],
+    "notes": [
+      "Pésate hoy en ayunas: con eso se ajustan las cantidades.",
+      "Cocina con unas 2 cucharadas de aceite en todo el día.",
+      "Proteína en polvo: opcional. Sirve para cambiar el yogur de la merienda, no para sumar comidas.",
+      "Mándale las comidas a tu entrenador en la noche, no al terminar de entrenar."
+    ],
+    "water": [
+      {
+        "k": "Antes de entrenar",
+        "v": "460–920 ml, entre 2 y 4 h antes."
+      },
+      {
+        "k": "Entrenando",
+        "v": "0,4–0,8 litros por hora."
+      }
+    ]
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "date": "2026-12-30",
+  "title": "Trote y espalda",
+  "lead": "Correr fácil y espalda fuerte.",
+  "guide": [
+    "4 × 6–10 significa 4 series de 6 a 10 repeticiones. El tiempo es el descanso entre series.",
+    "Aproximación: series livianas antes de las que cuentan.",
+    "Deja 3 significa terminar cuando todavía podrías hacer 3 más. En lo demás, deja 1 o 2.",
+    "Si llegas al máximo de repeticiones en todas las series, la próxima vez sube 2,5 kg.",
+    "Ritmos: suave 9,2–10 km/h (6:00–6:30 por km), carrera 11,3 km/h (5:20) y umbral 12 km/h (5:00–5:03).",
+    "Si la pisada te cambia o la molestia aumenta entre sesiones, cambia la carrera por bici y avisa."
+  ],
+  "sessions": [
+    {
+      "id": "carrera",
+      "name": "Carrera suave",
+      "kind": "run",
+      "t": "carrera",
+      "when": "mañana · 40 min",
+      "blocks": [
+        {
+          "id": "R",
+          "letter": "",
+          "title": "Carrera suave",
+          "type": "once",
+          "t": "carrera",
+          "notes": [
+            "Terreno plano."
+          ],
+          "exercises": [
+            {
+              "id": "trote-40",
+              "name": "Ritmo continuo",
+              "es": "Ritmo continuo",
+              "qty": "40",
+              "unit": "min",
+              "cues": [
+                "Entre 9,2 y 10 km/h, o sea 6:00–6:30 por km.",
+                "Debes poder hablar en frases completas. Si no puedes, baja el ritmo aunque el reloj diga que vas bien.",
+                "Evita: convertirla en otra sesión dura."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [
+                {
+                  "name": "Lo mismo en cinta",
+                  "qty": "40 min",
+                  "why": "Si no hay dónde correr en plano. Usa los mismos km/h.",
+                  "needs": [],
+                  "img": "Running_Treadmill"
+                }
+              ],
+              "yt": "trote suave técnica",
+              "load": "9,2–10 km/h",
+              "timer": 2400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fuerza",
+      "name": "Espalda y bíceps",
+      "kind": "gym",
+      "t": "fuerza",
+      "when": "tarde · 75 min",
+      "blocks": [
+        {
+          "id": "CA",
+          "letter": "",
+          "title": "Calentamiento",
+          "type": "once",
+          "t": "otros",
+          "notes": [
+            "Las aproximaciones son series livianas del primer ejercicio. No cuentan como series."
+          ],
+          "exercises": [
+            {
+              "id": "cal-bici",
+              "name": "Bici o elíptica suave",
+              "es": "Bici o elíptica suave",
+              "qty": "4",
+              "unit": "min",
+              "cues": [
+                "Suave, para entrar en calor."
+              ],
+              "img": "Bicycling_Stationary",
+              "alts": [],
+              "yt": "bici o elíptica suave técnica",
+              "timer": 240
+            },
+            {
+              "id": "cal-circulos",
+              "name": "Círculos de brazos",
+              "es": "Círculos de brazos",
+              "qty": "10",
+              "unit": "por lado",
+              "cues": [
+                "10 con cada brazo."
+              ],
+              "img": "Arm_Circles",
+              "alts": [],
+              "yt": "círculos de brazos técnica"
+            },
+            {
+              "id": "cal-jalon-cara",
+              "name": "Jalones livianos a la cara",
+              "es": "Jalones livianos a la cara",
+              "qty": "15",
+              "unit": "reps",
+              "cues": [
+                "En polea, a la altura de la cara y con muy poco peso."
+              ],
+              "img": "Face_Pull",
+              "alts": [],
+              "yt": "jalones livianos a la cara técnica"
+            },
+            {
+              "id": "aprox-1",
+              "name": "Aproximación 1: jalón con 36 kg",
+              "es": "Aproximación 1: jalón con 36 kg",
+              "qty": "8",
+              "unit": "reps",
+              "cues": [
+                "Descansa 60 s."
+              ],
+              "img": "Wide-Grip_Lat_Pulldown",
+              "alts": [],
+              "yt": "jalón al pecho técnica"
+            },
+            {
+              "id": "aprox-2",
+              "name": "Aproximación 2: jalón con 55 kg",
+              "es": "Aproximación 2: jalón con 55 kg",
+              "qty": "4",
+              "unit": "reps",
+              "cues": [
+                "Descansa 90 s y empieza las series de verdad."
+              ],
+              "img": "Wide-Grip_Lat_Pulldown",
+              "alts": [],
+              "yt": "jalón al pecho técnica"
+            }
+          ]
+        },
+        {
+          "id": "F",
+          "letter": "",
+          "title": "Espalda y bíceps",
+          "type": "straight",
+          "t": "fuerza",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "jalon-pecho",
+              "name": "Jalón al pecho",
+              "es": "Jalón al pecho",
+              "qty": "8–10",
+              "unit": "reps",
+              "cues": [
+                "Baja primero los hombros y lleva la barra a la clavícula.",
+                "Evita: balancearte."
+              ],
+              "img": "Wide-Grip_Lat_Pulldown",
+              "alts": [
+                {
+                  "name": "Dominadas asistidas",
+                  "qty": "8 reps",
+                  "why": "Si la polea está ocupada.",
+                  "needs": [
+                    "barra-dominadas"
+                  ],
+                  "img": "Band_Assisted_Pull-Up"
+                }
+              ],
+              "yt": "jalón al pecho técnica",
+              "sets": 4,
+              "rest": 90,
+              "track": "kg",
+              "needs": [
+                "polea"
+              ],
+              "load": "73 kg"
+            },
+            {
+              "id": "remo-maquina",
+              "name": "Remo en máquina",
+              "es": "Remo en máquina",
+              "qty": "8–10",
+              "unit": "reps",
+              "cues": [
+                "Antes: 1 serie de 8 con 36 kg.",
+                "Pecho en el respaldo. Junta las escápulas 1 s y vuelve en 2 s.",
+                "El PDF pone 70 kg calculados de la polea. El 15 ya hiciste 10, 8 y 8 con 72 kg en máquina.",
+                "Evita: encoger los hombros."
+              ],
+              "img": "Leverage_Iso_Row",
+              "alts": [
+                {
+                  "name": "Remo sentado en polea",
+                  "qty": "8 reps",
+                  "why": "Si la máquina está ocupada. Usa 70 kg.",
+                  "needs": [
+                    "polea"
+                  ],
+                  "img": "Seated_Cable_Rows"
+                }
+              ],
+              "yt": "remo en máquina técnica",
+              "sets": 4,
+              "rest": 90,
+              "track": "kg",
+              "needs": [],
+              "load": "72 kg"
+            },
+            {
+              "id": "pullover-polea",
+              "name": "Pullover en polea",
+              "es": "Pullover en polea",
+              "qty": "10–12",
+              "unit": "reps",
+              "cues": [
+                "Brazos casi rectos. Lleva la barra de la frente a los muslos usando la espalda.",
+                "Evita: doblar los codos."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "pullover en polea técnica",
+              "sets": 3,
+              "rest": 60,
+              "track": "kg",
+              "needs": [
+                "polea"
+              ]
+            },
+            {
+              "id": "pajaros-maquina",
+              "name": "Pájaros en máquina",
+              "es": "Pájaros en máquina",
+              "qty": "12",
+              "unit": "reps",
+              "cues": [
+                "Pecho contra el respaldo. Abre los brazos hacia atrás y vuelve en 2 s.",
+                "Evita: subir los hombros."
+              ],
+              "img": "Reverse_Machine_Flyes",
+              "alts": [
+                {
+                  "name": "Pájaros con mancuernas",
+                  "qty": "12 reps",
+                  "why": "Si la máquina está ocupada.",
+                  "needs": [
+                    "mancuernas"
+                  ],
+                  "img": "Reverse_Flyes"
+                }
+              ],
+              "yt": "pájaros en máquina técnica",
+              "sets": 3,
+              "rest": 60,
+              "track": "kg",
+              "needs": []
+            },
+            {
+              "id": "predicador",
+              "name": "Predicador con barra",
+              "es": "Predicador con barra",
+              "qty": "10",
+              "unit": "reps",
+              "cues": [
+                "Brazos apoyados. Sube en 1 s y baja en 3 s, sin soltar abajo.",
+                "Evita: despegar los codos."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "curl predicador con barra técnica",
+              "sets": 3,
+              "rest": 75,
+              "track": "kg",
+              "needs": []
+            },
+            {
+              "id": "curl-inclinado",
+              "name": "Curl en banco inclinado",
+              "es": "Curl en banco inclinado",
+              "qty": "10–12",
+              "unit": "reps",
+              "cues": [
+                "Banco a 45–60°, brazos colgando. Aquí el bíceps va más estirado.",
+                "Evita: llevar los codos adelante."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "curl en banco inclinado técnica",
+              "sets": 3,
+              "rest": 60,
+              "track": "kg",
+              "needs": [
+                "mancuernas",
+                "banco"
+              ],
+              "load": "menos de 14 kg"
+            },
+            {
+              "id": "curl-martillo",
+              "name": "Curl martillo",
+              "es": "Curl martillo",
+              "qty": "10",
+              "unit": "reps",
+              "cues": [
+                "Palmas enfrentadas, codos quietos.",
+                "Evita: impulsarte con la espalda."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "curl martillo técnica",
+              "sets": 3,
+              "rest": 60,
+              "track": "kg",
+              "needs": [
+                "mancuernas"
+              ],
+              "load": "14 kg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "food": {
+    "title": "Día de entreno",
+    "kcal": 3500,
+    "carb": 480,
+    "prot": 175,
+    "meals": [
+      {
+        "id": "desayuno",
+        "name": "Desayuno",
+        "text": "3 huevos, 2 arepas medianas, 1 banano y 1 vaso de leche"
+      },
+      {
+        "id": "almuerzo",
+        "name": "Almuerzo",
+        "text": "150 g de pollo, carne o pescado, 2½ tazas de arroz, ½ taza de fríjol, ½ plátano maduro, ensalada y ¼ de aguacate"
+      },
+      {
+        "id": "merienda",
+        "name": "Merienda",
+        "text": "1 pocillo de yogur griego (200 g), ½ taza de avena, 1 banano y 1 bocadillo. 60–90 min antes del gimnasio"
+      },
+      {
+        "id": "cena",
+        "name": "Cena",
+        "text": "130 g de proteína, 2 tazas de arroz y verduras"
+      },
+      {
+        "id": "dormir",
+        "name": "Antes de dormir",
+        "text": "1 vaso de leche"
+      },
+      {
+        "id": "creatina",
+        "name": "Creatina",
+        "text": "3–5 g"
+      }
+    ],
+    "notes": [
+      "Cocina con unas 2 cucharadas de aceite en todo el día.",
+      "Proteína en polvo: opcional. Sirve para cambiar el yogur de la merienda, no para sumar comidas.",
+      "Mándale las comidas a tu entrenador en la noche, no al terminar de entrenar."
+    ],
+    "water": [
+      {
+        "k": "Antes de entrenar",
+        "v": "460–920 ml, entre 2 y 4 h antes."
+      },
+      {
+        "k": "Entrenando",
+        "v": "0,4–0,8 litros por hora."
+      }
+    ]
+  }
+}

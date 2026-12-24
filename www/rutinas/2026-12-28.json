@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-28",
+  "title": "Piscina y pecho",
+  "lead": "Piernas suaves y torso fuerte.",
+  "guide": [
+    "4 × 6–10 significa 4 series de 6 a 10 repeticiones. El tiempo es el descanso entre series.",
+    "Aproximación: series livianas antes de las que cuentan.",
+    "Deja 3 significa terminar cuando todavía podrías hacer 3 más. En lo demás, deja 1 o 2.",
+    "Si llegas al máximo de repeticiones en todas las series, la próxima vez sube 2,5 kg.",
+    "Ritmos: suave 9,2–10 km/h (6:00–6:30 por km), carrera 11,3 km/h (5:20) y umbral 12 km/h (5:00–5:03).",
+    "Si la pisada te cambia o la molestia aumenta entre sesiones, cambia la carrera por bici y avisa."
+  ],
+  "sessions": [
+    {
+      "id": "piscina",
+      "name": "Piscina",
+      "kind": "swim",
+      "t": "carrera",
+      "when": "mañana · 30 min",
+      "blocks": [
+        {
+          "id": "P",
+          "letter": "",
+          "title": "Piscina suave",
+          "type": "once",
+          "t": "carrera",
+          "notes": [
+            "Cabeza afuera y gorro, por las trenzas.",
+            "Sin piscina: 30 min de bici con resistencia baja, a 80–90 pedaleadas por minuto."
+          ],
+          "exercises": [
+            {
+              "id": "trote-agua",
+              "name": "Trote en el agua",
+              "es": "Trote en el agua",
+              "qty": "5",
+              "unit": "min",
+              "cues": [
+                "Agua al pecho. Rodillas arriba, brazos como al correr."
+              ],
+              "img": null,
+              "alts": [
+                {
+                  "name": "Bici suave, en vez de toda la piscina",
+                  "qty": "30 min",
+                  "why": "Si no hay piscina: resistencia baja, a 80–90 pedaleadas por minuto. Marca también los otros dos pasos.",
+                  "needs": [],
+                  "img": "Bicycling_Stationary"
+                }
+              ],
+              "yt": "trote en el agua técnica",
+              "timer": 300
+            },
+            {
+              "id": "patada-tabla",
+              "name": "Patada con tabla",
+              "es": "Patada con tabla",
+              "qty": "6×2",
+              "unit": "min",
+              "cues": [
+                "Descansa 1 min suave entre cada una.",
+                "Brazos estirados sobre la tabla. Patada corta desde la cadera, tobillos sueltos.",
+                "Evita: patear desde la rodilla."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "patada con tabla natación técnica"
+            },
+            {
+              "id": "calma-agua",
+              "name": "Vuelta a la calma",
+              "es": "Vuelta a la calma",
+              "qty": "5",
+              "unit": "min",
+              "cues": [
+                "Camina en el agua y mueve suave cadera y tobillos."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "vuelta a la calma técnica",
+              "timer": 300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fuerza",
+      "name": "Pecho, hombro y tríceps",
+      "kind": "gym",
+      "t": "fuerza",
+      "when": "tarde · 80 min",
+      "blocks": [
+        {
+          "id": "CA",
+          "letter": "",
+          "title": "Calentamiento",
+          "type": "once",
+          "t": "otros",
+          "notes": [
+            "Las aproximaciones son series livianas del primer ejercicio. No cuentan como series."
+          ],
+          "exercises": [
+            {
+              "id": "cal-bici",
+              "name": "Bici o elíptica suave",
+              "es": "Bici o elíptica suave",
+              "qty": "4",
+              "unit": "min",
+              "cues": [
+                "Suave, para entrar en calor."
+              ],
+              "img": "Bicycling_Stationary",
+              "alts": [],
+              "yt": "bici o elíptica suave técnica",
+              "timer": 240
+            },
+            {
+              "id": "cal-circulos",
+              "name": "Círculos de brazos",
+              "es": "Círculos de brazos",
+              "qty": "10",
+              "unit": "por lado",
+              "cues": [
+                "10 con cada brazo."
+              ],
+              "img": "Arm_Circles",
+              "alts": [],
+              "yt": "círculos de brazos técnica"
+            },
+            {
+              "id": "cal-jalon-cara",
+              "name": "Jalones livianos a la cara",
+              "es": "Jalones livianos a la cara",
+              "qty": "15",
+              "unit": "reps",
+              "cues": [
+                "En polea, a la altura de la cara y con muy poco peso."
+              ],
+              "img": "Face_Pull",
+              "alts": [],
+              "yt": "jalones livianos a la cara técnica"
+            },
+            {
+              "id": "aprox-1",
+              "name": "Aproximación 1: banca, barra sola",
+              "es": "Aproximación 1: banca, barra sola",
+              "qty": "10",
+              "unit": "reps",
+              "cues": [
+                "Solo la barra, 20 kg."
+              ],
+              "img": "Barbell_Bench_Press_-_Medium_Grip",
+              "alts": [],
+              "yt": "press de banca técnica"
+            },
+            {
+              "id": "aprox-2",
+              "name": "Aproximación 2: banca con 40 kg",
+              "es": "Aproximación 2: banca con 40 kg",
+              "qty": "8",
+              "unit": "reps",
+              "cues": [
+                "Barra más 10 kg por lado. Descansa 60 s."
+              ],
+              "img": "Barbell_Bench_Press_-_Medium_Grip",
+              "alts": [],
+              "yt": "press de banca técnica"
+            },
+            {
+              "id": "aprox-3",
+              "name": "Aproximación 3: banca con 60 kg",
+              "es": "Aproximación 3: banca con 60 kg",
+              "qty": "4",
+              "unit": "reps",
+              "cues": [
+                "Barra más 20 kg por lado. Descansa 90 s y empieza las series de verdad."
+              ],
+              "img": "Barbell_Bench_Press_-_Medium_Grip",
+              "alts": [],
+              "yt": "press de banca técnica"
+            }
+          ]
+        },
+        {
+          "id": "F",
+          "letter": "",
+          "title": "Pecho, hombro y tríceps",
+          "type": "straight",
+          "t": "fuerza",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "press-banca",
+              "name": "Press de banca con barra",
+              "es": "Press de banca con barra",
+              "qty": "6–10",
+              "unit": "reps",
+              "cues": [
+                "Escápulas juntas, pies firmes.",
+                "Baja en 2 s a la mitad del pecho, codos a unos 45°.",
+                "Evita: rebotar la barra."
+              ],
+              "img": "Barbell_Bench_Press_-_Medium_Grip",
+              "alts": [
+                {
+                  "name": "Press en máquina",
+                  "qty": "8 reps",
+                  "why": "Si la banca está ocupada.",
+                  "needs": [],
+                  "img": "Leverage_Chest_Press"
+                }
+              ],
+              "yt": "press de banca con barra técnica",
+              "sets": 4,
+              "rest": 120,
+              "track": "kg",
+              "needs": [
+                "barra",
+                "banco"
+              ],
+              "load": "80 kg"
+            },
+            {
+              "id": "press-inclinado-barra",
+              "name": "Press inclinado con mancuernas",
+              "es": "Press inclinado con barra",
+              "qty": "8–10",
+              "unit": "reps",
+              "cues": [
+                "Antes: 1 serie de 6 con 35 kg.",
+                "Banco a 30°. Baja en 2 s a la parte alta del pecho y empuja.",
+                "El 14 hiciste 10, 8 y 7 con 70 kg: busca 8 o más en todas.",
+                "Evita: rebotar la barra en el pecho."
+              ],
+              "img": null,
+              "alts": [
+                {
+                  "name": "Press inclinado con mancuernas",
+                  "qty": "8 reps",
+                  "why": "La versión escrita en el PDF. Elige un peso que te deje 1 o 2 repeticiones: los 70 kg son de barra.",
+                  "needs": [
+                    "mancuernas",
+                    "banco"
+                  ],
+                  "img": "Incline_Dumbbell_Press"
+                }
+              ],
+              "yt": "press inclinado con barra técnica",
+              "sets": 3,
+              "rest": 90,
+              "track": "kg",
+              "needs": [
+                "barra",
+                "banco"
+              ],
+              "interp": "El PDF dice mancuernas con 70 kg, pero tus 70 kg fueron con barra.",
+              "ask": "¿El press inclinado de 70 kg lo hago con barra, como el 14 de diciembre?",
+              "load": "70 kg en total"
+            },
+            {
+              "id": "aperturas-maquina",
+              "name": "Peck fly",
+              "es": "Aperturas en máquina",
+              "qty": "10–12",
+              "unit": "reps",
+              "cues": [
+                "Codos apenas doblados. Junta las manos, aprieta 1 s y abre en 2 s.",
+                "Evita: abrir más allá de lo cómodo para el hombro."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "peck fly máquina técnica",
+              "sets": 3,
+              "rest": 60,
+              "track": "kg",
+              "needs": []
+            },
+            {
+              "id": "press-militar",
+              "name": "Press militar con mancuernas",
+              "es": "Press militar con mancuernas",
+              "qty": "8–10",
+              "unit": "reps",
+              "cues": [
+                "Antes: 1 serie de 8 con 12 kg.",
+                "Sentado, mancuernas a la altura de las orejas, abdomen apretado.",
+                "Evita: arquear la espalda baja."
+              ],
+              "img": "Seated_Dumbbell_Press",
+              "alts": [
+                {
+                  "name": "Press de hombro en máquina",
+                  "qty": "8 reps",
+                  "why": "Si no hay banco o mancuernas libres.",
+                  "needs": [],
+                  "img": "Machine_Shoulder_Military_Press"
+                }
+              ],
+              "yt": "press militar con mancuernas técnica",
+              "sets": 3,
+              "rest": 90,
+              "track": "kg",
+              "needs": [
+                "mancuernas",
+                "banco"
+              ],
+              "load": "24 kg"
+            },
+            {
+              "id": "elev-laterales",
+              "name": "Elevaciones laterales",
+              "es": "Elevaciones laterales",
+              "qty": "10–12",
+              "unit": "reps",
+              "cues": [
+                "Sube hasta la altura del hombro y baja en 2 s.",
+                "Evita: impulsarte con el cuerpo."
+              ],
+              "img": "Side_Lateral_Raise",
+              "alts": [],
+              "yt": "elevaciones laterales técnica",
+              "sets": 3,
+              "rest": 60,
+              "track": "kg",
+              "needs": [
+                "mancuernas"
+              ],
+              "load": "12 kg"
+            },
+            {
+              "id": "triceps-polea",
+              "name": "Tríceps en polea",
+              "es": "Tríceps en polea",
+              "qty": "10–12",
+              "unit": "reps",
+              "cues": [
+                "Codos pegados al cuerpo. Estira abajo y vuelve hasta 90°.",
+                "Evita: mover los codos."
+              ],
+              "img": "Triceps_Pushdown",
+              "alts": [],
+              "yt": "tríceps en polea técnica",
+              "sets": 3,
+              "rest": 60,
+              "track": "kg",
+              "needs": [
+                "polea"
+              ],
+              "load": "36 kg"
+            }
+          ]
+        },
+        {
+          "id": "TIB",
+          "letter": "",
+          "title": "Tibiales A: lados del tobillo",
+          "type": "straight",
+          "t": "otros",
+          "notes": [
+            "Unos 10 minutos. No cansa la pantorrilla, porque mañana hay series.",
+            "Si duele un punto exacto del hueso de la canilla, para y avisa."
+          ],
+          "exercises": [
+            {
+              "id": "caminata-talones",
+              "name": "Caminata en talones",
+              "es": "Caminata en talones",
+              "qty": "30",
+              "unit": "m",
+              "cues": [
+                "Puntas arriba todo el tiempo, pasos cortos y rodillas casi estiradas.",
+                "Trabaja el tibial anterior, el músculo del frente de la canilla.",
+                "Evita: dejar caer las puntas al cansarte."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "caminata en talones técnica",
+              "sets": 3,
+              "rest": 45
+            },
+            {
+              "id": "eversion-banda",
+              "name": "Tobillo hacia afuera con banda",
+              "es": "Tobillo hacia afuera con banda",
+              "qty": "15",
+              "unit": "por pie",
+              "cues": [
+                "Sentado, pierna estirada y banda en la parte de adelante del pie.",
+                "Lleva el pie hacia afuera, aguanta 1 s y vuelve en 3 s.",
+                "Trabaja los peroneos, que estabilizan el tobillo.",
+                "Evita: girar la rodilla o la cadera."
+              ],
+              "img": null,
+              "alts": [
+                {
+                  "name": "El mismo movimiento en polea baja con tobillera",
+                  "qty": "15 por pie",
+                  "why": "Si no hay banda: polea abajo, de modo que jale el pie hacia adentro.",
+                  "needs": [
+                    "polea"
+                  ],
+                  "img": null
+                }
+              ],
+              "yt": "tobillo hacia afuera con banda técnica",
+              "sets": 3,
+              "rest": 30,
+              "load": "deja 2",
+              "needs": [
+                "banda"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "food": {
+    "title": "Día de entreno",
+    "kcal": 3500,
+    "carb": 480,
+    "prot": 175,
+    "meals": [
+      {
+        "id": "desayuno",
+        "name": "Desayuno",
+        "text": "3 huevos, 2 arepas medianas, 1 banano y 1 vaso de leche"
+      },
+      {
+        "id": "almuerzo",
+        "name": "Almuerzo",
+        "text": "150 g de pollo, carne o pescado, 2½ tazas de arroz, ½ taza de fríjol, ½ plátano maduro, ensalada y ¼ de aguacate"
+      },
+      {
+        "id": "merienda",
+        "name": "Merienda",
+        "text": "1 pocillo de yogur griego (200 g), ½ taza de avena, 1 banano y 1 bocadillo. 60–90 min antes del gimnasio"
+      },
+      {
+        "id": "cena",
+        "name": "Cena",
+        "text": "130 g de proteína, 2 tazas de arroz y verduras"
+      },
+      {
+        "id": "dormir",
+        "name": "Antes de dormir",
+        "text": "1 vaso de leche"
+      },
+      {
+        "id": "creatina",
+        "name": "Creatina",
+        "text": "3–5 g"
+      }
+    ],
+    "notes": [
+      "Pésate hoy en ayunas: con eso se ajustan las cantidades.",
+      "Cocina con unas 2 cucharadas de aceite en todo el día.",
+      "Proteína en polvo: opcional. Sirve para cambiar el yogur de la merienda, no para sumar comidas.",
+      "Mándale las comidas a tu entrenador en la noche, no al terminar de entrenar."
+    ],
+    "water": [
+      {
+        "k": "Antes de entrenar",
+        "v": "460–920 ml, entre 2 y 4 h antes."
+      },
+      {
+        "k": "Entrenando",
+        "v": "0,4–0,8 litros por hora."
+      }
+    ]
+  }
+}

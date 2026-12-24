@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-31",
+  "title": "Descanso",
+  "lead": "Descanso completo.",
+  "guide": [
+    "4 × 6–10 significa 4 series de 6 a 10 repeticiones. El tiempo es el descanso entre series.",
+    "Aproximación: series livianas antes de las que cuentan.",
+    "Deja 3 significa terminar cuando todavía podrías hacer 3 más. En lo demás, deja 1 o 2.",
+    "Si llegas al máximo de repeticiones en todas las series, la próxima vez sube 2,5 kg.",
+    "Ritmos: suave 9,2–10 km/h (6:00–6:30 por km), carrera 11,3 km/h (5:20) y umbral 12 km/h (5:00–5:03).",
+    "Si la pisada te cambia o la molestia aumenta entre sesiones, cambia la carrera por bici y avisa."
+  ],
+  "sessions": [
+    {
+      "id": "descanso",
+      "name": "Descanso",
+      "kind": "rest",
+      "t": "descanso",
+      "when": "todo el día",
+      "blocks": [
+        {
+          "id": "D",
+          "letter": "",
+          "title": "Pendientes de hoy",
+          "type": "once",
+          "t": "otros",
+          "notes": [
+            "Nada de gimnasio ni carrera."
+          ],
+          "exercises": [
+            {
+              "id": "confirmar-horarios",
+              "name": "Confirma los horarios",
+              "es": "Confirma los horarios",
+              "qty": "1",
+              "unit": "vez",
+              "cues": [
+                "Smart Fit para el 1 y Team Cano para el 2."
+              ],
+              "img": null,
+              "alts": []
+            },
+            {
+              "id": "caminata-opcional",
+              "name": "Caminata suave, opcional",
+              "es": "Caminata suave, opcional",
+              "qty": "20",
+              "unit": "min",
+              "cues": [
+                "Solo si quieres moverte un poco.",
+                "Evita: convertirla en entrenamiento."
+              ],
+              "img": null,
+              "alts": [],
+              "timer": 1200
+            },
+            {
+              "id": "comer-disfrutar",
+              "name": "Come tus comidas",
+              "es": "Come tus comidas",
+              "qty": "1",
+              "unit": "vez",
+              "cues": [
+                "Aunque sea fin de año. Y disfruta la noche."
+              ],
+              "img": null,
+              "alts": []
+            }
+          ]
+        }
+      ],
+      "cta": "Ver pendientes"
+    }
+  ],
+  "food": {
+    "title": "Día de descanso",
+    "kcal": 3000,
+    "carb": 370,
+    "prot": 165,
+    "meals": [
+      {
+        "id": "desayuno",
+        "name": "Desayuno",
+        "text": "3 huevos, 2 arepas medianas, 1 banano y 1 vaso de leche"
+      },
+      {
+        "id": "almuerzo",
+        "name": "Almuerzo",
+        "text": "150 g de pollo, carne o pescado, 2 tazas de arroz, ½ taza de fríjol, ½ plátano maduro, ensalada y ¼ de aguacate"
+      },
+      {
+        "id": "merienda",
+        "name": "Merienda",
+        "text": "1 pocillo de yogur griego (200 g) y 1 banano"
+      },
+      {
+        "id": "cena",
+        "name": "Cena",
+        "text": "130 g de proteína, 1½ tazas de arroz y verduras"
+      },
+      {
+        "id": "dormir",
+        "name": "Antes de dormir",
+        "text": "1 vaso de leche"
+      },
+      {
+        "id": "creatina",
+        "name": "Creatina",
+        "text": "3–5 g"
+      }
+    ],
+    "notes": [
+      "Cocina con unas 2 cucharadas de aceite en todo el día.",
+      "Proteína en polvo: opcional. Sirve para cambiar el yogur de la merienda, no para sumar comidas.",
+      "Mándale las comidas a tu entrenador en la noche, no al terminar de entrenar."
+    ],
+    "water": [
+      {
+        "k": "Antes de entrenar",
+        "v": "460–920 ml, entre 2 y 4 h antes."
+      },
+      {
+        "k": "Entrenando",
+        "v": "0,4–0,8 litros por hora."
+      }
+    ]
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-25",
+  "title": "Trote y tibiales",
+  "lead": "Sin gimnasio: correr fácil y tobillos en casa.",
+  "guide": [
+    "4 × 6–10 significa 4 series de 6 a 10 repeticiones. El tiempo es el descanso entre series.",
+    "Aproximación: series livianas antes de las que cuentan.",
+    "Deja 3 significa terminar cuando todavía podrías hacer 3 más. En lo demás, deja 1 o 2.",
+    "Si llegas al máximo de repeticiones en todas las series, la próxima vez sube 2,5 kg.",
+    "Ritmos: suave 9,2–10 km/h (6:00–6:30 por km), carrera 11,3 km/h (5:20) y umbral 12 km/h (5:00–5:03).",
+    "Si la pisada te cambia o la molestia aumenta entre sesiones, cambia la carrera por bici y avisa."
+  ],
+  "sessions": [
+    {
+      "id": "carrera",
+      "name": "Trote suave",
+      "kind": "run",
+      "t": "carrera",
+      "when": "a la hora que quieras · 35 min",
+      "blocks": [
+        {
+          "id": "R",
+          "letter": "",
+          "title": "Trote suave",
+          "type": "once",
+          "t": "carrera",
+          "notes": [
+            "Terreno plano."
+          ],
+          "exercises": [
+            {
+              "id": "trote-35",
+              "name": "Trote continuo",
+              "es": "Trote continuo",
+              "qty": "35",
+              "unit": "min",
+              "cues": [
+                "Entre 9,2 y 10 km/h, o sea 6:00–6:30 por km.",
+                "Debes poder hablar en frases completas. Si no puedes, baja el ritmo.",
+                "Evita: subir el ritmo porque te sientes bien."
+              ],
+              "img": "Trail_Running_Walking",
+              "alts": [
+                {
+                  "name": "Lo mismo en cinta",
+                  "qty": "35 min",
+                  "why": "Si no hay dónde correr en plano. Usa los mismos km/h.",
+                  "needs": [],
+                  "img": "Running_Treadmill"
+                }
+              ],
+              "yt": "trote suave técnica",
+              "load": "9,2–10 km/h",
+              "timer": 2100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tibiales",
+      "name": "Tibiales",
+      "kind": "gym",
+      "t": "otros",
+      "when": "después del trote · 15 min · en casa",
+      "blocks": [
+        {
+          "id": "TIB",
+          "letter": "",
+          "title": "Tibiales C: pie y rebote",
+          "type": "straight",
+          "t": "otros",
+          "notes": [
+            "No necesitas equipo.",
+            "Si duele un punto exacto del hueso de la canilla, para y avisa."
+          ],
+          "exercises": [
+            {
+              "id": "pogos",
+              "name": "Saltitos de tobillo",
+              "es": "Saltitos de tobillo",
+              "qty": "20",
+              "unit": "s",
+              "cues": [
+                "De pie, rodillas casi quietas. Rebota bajito y rápido con los dos pies.",
+                "Entrena el tobillo para absorber cada paso al correr.",
+                "Evita: saltar alto o caer con el talón."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "saltitos de tobillo técnica",
+              "sets": 3,
+              "rest": 45,
+              "timer": 20
+            },
+            {
+              "id": "soleo-isometrico",
+              "name": "Sóleo quieto a una pierna",
+              "es": "Sóleo quieto a una pierna",
+              "qty": "30",
+              "unit": "s por pierna",
+              "cues": [
+                "Manos en la pared, rodilla doblada unos 30° y talón a media altura.",
+                "Aguanta sin que el talón baje.",
+                "Evita: estirar la rodilla."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "sóleo quieto a una pierna técnica",
+              "sets": 3,
+              "rest": 30
+            },
+            {
+              "id": "pie-corto",
+              "name": "Pie corto",
+              "es": "Pie corto",
+              "qty": "10",
+              "unit": "por pie",
+              "cues": [
+                "Descalzo. Acerca la base del dedo gordo al talón para levantar el arco y aguanta 5 s.",
+                "Evita: encoger los dedos."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "pie corto técnica",
+              "sets": 3,
+              "rest": 30
+            },
+            {
+              "id": "equilibrio-alcance",
+              "name": "Equilibrio a una pierna con alcance",
+              "es": "Equilibrio a una pierna con alcance",
+              "qty": "8",
+              "unit": "por pierna",
+              "cues": [
+                "Parado en un pie, toca el piso adelante, al lado y atrás con el otro. Eso es 1 repetición.",
+                "Rodilla alineada con el pie y arco firme.",
+                "Evita: que el tobillo se vaya hacia adentro."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "equilibrio a una pierna con alcance técnica",
+              "sets": 3,
+              "rest": 30
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "food": {
+    "title": "Día de entreno",
+    "kcal": 3500,
+    "carb": 480,
+    "prot": 175,
+    "meals": [
+      {
+        "id": "desayuno",
+        "name": "Desayuno",
+        "text": "3 huevos, 2 arepas medianas, 1 banano y 1 vaso de leche"
+      },
+      {
+        "id": "almuerzo",
+        "name": "Almuerzo",
+        "text": "150 g de pollo, carne o pescado, 2½ tazas de arroz, ½ taza de fríjol, ½ plátano maduro, ensalada y ¼ de aguacate"
+      },
+      {
+        "id": "merienda",
+        "name": "Merienda",
+        "text": "1 pocillo de yogur griego (200 g), ½ taza de avena, 1 banano y 1 bocadillo. 60–90 min antes del gimnasio"
+      },
+      {
+        "id": "cena",
+        "name": "Cena",
+        "text": "130 g de proteína, 2 tazas de arroz y verduras"
+      },
+      {
+        "id": "dormir",
+        "name": "Antes de dormir",
+        "text": "1 vaso de leche"
+      },
+      {
+        "id": "creatina",
+        "name": "Creatina",
+        "text": "3–5 g"
+      }
+    ],
+    "notes": [
+      "Cocina con unas 2 cucharadas de aceite en todo el día.",
+      "Proteína en polvo: opcional. Sirve para cambiar el yogur de la merienda, no para sumar comidas.",
+      "Mándale las comidas a tu entrenador en la noche, no al terminar de entrenar."
+    ],
+    "water": [
+      {
+        "k": "Antes de entrenar",
+        "v": "460–920 ml, entre 2 y 4 h antes."
+      },
+      {
+        "k": "Entrenando",
+        "v": "0,4–0,8 litros por hora."
+      }
+    ]
+  }
+}

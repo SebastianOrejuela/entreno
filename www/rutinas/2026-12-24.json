@@ -1,0 +1,377 @@
+{
+  "date": "2026-12-24",
+  "title": "Pecho y bíceps",
+  "lead": "Torso fuerte y piernas tranquilas.",
+  "guide": [
+    "4 × 6–10 significa 4 series de 6 a 10 repeticiones. El tiempo es el descanso entre series.",
+    "Aproximación: series livianas antes de las que cuentan.",
+    "Deja 3 significa terminar cuando todavía podrías hacer 3 más. En lo demás, deja 1 o 2.",
+    "Si llegas al máximo de repeticiones en todas las series, la próxima vez sube 2,5 kg.",
+    "Ritmos: suave 9,2–10 km/h (6:00–6:30 por km), carrera 11,3 km/h (5:20) y umbral 12 km/h (5:00–5:03).",
+    "Si la pisada te cambia o la molestia aumenta entre sesiones, cambia la carrera por bici y avisa."
+  ],
+  "sessions": [
+    {
+      "id": "fuerza",
+      "name": "Pecho y bíceps",
+      "kind": "gym",
+      "t": "fuerza",
+      "when": "70 min · si cierra, cámbialo por el sábado",
+      "blocks": [
+        {
+          "id": "CA",
+          "letter": "",
+          "title": "Calentamiento",
+          "type": "once",
+          "t": "otros",
+          "notes": [
+            "Las aproximaciones son series livianas del primer ejercicio. No cuentan como series."
+          ],
+          "exercises": [
+            {
+              "id": "cal-bici",
+              "name": "Bici o elíptica suave",
+              "es": "Bici o elíptica suave",
+              "qty": "4",
+              "unit": "min",
+              "cues": [
+                "Suave, para entrar en calor."
+              ],
+              "img": "Bicycling_Stationary",
+              "alts": [],
+              "yt": "bici o elíptica suave técnica",
+              "timer": 240
+            },
+            {
+              "id": "cal-circulos",
+              "name": "Círculos de brazos",
+              "es": "Círculos de brazos",
+              "qty": "10",
+              "unit": "por lado",
+              "cues": [
+                "10 con cada brazo."
+              ],
+              "img": "Arm_Circles",
+              "alts": [],
+              "yt": "círculos de brazos técnica"
+            },
+            {
+              "id": "cal-jalon-cara",
+              "name": "Jalones livianos a la cara",
+              "es": "Jalones livianos a la cara",
+              "qty": "15",
+              "unit": "reps",
+              "cues": [
+                "En polea, a la altura de la cara y con muy poco peso."
+              ],
+              "img": "Face_Pull",
+              "alts": [],
+              "yt": "jalones livianos a la cara técnica"
+            },
+            {
+              "id": "aprox-1",
+              "name": "Aproximación 1: banca, barra sola",
+              "es": "Aproximación 1: banca, barra sola",
+              "qty": "10",
+              "unit": "reps",
+              "cues": [
+                "Solo la barra, 20 kg."
+              ],
+              "img": "Barbell_Bench_Press_-_Medium_Grip",
+              "alts": [],
+              "yt": "press de banca técnica"
+            },
+            {
+              "id": "aprox-2",
+              "name": "Aproximación 2: banca con 40 kg",
+              "es": "Aproximación 2: banca con 40 kg",
+              "qty": "8",
+              "unit": "reps",
+              "cues": [
+                "Barra más 10 kg por lado. Descansa 60 s."
+              ],
+              "img": "Barbell_Bench_Press_-_Medium_Grip",
+              "alts": [],
+              "yt": "press de banca técnica"
+            },
+            {
+              "id": "aprox-3",
+              "name": "Aproximación 3: banca con 60 kg",
+              "es": "Aproximación 3: banca con 60 kg",
+              "qty": "3",
+              "unit": "reps",
+              "cues": [
+                "Barra más 20 kg por lado. Descansa 90 s y empieza las series de verdad."
+              ],
+              "img": "Barbell_Bench_Press_-_Medium_Grip",
+              "alts": [],
+              "yt": "press de banca técnica"
+            }
+          ]
+        },
+        {
+          "id": "F",
+          "letter": "",
+          "title": "Pecho y bíceps",
+          "type": "straight",
+          "t": "fuerza",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "press-banca",
+              "name": "Press de banca con barra",
+              "es": "Press de banca con barra",
+              "qty": "8–10",
+              "unit": "reps",
+              "cues": [
+                "Escápulas juntas, pies firmes.",
+                "Baja en 2 s a la mitad del pecho, codos a unos 45°.",
+                "El lunes subes a 80 kg: hoy no busques el máximo.",
+                "Evita: rebotar la barra."
+              ],
+              "img": "Barbell_Bench_Press_-_Medium_Grip",
+              "alts": [
+                {
+                  "name": "Press en máquina",
+                  "qty": "8 reps",
+                  "why": "Si la banca está ocupada.",
+                  "needs": [],
+                  "img": "Leverage_Chest_Press"
+                }
+              ],
+              "yt": "press de banca con barra técnica",
+              "sets": 3,
+              "rest": 120,
+              "track": "kg",
+              "needs": [
+                "barra",
+                "banco"
+              ],
+              "load": "75 kg"
+            },
+            {
+              "id": "press-inclinado-barra",
+              "name": "Press inclinado con barra",
+              "es": "Press inclinado con barra",
+              "qty": "8–10",
+              "unit": "reps",
+              "cues": [
+                "Antes: 1 serie de 6 con 35 kg.",
+                "Banco a 30°. Baja en 2 s a la parte alta del pecho y empuja.",
+                "Va con 5 kg menos que el lunes.",
+                "Evita: rebotar la barra en el pecho."
+              ],
+              "img": null,
+              "alts": [
+                {
+                  "name": "Press inclinado con mancuernas",
+                  "qty": "8 reps",
+                  "why": "Si el banco inclinado con barra está ocupado.",
+                  "needs": [
+                    "mancuernas",
+                    "banco"
+                  ],
+                  "img": "Incline_Dumbbell_Press"
+                }
+              ],
+              "yt": "press inclinado con barra técnica",
+              "sets": 3,
+              "rest": 90,
+              "track": "kg",
+              "needs": [
+                "barra",
+                "banco"
+              ],
+              "load": "65 kg en total"
+            },
+            {
+              "id": "aperturas-maquina",
+              "name": "Aperturas en máquina",
+              "es": "Aperturas en máquina",
+              "qty": "10–12",
+              "unit": "reps",
+              "cues": [
+                "Codos apenas doblados. Junta las manos, aprieta 1 s y abre en 2 s.",
+                "Evita: abrir más allá de lo cómodo para el hombro."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "peck fly máquina técnica",
+              "sets": 3,
+              "rest": 60,
+              "track": "kg",
+              "needs": []
+            },
+            {
+              "id": "curl-mancuernas",
+              "name": "Curl de bíceps",
+              "es": "Curl de bíceps",
+              "qty": "8–10",
+              "unit": "reps",
+              "cues": [
+                "Codos quietos. Sube en 1 s, baja en 2 s.",
+                "Evita: impulsarte con la espalda."
+              ],
+              "img": "Dumbbell_Bicep_Curl",
+              "alts": [],
+              "yt": "curl de bíceps con mancuernas técnica",
+              "sets": 3,
+              "rest": 60,
+              "track": "kg",
+              "needs": [
+                "mancuernas"
+              ],
+              "load": "14 kg"
+            },
+            {
+              "id": "curl-martillo",
+              "name": "Curl martillo",
+              "es": "Curl martillo",
+              "qty": "10",
+              "unit": "reps",
+              "cues": [
+                "Palmas enfrentadas, codos quietos.",
+                "Evita: impulsarte con la espalda."
+              ],
+              "img": null,
+              "alts": [],
+              "yt": "curl martillo técnica",
+              "sets": 3,
+              "rest": 60,
+              "track": "kg",
+              "needs": [
+                "mancuernas"
+              ],
+              "load": "14 kg"
+            },
+            {
+              "id": "triceps-polea",
+              "name": "Tríceps en polea",
+              "es": "Tríceps en polea",
+              "qty": "10–12",
+              "unit": "reps",
+              "cues": [
+                "Codos pegados al cuerpo. Estira abajo y vuelve hasta 90°.",
+                "Evita: mover los codos."
+              ],
+              "img": "Triceps_Pushdown",
+              "alts": [],
+              "yt": "tríceps en polea técnica",
+              "sets": 3,
+              "rest": 60,
+              "track": "kg",
+              "needs": [
+                "polea"
+              ],
+              "load": "36 kg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cardio",
+      "name": "Bici suave",
+      "kind": "bike",
+      "t": "carrera",
+      "when": "después de la fuerza · 20 min",
+      "blocks": [
+        {
+          "id": "C",
+          "letter": "",
+          "title": "Bici suave",
+          "type": "once",
+          "t": "carrera",
+          "notes": [],
+          "exercises": [
+            {
+              "id": "cardio-suave",
+              "name": "Bici suave",
+              "es": "Bici suave",
+              "qty": "20",
+              "unit": "min",
+              "cues": [
+                "Resistencia baja, a 80–90 pedaleadas por minuto.",
+                "Debes poder conversar todo el tiempo.",
+                "Evita: subir la resistencia."
+              ],
+              "img": "Bicycling_Stationary",
+              "alts": [
+                {
+                  "name": "Elíptica suave",
+                  "qty": "20 min",
+                  "why": "Si las bicis están ocupadas.",
+                  "needs": [],
+                  "img": null
+                },
+                {
+                  "name": "Caminata a paso rápido",
+                  "qty": "20 min",
+                  "why": "Si el gimnasio está cerrado.",
+                  "needs": [],
+                  "img": null
+                }
+              ],
+              "yt": "bici suave técnica",
+              "load": "esfuerzo 2–3 de 10",
+              "timer": 1200
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "food": {
+    "title": "Día de entreno",
+    "kcal": 3500,
+    "carb": 480,
+    "prot": 175,
+    "meals": [
+      {
+        "id": "desayuno",
+        "name": "Desayuno",
+        "text": "3 huevos, 2 arepas medianas, 1 banano y 1 vaso de leche"
+      },
+      {
+        "id": "almuerzo",
+        "name": "Almuerzo",
+        "text": "150 g de pollo, carne o pescado, 2½ tazas de arroz, ½ taza de fríjol, ½ plátano maduro, ensalada y ¼ de aguacate"
+      },
+      {
+        "id": "merienda",
+        "name": "Merienda",
+        "text": "1 pocillo de yogur griego (200 g), ½ taza de avena, 1 banano y 1 bocadillo. 60–90 min antes del gimnasio"
+      },
+      {
+        "id": "cena",
+        "name": "Cena",
+        "text": "130 g de proteína, 2 tazas de arroz y verduras"
+      },
+      {
+        "id": "dormir",
+        "name": "Antes de dormir",
+        "text": "1 vaso de leche"
+      },
+      {
+        "id": "creatina",
+        "name": "Creatina",
+        "text": "3–5 g"
+      }
+    ],
+    "notes": [
+      "Cocina con unas 2 cucharadas de aceite en todo el día.",
+      "Proteína en polvo: opcional. Sirve para cambiar el yogur de la merienda, no para sumar comidas.",
+      "Mándale las comidas a tu entrenador en la noche, no al terminar de entrenar."
+    ],
+    "water": [
+      {
+        "k": "Antes de entrenar",
+        "v": "460–920 ml, entre 2 y 4 h antes."
+      },
+      {
+        "k": "Entrenando",
+        "v": "0,4–0,8 litros por hora."
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "title": "Piscina y pecho",
+  "title": "Bici y pecho",
   "lead": "Piernas suaves y torso fuerte.",
   "guide": [
     "4 × 6–10 significa 4 series de 6 a 10 repeticiones. El tiempo es el descanso entre series.",
@@ -12,73 +12,51 @@
   ],
   "sessions": [
     {
-      "id": "piscina",
-      "name": "Piscina",
-      "kind": "swim",
+      "id": "cardio",
+      "name": "Bici suave",
+      "kind": "bike",
       "t": "carrera",
       "when": "mañana · 30 min",
       "blocks": [
         {
-          "id": "P",
+          "id": "C",
           "letter": "",
-          "title": "Piscina suave",
+          "title": "Bici suave",
           "type": "once",
           "t": "carrera",
-          "notes": [
-            "Cabeza afuera y gorro, por las trenzas.",
-            "Sin piscina: 30 min de bici con resistencia baja, a 80–90 pedaleadas por minuto."
-          ],
+          "notes": [],
           "exercises": [
             {
-              "id": "trote-agua",
-              "name": "Trote en el agua",
-              "es": "Trote en el agua",
-              "qty": "5",
+              "id": "cardio-suave",
+              "name": "Bici suave",
+              "es": "Bici suave",
+              "qty": "30",
               "unit": "min",
               "cues": [
-                "Agua al pecho. Rodillas arriba, brazos como al correr."
+                "Resistencia baja, a 80–90 pedaleadas por minuto.",
+                "Debes poder conversar todo el tiempo.",
+                "Evita: subir la resistencia."
               ],
-              "img": null,
+              "img": "Bicycling_Stationary",
               "alts": [
                 {
-                  "name": "Bici suave, en vez de toda la piscina",
+                  "name": "Elíptica suave",
                   "qty": "30 min",
-                  "why": "Si no hay piscina: resistencia baja, a 80–90 pedaleadas por minuto. Marca también los otros dos pasos.",
+                  "why": "Si las bicis están ocupadas.",
                   "needs": [],
-                  "img": "Bicycling_Stationary"
+                  "img": null
+                },
+                {
+                  "name": "Caminata a paso rápido",
+                  "qty": "30 min",
+                  "why": "Si el gimnasio está cerrado.",
+                  "needs": [],
+                  "img": null
                 }
               ],
-              "yt": "trote en el agua técnica",
-              "timer": 300
-            },
-            {
-              "id": "patada-tabla",
-              "name": "Patada con tabla",
-              "es": "Patada con tabla",
-              "qty": "6×2",
-              "unit": "min",
-              "cues": [
-                "Descansa 1 min suave entre cada una.",
-                "Brazos estirados sobre la tabla. Patada corta desde la cadera, tobillos sueltos.",
-                "Evita: patear desde la rodilla."
-              ],
-              "img": null,
-              "alts": [],
-              "yt": "patada con tabla natación técnica"
-            },
-            {
-              "id": "calma-agua",
-              "name": "Vuelta a la calma",
-              "es": "Vuelta a la calma",
-              "qty": "5",
-              "unit": "min",
-              "cues": [
-                "Camina en el agua y mueve suave cadera y tobillos."
-              ],
-              "img": null,
-              "alts": [],
-              "yt": "vuelta a la calma técnica",
-              "timer": 300
+              "yt": "bici suave técnica",
+              "load": "esfuerzo 2–3 de 10",
+              "timer": 1800
             }
           ]
         }
